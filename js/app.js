@@ -120,52 +120,50 @@
     }
   });
 
-  /* 3. Hero Interactive Quick-Matcher Widget */
-  var widgetTabs = document.querySelectorAll("[data-hero-pick]");
-  var widgetBox = document.getElementById("hero-widget-result");
-  if (widgetTabs.length && widgetBox && window.AIVPN_DATA && window.AIVPN_DATA.airports) {
-    var byId = {};
-    for (var aIdx = 0; aIdx < window.AIVPN_DATA.airports.length; aIdx++) {
-      byId[window.AIVPN_DATA.airports[aIdx].id] = window.AIVPN_DATA.airports[aIdx];
+  /* 3. Hero Dual-Brand Instant Duel Simulator */
+  var duelSelA = document.getElementById("duel-select-a");
+  var duelSelB = document.getElementById("duel-select-b");
+  var duelCardA = document.getElementById("duel-card-a");
+  var duelCardB = document.getElementById("duel-card-b");
+  if (duelSelA && duelSelB && duelCardA && duelCardB && window.AIVPN_DATA && window.AIVPN_DATA.airports) {
+    var byIdDuel = {};
+    for (var dIdx = 0; dIdx < window.AIVPN_DATA.airports.length; dIdx++) {
+      byIdDuel[window.AIVPN_DATA.airports[dIdx].id] = window.AIVPN_DATA.airports[dIdx];
     }
-
-    var pickReasons = {
-      breezenet: "IEPL/IPLC 专线入门低门槛，¥8/月即享 200GB 与 VLESS/SS/Trojan 三协议。",
-      yinxingren: "IEPL 纯专线 + 5–8 台设备并发 + Hysteria2 支持，覆盖英韩欧美亚太 7 大区。",
-      feiv: "¥4.9/月最低试错门槛，另提供 ¥29/200GB 不限时流量包作零月租备用。",
-      feimaoyun: "标准月付 ¥16/月含 350GB 大流量（¥0.046/GB），年付折算低至约 ¥7/月。"
-    };
-
-    for (var wIdx = 0; wIdx < widgetTabs.length; wIdx++) {
-      widgetTabs[wIdx].addEventListener("click", function () {
-        var id = this.getAttribute("data-hero-pick");
-        var a = byId[id];
-        if (!a) return;
-
-        for (var t = 0; t < widgetTabs.length; t++) {
-          widgetTabs[t].classList.toggle("is-active", widgetTabs[t] === this);
-        }
-
-        widgetBox.innerHTML =
-          '<div class="widget-result-title">' +
-          escapeHtml(a.name) +
-          '</div><div class="widget-result-meta">' +
-          escapeHtml(pickReasons[id] || a.shortTagline) +
-          '</div><div class="widget-kv"><div><span>月付起步</span><strong>¥' +
-          escapeHtml(a.startingPrice) +
-          '</strong></div><div><span>每 GB 单价</span><strong>' +
-          (a.perGB !== null ? "¥" + a.perGB.toFixed(3) : "-") +
-          '</strong></div><div><span>设备并发</span><strong>' +
-          escapeHtml(a.deviceLimit) +
-          '</strong></div></div><div style="display:flex;gap:0.5rem;flex-wrap:wrap">' +
-          '<a class="btn btn-primary btn-sm" href="' +
-          resolveUrl("airport/" + escapeHtml(a.slug) + "/index.html") +
-          '" style="flex:1">看套餐与测速</a>' +
-          '<a class="btn btn-ghost-dark btn-sm" href="' +
-          escapeHtml(a.affiliateUrl) +
-          '" target="_blank" rel="nofollow sponsored noopener noreferrer">官网 →</a></div>';
-      });
+    function renderDuelCard(el, a) {
+      if (!a) return;
+      el.innerHTML =
+        '<h3><a href="' +
+        resolveUrl("airport/" + escapeHtml(a.slug) + "/index.html") +
+        '" style="color:#ffffff">' +
+        escapeHtml(a.name) +
+        "</a></h3>" +
+        '<div class="duel-stat-row"><span>月付起步</span><strong>¥' +
+        escapeHtml(a.startingPrice) +
+        "</strong></div>" +
+        '<div class="duel-stat-row"><span>每 GB 单价</span><strong>' +
+        (a.perGB !== null ? "¥" + a.perGB.toFixed(3) : "-") +
+        "</strong></div>" +
+        '<div class="duel-stat-row"><span>并发设备</span><strong>' +
+        escapeHtml(a.deviceLimit) +
+        "</strong></div>" +
+        '<div class="duel-stat-row" style="border-bottom:none"><span>支持协议</span><strong>' +
+        escapeHtml(a.protocols.join(" / ")) +
+        "</strong></div>" +
+        '<div style="display:flex;gap:0.4rem;margin-top:0.55rem">' +
+        '<a class="btn btn-primary btn-sm" href="' +
+        escapeHtml(a.affiliateUrl) +
+        '" target="_blank" rel="nofollow sponsored noopener noreferrer" style="flex:1">官网 →</a>' +
+        '<a class="btn btn-ghost-dark btn-sm" href="' +
+        resolveUrl("review/" + escapeHtml(a.slug) + "/index.html") +
+        '">评测</a></div>';
     }
+    duelSelA.addEventListener("change", function () {
+      renderDuelCard(duelCardA, byIdDuel[duelSelA.value]);
+    });
+    duelSelB.addEventListener("change", function () {
+      renderDuelCard(duelCardB, byIdDuel[duelSelB.value]);
+    });
   }
 
   /* 4. Multi-Tab Dashboard Switcher */
