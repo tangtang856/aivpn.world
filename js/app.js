@@ -112,10 +112,72 @@
       renderSearch(searchInput.value);
     });
   }
+  var contactModal = document.getElementById("contact-modal");
+  var contactCloseBtn = document.getElementById("contact-close-btn");
+  var contactOpenBtns = document.querySelectorAll("[data-open-contact]");
+
+  function openContact() {
+    if (!contactModal) return;
+    if (mobileNav && mobileNav.classList.contains("is-open")) {
+      mobileNav.classList.remove("is-open");
+      if (menuBtn) menuBtn.setAttribute("aria-expanded", "false");
+    }
+    contactModal.classList.add("is-open");
+    contactModal.setAttribute("aria-hidden", "false");
+    if (contactCloseBtn) {
+      setTimeout(function () {
+        contactCloseBtn.focus();
+      }, 30);
+    }
+  }
+
+  function closeContact() {
+    if (!contactModal) return;
+    contactModal.classList.remove("is-open");
+    contactModal.setAttribute("aria-hidden", "true");
+  }
+
+  for (var c = 0; c < contactOpenBtns.length; c++) {
+    contactOpenBtns[c].addEventListener("click", openContact);
+  }
+  if (contactCloseBtn) contactCloseBtn.addEventListener("click", closeContact);
+  if (contactModal) {
+    contactModal.addEventListener("click", function (e) {
+      if (e.target === contactModal) closeContact();
+    });
+  }
+
+  var copyBtns = document.querySelectorAll("[data-copy-text]");
+  for (var cp = 0; cp < copyBtns.length; cp++) {
+    copyBtns[cp].addEventListener("click", function () {
+      var btn = this;
+      var val = btn.getAttribute("data-copy-text") || "";
+      if (!val) return;
+      var orig = btn.textContent;
+      function markCopied() {
+        btn.textContent = "已复制 ✓";
+        setTimeout(function () {
+          btn.textContent = orig;
+        }, 1800);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(val).then(markCopied).catch(function () {
+          window.prompt("请复制联系方式：", val);
+        });
+      } else {
+        window.prompt("请复制联系方式：", val);
+      }
+    });
+  }
+
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") closeSearch();
+    if (e.key === "Escape") {
+      closeSearch();
+      closeContact();
+    }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
       e.preventDefault();
+      closeContact();
       openSearch();
     }
   });
