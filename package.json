@@ -1,0 +1,14 @@
+{
+  "name": "aivpn-world",
+  "version": "1.0.0",
+  "private": true,
+  "description": "aivpn.world - 中文机场推荐、VPN节点资料库与Bing SEO静态资讯门户（纯HTML+原生CSS）",
+  "scripts": {
+    "build": "node scripts/build-dist.mjs",
+    "audit:seo": "node scripts/run-ts.mjs scripts/audit-seo.ts",
+    "audit:links": "node scripts/run-ts.mjs scripts/check-links.ts",
+    "audit:content": "node scripts/run-ts.mjs scripts/validate-content.ts",
+    "audit": "npm run audit:seo && npm run audit:links && npm run audit:content",
+    "indexnow": "node scripts/indexnow.mjs"
+  }
+}

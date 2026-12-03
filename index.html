@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 机场推荐与 VPN 节点评测指南 - 性价比机场排行与梯子对比 | AIVPN.world</title>
+  <meta name="description" content="AIVPN.world 提供 2026 中文机场推荐、性价比机场每 GB 成本核算、VPN 节点资料库、独立评测、横向对比工具与全平台客户端教程，严格区分公开资料与实测状态。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aivpn.world/">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AIVPN.world">
+  <meta property="og:title" content="2026 机场推荐与 VPN 节点评测指南 - 性价比机场排行与梯子对比 | AIVPN.world">
+  <meta property="og:description" content="AIVPN.world 提供 2026 中文机场推荐、性价比机场每 GB 成本核算、VPN 节点资料库、独立评测、横向对比工具与全平台客户端教程，严格区分公开资料与实测状态。">
+  <meta property="og:url" content="https://aivpn.world/">
+  <meta property="og:image" content="https://aivpn.world/img/og-cover.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026 机场推荐与 VPN 节点评测指南 - 性价比机场排行与梯子对比 | AIVPN.world">
+  <meta name="twitter:description" content="AIVPN.world 提供 2026 中文机场推荐、性价比机场每 GB 成本核算、VPN 节点资料库、独立评测、横向对比工具与全平台客户端教程，严格区分公开资料与实测状态。">
+  <meta name="twitter:image" content="https://aivpn.world/img/og-cover.svg">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "AIVPN.world",
+  "url": "https://aivpn.world/",
+  "logo": "https://aivpn.world/img/favicon.svg",
+  "description": "中文机场推荐、VPN 节点结构化资料库、性价比核算与跨平台客户端配置资讯门户。"
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "AIVPN.world",
+  "url": "https://aivpn.world/",
+  "inLanguage": "zh-CN",
+  "description": "专注中文机场推荐、性价比机场核算、VPN 节点架构科普与全平台使用教程。"
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "2026 已核验公开资料机场综合排序",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "飞鸟机场（FlyingBird）",
+      "url": "https://aivpn.world/airport/flyingbird/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "龙猫云（TotoroCloud）",
+      "url": "https://aivpn.world/airport/totorocloud/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "魔戒机场（Mojie）",
+      "url": "https://aivpn.world/airport/mojie/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "FlowerCloud（花云）",
+      "url": "https://aivpn.world/airport/flowercloud/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "WgetCloud（全球加速）",
+      "url": "https://aivpn.world/airport/wgetcloud/"
+    }
+  ]
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "新手第一次选机场推荐或梯子推荐，应该优先看什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建议优先确认计费周期（优先月付或小额不限时包以控制试错风险）、协议兼容性（Shadowsocks/Trojan/VLESS 等主流客户端协议）以及线路公开架构，切勿盲目直接购买超长年付套餐。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "VPN 机场和传统商业 VPN 有什么区别？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "传统商业 VPN 通常采用自研客户端与全局虚拟网卡隧道（如 WireGuard/OpenVPN）；中文语境下的 VPN 机场多基于 Shadowsocks、Trojan、VLESS 等轻量代理协议，支持 Clash、Shadowrocket 等规则分流客户端，可实现国内外流量精准分流。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "性价比机场的每 GB 单价应该怎么算？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "应使用套餐价格除以实际可用流量，同时必须区分月付、年付（月度重置）与不限时流量包，并结合节点倍率（如 1x、2x 或 0.2x）折算真实消耗，未公开明确流量的套餐不建议参与比价。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "AIVPN.world 的排行榜数据是否包含虚构测速结果？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不包含。本站严格区分官方公开资料、编辑整理资料、实际测试结果与尚未核实资料；当前收录条目均明确标注为公开资料整理（未实测），不会虚构晚高峰测速数值或编造用户评价。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AIVPN.world</span>
+        <span class="brand-sub">节点资料库</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="index.html" class="is-active" aria-current="page">首页</a><a href="recommend/index.html">机场推荐</a><a href="ranking/index.html">机场排行</a><a href="review/index.html">机场评测</a><a href="compare/index.html">机场对比</a><a href="guides/index.html">使用教程</a><a href="blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="站内搜索">搜索</button>
+        <button type="button" class="icon-btn menu-toggle" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav">菜单</button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="移动端导航">
+      <a href="index.html">首页</a><a href="recommend/index.html">机场推荐</a><a href="ranking/index.html">机场排行</a><a href="review/index.html">机场评测</a><a href="compare/index.html">机场对比</a><a href="guides/index.html">使用教程</a><a href="blog/index.html">博客文章</a><a href="airport/index.html">机场资料库</a><a href="glossary/index.html">知识百科</a>
+    </nav>
+  </header>
+
+  
+
+  <main id="main-content">
+    
+    <!-- Section 2: Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="section-kicker">AIVPN.world · 中文机场节点结构化资料库</span>
+          <h1>2026 机场推荐与 VPN 节点选购指南：性价比排行与结构化资料库</h1>
+          <p class="hero-lead">面向中文用户整理的机场推荐、性价比机场核算、梯子推荐与 VPN 节点技术资料。所有收录品牌均明确区分官方公开信息与核验状态，不虚构测速数字，帮助你按真实预算与使用场景理性筛选。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="ranking/value/index.html">查看性价比机场排行</a>
+            <a class="btn btn-secondary" href="compare/index.html">打开机场横向对比</a>
+            <a class="btn btn-secondary" href="recommend/beginner/index.html">新手梯子入门指南</a>
+          </div>
+          <p class="hero-note">核验原则：缺失数据统一标注“尚未核实”；月付、年付与不限时流量包分表计算，杜绝混淆口径。最后核验：2026-12-03。</p>
+        </div>
+        <div class="hero-panel">
+          <h2>本站结构化数据概览</h2>
+          <ul class="stat-list">
+            <li><span>已收录可核验资料品牌</span><strong>5 家公开资料品牌</strong></li>
+            <li><span>多维度排行榜维度</span><strong>综合 / 性价比 / 低预算 / 专线</strong></li>
+            <li><span>覆盖客户端教程平台</span><strong>Win / Android / iOS / macOS</strong></li>
+            <li><span>核验透明度标准</span><strong>区分官方资料与未实测项</strong></li>
+          </ul>
+          <div style="margin-top:0.9rem">
+            <a href="editorial-policy/index.html" style="font-size:0.86rem;font-weight:600">阅读公开编辑政策与排序规则 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: 快速答案 -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Quick Answers</span>
+            <h2>选购机场与 VPN 节点前的 4 个快速结论</h2>
+            <p>先掌握判断框架，再看具体品牌参数，可显著降低新手试错与踩坑成本。</p>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="callout">
+            <div class="callout-title">1. 新手应该如何选择第一家机场？</div>
+            <p style="margin:0">优先选<strong>支持月付（¥15–30 区间）或小额不限时按量包</strong>的服务商，确保兼容 Clash Verge Rev / Shadowrocket 等主流客户端。先连续使用 1–2 周观察本地晚高峰表现，再决定是否长期续费。<a href="recommend/beginner/index.html">查看新手梯子推荐 →</a></p>
+          </div>
+          <div class="callout">
+            <div class="callout-title">2. 哪些技术参数最值得优先关注？</div>
+            <p style="margin:0">依次查看：<strong>① 计费方式与重置周期</strong>（月付/按量）、<strong>② 线路架构</strong>（IEPL/IPLC 专线 vs 公网中转）、<strong>③ 传输协议</strong>（SS/Trojan/VLESS/Hysteria2）以及<strong>④ 节点倍率说明</strong>。<a href="glossary/iepl-iplc/index.html">了解 IEPL 专线差异 →</a></p>
+          </div>
+          <div class="callout">
+            <div class="callout-title">3. 如何判断一款性价比机场是否真的划算？</div>
+            <p style="margin:0">不要只看“最低几元起”，而应计算<strong>每 GB 真实单价 = 套餐价格 ÷ 实际可用流量</strong>，同时把月付、年付与不限时包分开对比，并留意是否存在 2x/3x 高倍率消耗。<a href="blog/how-to-calculate-gb-cost/index.html">查看精算公式 →</a></p>
+          </div>
+          <div class="callout callout-warn">
+            <div class="callout-title">4. 购买前必须检查哪 3 件事？</div>
+            <p style="margin:0">第一，确认官方最新可用地址以防钓鱼仿冒站；第二，核对设备数或同时在线 IP 限制及退款政策；第三，不要轻信无来源的“永久不跑路”或夸张测速截图。<a href="blog/monthly-vs-annual-plan/index.html">月付 vs 年付风控分析 →</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: 精选推荐 -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Curated Directory</span>
+            <h2>精选机场资料卡片（统一数据库同步）</h2>
+            <p>以下条目均读取自本站统一机场数据库，清晰标明起步价、流量、线路与未实测提醒，不含虚构评分。</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="airport/index.html">进入完整资料库 →</a>
+        </div>
+        <div class="grid-2">
+          <article class="card card-hover">
+    <div class="airport-card-head">
+      <div>
+        <div class="tag-row">
+          <span class="badge badge-warn">公开资料整理（未实测）</span>
+          <span class="badge badge-blue">不限时流量包</span>
+        </div>
+        <h3 class="card-title"><a href="airport/mojie/index.html">魔戒机场（Mojie）</a></h3>
+      </div>
+      <div class="price-box">
+        <div class="price-value">¥19.9</div>
+        <div class="price-unit">不限时流量包起步</div>
+      </div>
+    </div>
+    <p>以不限时长、纯流量包按量计费为特色的老牌代理服务，定位偏向轻度跨境查资料用户及主力机场之外的备用方案。</p>
+    <div class="kv-grid">
+      <div class="kv-item"><span>套餐流量</span><strong>130GB 起（不限时长）</strong></div>
+      <div class="kv-item"><span>线路类型</span><strong>直连节点 + 公网隧道中转（公开资料）</strong></div>
+      <div class="kv-item"><span>支持协议</span><strong>VMess (V2Ray) / Trojan / Hysteria2</strong></div>
+      <div class="kv-item"><span>适合人群</span><strong>每月流量消耗低的轻度用户</strong></div>
+    </div>
+    <div class="pros-cons">
+      <div class="pros-box">
+        <h4>公开亮点</h4>
+        <ul><li>按量付费不限时长，不用不扣费，避免月付流量到期浪费</li><li>起步门槛较低，适合作为第二条低成本备用梯子</li></ul>
+      </div>
+      <div class="cons-box">
+        <h4>注意事项</h4>
+        <ul><li>线路以公网中转与直连为主，晚高峰表现与专线架构存在差异</li><li>虚拟流量包通常不支持退款，大额囤流量存在周期变动风险</li></ul>
+      </div>
+    </div>
+    <div class="card-footer">
+      <span style="font-size:0.8rem;color:var(--text-muted)">资料核验：2026-12-03</span>
+      <div style="display:flex;gap:0.45rem;flex-wrap:wrap">
+        <a class="btn btn-secondary btn-sm" href="airport/mojie/index.html">资料卡</a>
+        <a class="btn btn-primary btn-sm" href="review/mojie/index.html">查看评测</a>
+      </div>
+    </div>
+  </article>
+<article class="card card-hover">
+    <div class="airport-card-head">
+      <div>
+        <div class="tag-row">
+          <span class="badge badge-warn">公开资料整理（未实测）</span>
+          <span class="badge badge-blue">月付</span>
+        </div>
+        <h3 class="card-title"><a href="airport/flyingbird/index.html">飞鸟机场（FlyingBird）</a></h3>
+      </div>
+      <div class="price-box">
+        <div class="price-value">¥15</div>
+        <div class="price-unit">月付起步</div>
+      </div>
+    </div>
+    <p>采用 IEPL/IPLC 专线架构的商业机场服务，起步月付价格为 ¥15/月（100GB），公开资料覆盖常见亚太与欧美节点并支持主流多协议客户端。</p>
+    <div class="kv-grid">
+      <div class="kv-item"><span>套餐流量</span><strong>100GB / 月起</strong></div>
+      <div class="kv-item"><span>线路类型</span><strong>IEPL / IPLC 国际专线（公开资料）</strong></div>
+      <div class="kv-item"><span>支持协议</span><strong>Shadowsocks / Trojan / VLESS</strong></div>
+      <div class="kv-item"><span>适合人群</span><strong>月付 ¥15–30 预算的个人主力用户</strong></div>
+    </div>
+    <div class="pros-cons">
+      <div class="pros-box">
+        <h4>公开亮点</h4>
+        <ul><li>¥15/月起步即可接入 IEPL/IPLC 专线档位，月付标称每 GB 约 ¥0.15</li><li>支持月付、季付、半年付、年付多种周期，试错成本较低</li></ul>
+      </div>
+      <div class="cons-box">
+        <h4>注意事项</h4>
+        <ul><li>各运营商晚高峰实际吞吐与丢包率尚未经过本站独立实测</li><li>官方访问域名可能受网络环境变动，需警惕仿冒站点</li></ul>
+      </div>
+    </div>
+    <div class="card-footer">
+      <span style="font-size:0.8rem;color:var(--text-muted)">资料核验：2026-12-03</span>
+      <div style="display:flex;gap:0.45rem;flex-wrap:wrap">
+        <a class="btn btn-secondary btn-sm" href="airport/flyingbird/index.html">资料卡</a>
+        <a class="btn btn-primary btn-sm" href="review/flyingbird/index.html">查看评测</a>
+      </div>
+    </div>
+  </article>
+<article class="card card-hover">
+    <div class="airport-card-head">
+      <div>
+        <div class="tag-row">
+          <span class="badge badge-warn">公开资料整理（未实测）</span>
+          <span class="badge badge-blue">月付</span>
+        </div>
+        <h3 class="card-title"><a href="airport/totorocloud/index.html">龙猫云（TotoroCloud）</a></h3>
+      </div>
+      <div class="price-box">
+        <div class="price-value">¥15</div>
+        <div class="price-unit">月付起步</div>
+      </div>
+    </div>
+    <p>以多国内入口接入 IPLC/IEPL 专线为特点的机场服务，基础月付套餐 ¥15/月起（100GB），公开资料显示其支持多设备并发并覆盖常见流媒体与 AI 地区。</p>
+    <div class="kv-grid">
+      <div class="kv-item"><span>套餐流量</span><strong>100GB / 月起</strong></div>
+      <div class="kv-item"><span>线路类型</span><strong>多入口 IPLC / IEPL 专线（公开资料）</strong></div>
+      <div class="kv-item"><span>支持协议</span><strong>Shadowsocks / Trojan</strong></div>
+      <div class="kv-item"><span>适合人群</span><strong>拥有多台设备（电脑+手机+平板）的个人用户</strong></div>
+    </div>
+    <div class="pros-cons">
+      <div class="pros-box">
+        <h4>公开亮点</h4>
+        <ul><li>公开架构采用深港、沪美、沪日等多入口专线，有助于降低单入口中断风险</li><li>入门月付 ¥15/月 100GB，每 GB 单价透明，适合按月先验证</li></ul>
+      </div>
+      <div class="cons-box">
+        <h4>注意事项</h4>
+        <ul><li>流媒体与 AI 解锁可用率随上游 IP 变动，尚未经过本站独立实测</li><li>促销优惠码具有时效性，实际结账价格以官网为准</li></ul>
+      </div>
+    </div>
+    <div class="card-footer">
+      <span style="font-size:0.8rem;color:var(--text-muted)">资料核验：2026-12-03</span>
+      <div style="display:flex;gap:0.45rem;flex-wrap:wrap">
+        <a class="btn btn-secondary btn-sm" href="airport/totorocloud/index.html">资料卡</a>
+        <a class="btn btn-primary btn-sm" href="review/totorocloud/index.html">查看评测</a>
+      </div>
+    </div>
+  </article>
+<article class="card card-hover">
+    <div class="airport-card-head">
+      <div>
+        <div class="tag-row">
+          <span class="badge badge-warn">公开资料整理（部分待核实）</span>
+          <span class="badge badge-blue">月付（另有年付 Air ¥128/年）</span>
+        </div>
+        <h3 class="card-title"><a href="airport/flowercloud/index.html">FlowerCloud（花云）</a></h3>
+      </div>
+      <div class="price-box">
+        <div class="price-value">¥39</div>
+        <div class="price-unit">月付（另有年付 Air ¥128/年）起步</div>
+      </div>
+    </div>
+    <p>运营历史较长的老牌专线机场之一，提供年付入门 Air 套餐与多档月付方案，采用 Shadowsocks 与 Trojan 协议，在订阅链接保护上引入过手动开关等防护策略。</p>
+    <div class="kv-grid">
+      <div class="kv-item"><span>套餐流量</span><strong>月付 Lite 待核实 / Max 1000GB</strong></div>
+      <div class="kv-item"><span>线路类型</span><strong>国际专线架构（含部分实验性低倍率节点，公开资料）</strong></div>
+      <div class="kv-item"><span>支持协议</span><strong>Shadowsocks / Trojan</strong></div>
+      <div class="kv-item"><span>适合人群</span><strong>偏好老牌专线且预算中等偏上的进阶用户</strong></div>
+    </div>
+    <div class="pros-cons">
+      <div class="pros-box">
+        <h4>公开亮点</h4>
+        <ul><li>运营历史相对清晰，在进阶用户群体中具备一定口碑基础</li><li>完整兼容 Clash Verge Rev、Shadowrocket、Surge、Quantumult X 与 sing-box</li></ul>
+      </div>
+      <div class="cons-box">
+        <h4>注意事项</h4>
+        <ul><li>月付入门门槛（¥39/月）高于大众低预算机场</li><li>订阅开关机制增加了新手更新节点订阅的操作步骤</li></ul>
+      </div>
+    </div>
+    <div class="card-footer">
+      <span style="font-size:0.8rem;color:var(--text-muted)">资料核验：2026-12-03</span>
+      <div style="display:flex;gap:0.45rem;flex-wrap:wrap">
+        <a class="btn btn-secondary btn-sm" href="airport/flowercloud/index.html">资料卡</a>
+        <a class="btn btn-primary btn-sm" href="review/flowercloud/index.html">查看评测</a>
+      </div>
+    </div>
+  </article>
+<article class="card card-hover">
+    <div class="airport-card-head">
+      <div>
+        <div class="tag-row">
+          <span class="badge badge-warn">公开资料整理（流量待核实）</span>
+          <span class="badge badge-blue">月付（基础专线）</span>
+        </div>
+        <h3 class="card-title"><a href="airport/wgetcloud/index.html">WgetCloud（全球加速）</a></h3>
+      </div>
+      <div class="price-box">
+        <div class="price-value">¥79</div>
+        <div class="price-unit">月付（基础专线）起步</div>
+      </div>
+    </div>
+    <p>原名 GaCloud，成立于 2021 年的高端全球加速服务商，公开架构为 BGP 入口配合云厂商专线与用户分组机制，主要采用 Trojan 协议，定位跨国办公与高稳定需求人群。</p>
+    <div class="kv-grid">
+      <div class="kv-item"><span>套餐流量</span><strong>最新精确月流量尚未核实</strong></div>
+      <div class="kv-item"><span>线路类型</span><strong>BGP 入口 + 云厂商全球加速专线（公开资料）</strong></div>
+      <div class="kv-item"><span>支持协议</span><strong>Trojan（主力）</strong></div>
+      <div class="kv-item"><span>适合人群</span><strong>跨国远程办公、开发者与出海团队</strong></div>
+    </div>
+    <div class="pros-cons">
+      <div class="pros-box">
+        <h4>公开亮点</h4>
+        <ul><li>公开采用用户分组、动态限速与定期 IP 轮换策略，架构重心偏向稳定性控制</li><li>除主流第三方客户端外，还提供官方定制桌面客户端，降低配置门槛</li></ul>
+      </div>
+      <div class="cons-box">
+        <h4>注意事项</h4>
+        <ul><li>月付起步价 ¥79/月，显著高于大众性价比机场</li><li>公开渠道未统一标明最新精确月流量数值，暂无法直接核算每 GB 单价</li></ul>
+      </div>
+    </div>
+    <div class="card-footer">
+      <span style="font-size:0.8rem;color:var(--text-muted)">资料核验：2026-12-03</span>
+      <div style="display:flex;gap:0.45rem;flex-wrap:wrap">
+        <a class="btn btn-secondary btn-sm" href="airport/wgetcloud/index.html">资料卡</a>
+        <a class="btn btn-primary btn-sm" href="review/wgetcloud/index.html">查看评测</a>
+      </div>
+    </div>
+  </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: 综合排行榜 -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Verified Rankings</span>
+            <h2>2026 综合机场排行榜（公开可核验维度）</h2>
+            <p>排序仅依据方案透明度、计费灵活度、协议覆盖、公开线路架构与入门门槛，不引入未实测网速评分。</p>
+          </div>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+            <a class="btn btn-secondary btn-sm" href="ranking/overall/index.html">综合榜详情</a>
+            <a class="btn btn-primary btn-sm" href="ranking/value/index.html">性价比核算榜</a>
+          </div>
+        </div>
+        <div class="table-wrap"><table>
+    <thead>
+      <tr>
+        <th>排名</th>
+        <th>品牌</th>
+        <th>套餐价格</th>
+        <th>流量</th>
+        <th>线路</th>
+        <th>适合人群与排位说明</th>
+        <th>详情入口</th>
+      </tr>
+    </thead>
+    <tbody><tr>
+      <td><span class="rank-num">1</span></td>
+      <td><strong><a href="airport/flyingbird/index.html">飞鸟机场（FlyingBird）</a></strong><br><span class="badge badge-warn" style="margin-top:0.25rem">公开资料整理（未实测）</span></td>
+      <td>¥15<br><small>月付</small></td>
+      <td>100GB / 月起</td>
+      <td>IEPL / IPLC 国际专线（公开资料）</td>
+      <td>月付 ¥15–30 预算的个人主力用户<br><small style="color:var(--text-muted)">月付 ¥15 起接入 IEPL/IPLC 专线，多协议兼容、周期透明</small></td>
+      <td>
+        <a class="btn btn-secondary btn-sm" href="airport/flyingbird/index.html">资料</a>
+        <a class="btn btn-primary btn-sm" href="review/flyingbird/index.html">评测</a>
+      </td>
+    </tr><tr>
+      <td><span class="rank-num">2</span></td>
+      <td><strong><a href="airport/totorocloud/index.html">龙猫云（TotoroCloud）</a></strong><br><span class="badge badge-warn" style="margin-top:0.25rem">公开资料整理（未实测）</span></td>
+      <td>¥15<br><small>月付</small></td>
+      <td>100GB / 月起</td>
+      <td>多入口 IPLC / IEPL 专线（公开资料）</td>
+      <td>拥有多台设备（电脑+手机+平板）的个人用户<br><small style="color:var(--text-muted)">月付 ¥15 起多入口专线架构，公开资料标注支持多终端</small></td>
+      <td>
+        <a class="btn btn-secondary btn-sm" href="airport/totorocloud/index.html">资料</a>
+        <a class="btn btn-primary btn-sm" href="review/totorocloud/index.html">评测</a>
+      </td>
+    </tr><tr>
+      <td><span class="rank-num">3</span></td>
+      <td><strong><a href="airport/mojie/index.html">魔戒机场（Mojie）</a></strong><br><span class="badge badge-warn" style="margin-top:0.25rem">公开资料整理（未实测）</span></td>
+      <td>¥19.9<br><small>不限时流量包</small></td>
+      <td>130GB 起（不限时长）</td>
+      <td>直连节点 + 公网隧道中转（公开资料）</td>
+      <td>每月流量消耗低的轻度用户<br><small style="color:var(--text-muted)">按量付费不限时长，轻度用户与备用梯子场景独特</small></td>
+      <td>
+        <a class="btn btn-secondary btn-sm" href="airport/mojie/index.html">资料</a>
+        <a class="btn btn-primary btn-sm" href="review/mojie/index.html">评测</a>
+      </td>
+    </tr><tr>
+      <td><span class="rank-num">4</span></td>
+      <td><strong><a href="airport/flowercloud/index.html">FlowerCloud（花云）</a></strong><br><span class="badge badge-warn" style="margin-top:0.25rem">公开资料整理（部分待核实）</span></td>
+      <td>¥39<br><small>月付（另有年付 Air ¥128/年）</small></td>
+      <td>月付 Lite 待核实 / Max 1000GB</td>
+      <td>国际专线架构（含部分实验性低倍率节点，公开资料）</td>
+      <td>偏好老牌专线且预算中等偏上的进阶用户<br><small style="color:var(--text-muted)">老牌专线体系，Max 档大容量单价低，但入门价较高</small></td>
+      <td>
+        <a class="btn btn-secondary btn-sm" href="airport/flowercloud/index.html">资料</a>
+        <a class="btn btn-primary btn-sm" href="review/flowercloud/index.html">评测</a>
+      </td>
+    </tr><tr>
+      <td><span class="rank-num">5</span></td>
+      <td><strong><a href="airport/wgetcloud/index.html">WgetCloud（全球加速）</a></strong><br><span class="badge badge-warn" style="margin-top:0.25rem">公开资料整理（流量待核实）</span></td>
+      <td>¥79<br><small>月付（基础专线）</small></td>
+      <td>最新精确月流量尚未核实</td>
+      <td>BGP 入口 + 云厂商全球加速专线（公开资料）</td>
+      <td>跨国远程办公、开发者与出海团队<br><small style="color:var(--text-muted)">高端 BGP 专线与官方客户端，但起步价高且流量待核实</small></td>
+      <td>
+        <a class="btn btn-secondary btn-sm" href="airport/wgetcloud/index.html">资料</a>
+        <a class="btn btn-primary btn-sm" href="review/wgetcloud/index.html">评测</a>
+      </td>
+    </tr></tbody>
+  </table></div>
+      </div>
+    </section>
+
+    <!-- Section 6: 按需求选择 -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Choose By Scenario</span>
+            <h2>按真实使用需求选择 VPN 机场专题</h2>
+            <p>不同场景对预算、地区与线路容灾的要求完全不同，进入对应专题查看针对性筛选逻辑。</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="recommend/index.html">查看全部专题 →</a>
+        </div>
+        <div class="grid-3">
+          <article class="card card-hover">
+            <span class="badge badge-blue" style="align-self:flex-start;margin-bottom:0.6rem">预算优先</span>
+            <h3 class="card-title"><a href="recommend/budget/index.html">低预算与性价比机场</a></h3>
+            <p>聚焦 ¥15–20 起步档位与按量不限时流量包，帮你把每一分预算花在刀刃上。</p>
+            <div class="card-footer"><a href="recommend/budget/index.html">进入低预算专题 →</a></div>
+          </article>
+          <article class="card card-hover">
+            <span class="badge badge-blue" style="align-self:flex-start;margin-bottom:0.6rem">专线品质</span>
+            <h3 class="card-title"><a href="recommend/premium/index.html">高端专线机场推荐</a></h3>
+            <p>梳理 BGP 全球加速、用户分组与老牌国际专线架构，适合跨国办公与预算充足用户。</p>
+            <div class="card-footer"><a href="recommend/premium/index.html">进入高端专线专题 →</a></div>
+          </article>
+          <article class="card card-hover">
+            <span class="badge badge-green" style="align-self:flex-start;margin-bottom:0.6rem">零基础上手</span>
+            <h3 class="card-title"><a href="recommend/beginner/index.html">新手入门梯子推荐</a></h3>
+            <p>从选月付套餐到导入订阅链接，提供低门槛试错方案与避坑检查清单。</p>
+            <div class="card-footer"><a href="recommend/beginner/index.html">进入新手入门专题 →</a></div>
+          </article>
+          <article class="card card-hover">
+            <span class="badge badge-blue" style="align-self:flex-start;margin-bottom:0.6rem">多入口容灾</span>
+            <h3 class="card-title"><a href="recommend/stable/index.html">稳定优先机场推荐</a></h3>
+            <p>解析多入口专线、IP 轮换与“主力+按量备用”双节点容灾策略。</p>
+            <div class="card-footer"><a href="recommend/stable/index.html">进入稳定优先专题 →</a></div>
+          </article>
+          <article class="card card-hover">
+            <span class="badge badge-blue" style="align-self:flex-start;margin-bottom:0.6rem">ChatGPT / Claude</span>
+            <h3 class="card-title"><a href="recommend/ai/index.html">AI 服务适用 VPN 节点</a></h3>
+            <p>围绕 OpenAI、Claude、Gemini 的地区支持与 IP 纯净度注意事项筛选合适节点。</p>
+            <div class="card-footer"><a href="recommend/ai/index.html">进入 AI 节点专题 →</a></div>
+          </article>
+          <article class="card card-hover">
+            <span class="badge badge-blue" style="align-self:flex-start;margin-bottom:0.6rem">Netflix / Disney+</span>
+            <h3 class="card-title"><a href="recommend/streaming/index.html">流媒体解锁向机场</a></h3>
+            <p>区分原生 IP 与 DNS 解锁原理，教你挑选支持常见流媒体地区的节点方案。</p>
+            <div class="card-footer"><a href="recommend/streaming/index.html">进入流媒体专题 →</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: 机场比较 -->
+    <section class="section">
+      <div class="container">
+        <div class="card" style="background:linear-gradient(135deg,#eff6ff 0%,#ffffff 100%);border-color:#bfdbfe">
+          <div class="section-head" style="margin-bottom:0.75rem">
+            <div>
+              <span class="section-kicker">Interactive Compare Tool</span>
+              <h2>机场横向比较工具（支持 2–4 家同屏对比）</h2>
+              <p>从统一资料库实时调取价格、套餐流量、每 GB 标称成本、支持协议、节点地区、设备限制及优缺点，支持自由增删候选品牌。</p>
+            </div>
+            <a class="btn btn-primary" href="compare/index.html">立即打开对比工具</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.55rem">
+            <a class="btn btn-secondary btn-sm" href="compare/index.html?brands=flyingbird,totorocloud">对比：飞鸟 vs 龙猫云</a>
+            <a class="btn btn-secondary btn-sm" href="compare/index.html?brands=mojie,flyingbird">对比：魔戒（按量）vs 飞鸟（月付）</a>
+            <a class="btn btn-secondary btn-sm" href="compare/index.html?brands=flowercloud,wgetcloud">对比：花云 vs WgetCloud（高端）</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: 最新深度评测 -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Independent Reviews</span>
+            <h2>最新独立机场评测（结构化资料审查）</h2>
+            <p>每篇评测均严格区分官方公开资料、编辑整理内容与尚未实测项，提供完整套餐表与购买前注意事项。</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="review/index.html">查看全部评测 →</a>
+        </div>
+        <div class="grid-3">
+          <article class="card card-hover">
+            <div class="card-meta"><span>更新：2026-12-03</span><span>公开资料整理（未实测）</span></div>
+            <h3 class="card-title"><a href="review/mojie/index.html">魔戒机场（Mojie）评测：纯按量付费 · 流量不限时长</a></h3>
+            <p>以不限时长、纯流量包按量计费为特色的老牌代理服务，定位偏向轻度跨境查资料用户及主力机场之外的备用方案。</p>
+            <div class="card-footer"><a href="review/mojie/index.html">阅读完整评测 →</a></div>
+          </article>
+<article class="card card-hover">
+            <div class="card-meta"><span>更新：2026-12-03</span><span>公开资料整理（未实测）</span></div>
+            <h3 class="card-title"><a href="review/flyingbird/index.html">飞鸟机场（FlyingBird）评测：IEPL/IPLC 专线 · ¥15/月起步</a></h3>
+            <p>采用 IEPL/IPLC 专线架构的商业机场服务，起步月付价格为 ¥15/月（100GB），公开资料覆盖常见亚太与欧美节点并支持主流多协议客户端。</p>
+            <div class="card-footer"><a href="review/flyingbird/index.html">阅读完整评测 →</a></div>
+          </article>
+<article class="card card-hover">
+            <div class="card-meta"><span>更新：2026-12-03</span><span>公开资料整理（未实测）</span></div>
+            <h3 class="card-title"><a href="review/totorocloud/index.html">龙猫云（TotoroCloud）评测：多入口 IPLC/IEPL · 标称不限设备</a></h3>
+            <p>以多国内入口接入 IPLC/IEPL 专线为特点的机场服务，基础月付套餐 ¥15/月起（100GB），公开资料显示其支持多设备并发并覆盖常见流媒体与 AI 地区。</p>
+            <div class="card-footer"><a href="review/totorocloud/index.html">阅读完整评测 →</a></div>
+          </article>
+<article class="card card-hover">
+            <div class="card-meta"><span>更新：2026-12-03</span><span>公开资料整理（部分待核实）</span></div>
+            <h3 class="card-title"><a href="review/flowercloud/index.html">FlowerCloud（花云）评测：老牌专线机场 · 订阅开关安全机制</a></h3>
+            <p>运营历史较长的老牌专线机场之一，提供年付入门 Air 套餐与多档月付方案，采用 Shadowsocks 与 Trojan 协议，在订阅链接保护上引入过手动开关等防护策略。</p>
+            <div class="card-footer"><a href="review/flowercloud/index.html">阅读完整评测 →</a></div>
+          </article>
+<article class="card card-hover">
+            <div class="card-meta"><span>更新：2026-12-03</span><span>公开资料整理（流量待核实）</span></div>
+            <h3 class="card-title"><a href="review/wgetcloud/index.html">WgetCloud（全球加速）评测：高端 BGP + 专线 · 分组与 IP 轮换</a></h3>
+            <p>原名 GaCloud，成立于 2021 年的高端全球加速服务商，公开架构为 BGP 入口配合云厂商专线与用户分组机制，主要采用 Trojan 协议，定位跨国办公与高稳定需求人群。</p>
+            <div class="card-footer"><a href="review/wgetcloud/index.html">阅读完整评测 →</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: 教程中心 -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Setup Guides</span>
+            <h2>全平台客户端使用教程中心</h2>
+            <p>覆盖桌面端与移动端主流开源及商业客户端，从下载安装、导入订阅到规则分流一步到位。</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="guides/index.html">进入教程中心 →</a>
+        </div>
+        <div class="grid-4">
+          <article class="card card-hover">
+            <span class="badge badge-blue" style="align-self:flex-start;margin-bottom:0.5rem">Windows</span>
+            <h3 class="card-title"><a href="guides/windows/index.html">Windows 机场教程</a></h3>
+            <p>Clash Verge Rev 与 v2rayN 安装、导入订阅链接、开启系统代理与 TUN 模式详解。</p>
+            <div class="card-footer"><a href="guides/windows/index.html">查看步骤 →</a></div>
+          </article>
+          <article class="card card-hover">
+            <span class="badge badge-green" style="align-self:flex-start;margin-bottom:0.5rem">Android</span>
+            <h3 class="card-title"><a href="guides/android/index.html">Android 安卓教程</a></h3>
+            <p>Clash Meta for Android 与 v2rayNG 配置方法、后台保活与分应用代理设置。</p>
+            <div class="card-footer"><a href="guides/android/index.html">查看步骤 →</a></div>
+          </article>
+          <article class="card card-hover">
+            <span class="badge badge-blue" style="align-self:flex-start;margin-bottom:0.5rem">iOS / iPhone</span>
+            <h3 class="card-title"><a href="guides/ios/index.html">iOS 小火箭教程</a></h3>
+            <p>外区 Apple ID 注意事项、Shadowrocket（小火箭）与 Stash 节点导入与规则模式。</p>
+            <div class="card-footer"><a href="guides/ios/index.html">查看步骤 →</a></div>
+          </article>
+          <article class="card card-hover">
+            <span class="badge badge-neutral" style="align-self:flex-start;margin-bottom:0.5rem">macOS</span>
+            <h3 class="card-title"><a href="guides/macos/index.html">macOS 苹果电脑教程</a></h3>
+            <p>Apple Silicon 与 Intel 芯片客户端选型、Clash Verge Rev / Stash / Surge 配置要点。</p>
+            <div class="card-footer"><a href="guides/macos/index.html">查看步骤 →</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: 知识百科 -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Knowledge Glossary</span>
+            <h2>代理网络与机场节点知识百科</h2>
+            <p>用通俗易懂的中文讲清楚 IEPL 专线、传输协议、流量倍率、订阅链接与原生 IP 等核心概念。</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="glossary/index.html">浏览全部词条 →</a>
+        </div>
+        <div class="grid-3">
+          <article class="card card-hover">
+            <h3 class="card-title"><a href="glossary/iepl-iplc/index.html">什么是 IEPL 与 IPLC 国际专线？</a></h3>
+            <p>拆解直连、公网中转与国际专线的路由路径差异，理解为何专线价格与稳定性不同。</p>
+          </article>
+          <article class="card card-hover">
+            <h3 class="card-title"><a href="glossary/protocols-ss-trojan-vless-hy2/index.html">SS / Trojan / VLESS / Hysteria2 区别</a></h3>
+            <p>对比四大主流代理协议的加密特征、抗丢包表现以及主流客户端支持情况。</p>
+          </article>
+          <article class="card card-hover">
+            <h3 class="card-title"><a href="glossary/traffic-multiplier/index.html">什么是机场节点倍率（0.2x / 1x / 2x）？</a></h3>
+            <p>学会计算高倍率与低倍率节点的真实流量消耗，避免套餐流量莫名快速见底。</p>
+          </article>
+          <article class="card card-hover">
+            <h3 class="card-title"><a href="glossary/subscription-link/index.html">什么是机场订阅链接？</a></h3>
+            <p>解释订阅 URL 的工作机制、Clash/Base64 格式区别及如何防止订阅泄露。</p>
+          </article>
+          <article class="card card-hover">
+            <h3 class="card-title"><a href="glossary/native-ip-and-unlock/index.html">原生 IP 与流媒体 / AI 解锁原理</a></h3>
+            <p>理解广播 IP、原生 IP 与 DNS 解锁的差异，以及为何部分节点会触发 AI 平台验证。</p>
+          </article>
+          <article class="card card-hover">
+            <h3 class="card-title"><a href="guides/subscription-safety/index.html">订阅更新失败与安全维护指南</a></h3>
+            <p>针对域名屏蔽、本地 DNS 污染与订阅泄露的实用排查步骤。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 11: 最新文章 -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Editorial Guides</span>
+            <h2>最新深度选购文章</h2>
+            <p>围绕真实搜索疑问撰写的系统性指南，避免模板化堆词与无意义空话。</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="blog/index.html">查看全部文章 →</a>
+        </div>
+        <div class="grid-3">
+          <article class="card card-hover">
+            <div class="card-meta"><span>发布：2026-12-03</span><span>选购指南</span></div>
+            <h3 class="card-title"><a href="blog/how-to-choose-airport/index.html">2026 机场选购完全指南：看懂线路、协议与计费</a></h3>
+            <p>建立一套可复用的 5 步评估清单，从需求画像到风险控制全面避坑。</p>
+          </article>
+          <article class="card card-hover">
+            <div class="card-meta"><span>发布：2026-12-03</span><span>概念对比</span></div>
+            <h3 class="card-title"><a href="blog/airport-vs-traditional-vpn/index.html">VPN 机场与传统商业 VPN 有什么区别？</a></h3>
+            <p>从底层协议、规则分流、价格体系与使用门槛四个维度客观对比两类工具。</p>
+          </article>
+          <article class="card card-hover">
+            <div class="card-meta"><span>发布：2026-12-03</span><span>成本核算</span></div>
+            <h3 class="card-title"><a href="blog/how-to-calculate-gb-cost/index.html">如何科学计算机场每 GB 真实流量成本？</a></h3>
+            <p>结合真实案例演示月付、年付、倍率与不限时按量包的统一核算方法。</p>
+          </article>
+          <article class="card card-hover">
+            <div class="card-meta"><span>发布：2026-12-03</span><span>风控策略</span></div>
+            <h3 class="card-title"><a href="blog/monthly-vs-annual-plan/index.html">买机场选月付还是年付？务实风控对比</a></h3>
+            <p>拆解年付折扣背后的流动性与服务变动风险，给出分阶段续费建议。</p>
+          </article>
+          <article class="card card-hover">
+            <div class="card-meta"><span>发布：2026-12-03</span><span>AI 场景</span></div>
+            <h3 class="card-title"><a href="blog/ai-vpn-node-selection-guide/index.html">使用 ChatGPT 与 Claude 如何挑选 VPN 节点？</a></h3>
+            <p>分析地区政策、固定出口策略与常见风控触发原因，提升 AI 工具访问稳定性。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 12: FAQ -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Frequently Asked Questions</span>
+            <h2>机场推荐与 VPN 节点常见问题</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>新手第一次选机场推荐或梯子推荐，应该优先看什么？</summary>
+            <div class="faq-body">优先看三个可验证指标：是否支持低门槛月付或小额不限时流量包、是否支持 Clash/Shadowrocket 等标准协议、以及官网是否清楚写明流量重置周期与设备限制。建议先买一个月体验本地宽带晚高峰表现，切忌首次就重金购入长期年付。</div>
+          </details>
+          <details class="faq-item">
+            <summary>VPN 机场和传统商业 VPN 有什么区别？</summary>
+            <div class="faq-body">传统商业 VPN（如采用 WireGuard/OpenVPN 协议）偏重整机加密与隐私保护，往往缺少精细的国内直连分流规则；中文机场服务多采用 Shadowsocks、Trojan、VLESS、Hysteria2 等轻量代理协议，配合 Clash、Shadowrocket 等客户端可实现国内外网站自动分流，且通常提供亚太低延迟线路。</div>
+          </details>
+          <details class="faq-item">
+            <summary>为什么你们的性价比机场排行榜把不限时流量包和月付分开？</summary>
+            <div class="faq-body">月付套餐每月重置流量、到期清零，适合稳定高频消耗者；不限时流量包（如魔戒机场）可跨数月甚至更久使用，适合轻度用户或备用线路。二者使用模型不同，直接混在同一张表里按单价排名会误导读者，因此本站坚持分类展示并注明倍率说明。</div>
+          </details>
+          <details class="faq-item">
+            <summary>为什么本站资料卡片里会看到“尚未核实”或“公开资料整理（未实测）”？</summary>
+            <div class="faq-body">依据本站 <a href="editorial-policy/index.html">编辑政策</a>，凡未在本站完成独立网络实测或官网未统一公开的参数，一律如实标注，绝不编造网速数字、虚假延迟或好评。随着后续实际核验补充，对应字段会注明核验日期并更新。</div>
+          </details>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="footer-brand" href="index.html">AIVPN.world</a>
+          <p>面向中文用户的独立机场节点资料库与代理网络选购资讯站。坚持公开资料核验、明确区分实测与官方信息，不虚构测速结果与用户评价。</p>
+        </div>
+        <div class="footer-col">
+          <h3>核心导航</h3>
+          <ul>
+            <li><a href="recommend/index.html">机场推荐专题</a></li>
+            <li><a href="ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="ranking/value/index.html">性价比机场排行</a></li>
+            <li><a href="airport/index.html">机场节点资料库</a></li>
+            <li><a href="compare/index.html">机场横向对比</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>教程与百科</h3>
+          <ul>
+            <li><a href="guides/windows/index.html">Windows 机场教程</a></li>
+            <li><a href="guides/android/index.html">Android 安卓教程</a></li>
+            <li><a href="guides/ios/index.html">iOS 小火箭教程</a></li>
+            <li><a href="guides/macos/index.html">macOS 客户端教程</a></li>
+            <li><a href="glossary/index.html">代理网络知识百科</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>站点规范</h3>
+          <ul>
+            <li><a href="editorial-policy/index.html">编辑政策与评分依据</a></li>
+            <li><a href="about/index.html">关于我们</a></li>
+            <li><a href="contact/index.html">联系方式与勘误</a></li>
+            <li><a href="privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="disclaimer/index.html">免责声明</a></li>
+            <li><a href="sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AIVPN.world · 静态 HTML 结构化中文科技资讯门户</span>
+        <span>信息核验更新日期：2026-12-03 · 仅供技术研究与合规网络信息参考</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="search-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <input type="search" id="site-search-input" placeholder="搜索机场名称、性价比排行、协议、教程或关键词..." autocomplete="off">
+        <button type="button" class="icon-btn" id="search-close-btn">关闭</button>
+      </div>
+      <div class="modal-results" id="site-search-results"></div>
+    </div>
+  </div>
+
+  <script src="js/site-data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

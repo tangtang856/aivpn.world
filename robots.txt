@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /scripts/
+Disallow: /docs/
+Disallow: /src/
+
+Sitemap: https://aivpn.world/sitemap-index.xml

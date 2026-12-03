@@ -1,0 +1,42 @@
+Keyword,Intent,Target URL,Page Type,Priority,Title,H1
+机场推荐,Commercial / Core Hub,https://aivpn.world/,Homepage,P0,2026 机场推荐与 VPN 节点评测指南 - 性价比机场排行与梯子对比 | AIVPN.world,2026 机场推荐与 VPN 节点选购指南：性价比排行与结构化资料库
+机场节点,Commercial / Informational,https://aivpn.world/airport/,Airport Directory,P0,机场节点资料库：线路类型、协议与地区分布一览 | AIVPN.world,机场节点与服务商结构化资料库
+性价比机场,Commercial Investigation,https://aivpn.world/ranking/value/,Ranking Page,P0,2026 性价比机场排行榜：按每 GB 成本透明核算 | AIVPN.world,2026 性价比机场排行榜（每 GB 流量成本核算）
+梯子推荐,Commercial / Beginner,https://aivpn.world/recommend/beginner/,Recommend Hub,P0,新手梯子推荐与入门选购指南：低门槛稳定上手方案 | AIVPN.world,新手梯子推荐：从零看懂机场套餐与客户端配置
+vpn,Informational / Comparison,https://aivpn.world/blog/airport-vs-traditional-vpn/,Blog Article,P0,VPN 与机场有什么区别？协议架构、速度与使用场景对比 | AIVPN.world,VPN 与机场有什么区别？架构原理与适用场景全面对比
+vpn机场,Commercial / Hub,https://aivpn.world/recommend/,Recommend Index,P0,VPN 机场推荐专题中心：按预算、线路与场景精准筛选 | AIVPN.world,VPN 机场推荐专题：按真实使用场景选择合适方案
+vpn节点,Informational / Scenario,https://aivpn.world/recommend/ai/,Recommend Hub,P0,AI 服务适用 VPN 节点推荐：ChatGPT 与 Claude 地区与线路选择 | AIVPN.world,AI 服务适用 VPN 节点与机场选型指南
+vpn推荐,Commercial / Overall,https://aivpn.world/ranking/overall/,Ranking Page,P0,2026 综合机场与 VPN 推荐排行榜：公开可核验维度对比 | AIVPN.world,2026 综合机场与 VPN 推荐排行榜
+便宜机场推荐,Commercial Investigation,https://aivpn.world/recommend/budget/,Recommend Hub,P1,低预算机场推荐：月付低门槛与按量付费方案整理 | AIVPN.world,低预算机场推荐与省钱选型方案
+高端专线机场,Commercial Investigation,https://aivpn.world/recommend/premium/,Recommend Hub,P1,高端专线机场推荐：IPLC/IEPL 与 BGP 加速架构解析 | AIVPN.world,高端专线机场推荐与专线架构选型
+稳定机场推荐,Commercial Investigation,https://aivpn.world/recommend/stable/,Recommend Hub,P1,稳定优先机场推荐：多入口容灾与晚高峰选购思路 | AIVPN.world,稳定优先机场推荐：如何筛选晚高峰抗波动线路
+流媒体解锁机场,Commercial Investigation,https://aivpn.world/recommend/streaming/,Recommend Hub,P1,流媒体解锁机场推荐：Netflix 与 Disney+ 节点选择要点 | AIVPN.world,流媒体适用机场与解锁节点选购指南
+低预算机场排行,Commercial Investigation,https://aivpn.world/ranking/budget/,Ranking Page,P1,低预算机场排行榜：入门起步价与小额试错方案对比 | AIVPN.world,低预算与入门级机场排行榜
+稳定机场排行,Commercial Investigation,https://aivpn.world/ranking/stable/,Ranking Page,P1,专线与稳定架构机场排行榜：线路机制公开对比 | AIVPN.world,专线与稳定架构机场排行榜
+机场横向对比,Commercial / Tool,https://aivpn.world/compare/,Compare Tool,P1,机场横向对比工具：价格、流量、每 GB 成本与协议同屏比较 | AIVPN.world,机场与 VPN 服务横向对比工具
+机场评测,Commercial Investigation,https://aivpn.world/review/,Review Index,P1,独立机场评测中心：区分官方公开资料与核验状态 | AIVPN.world,独立机场评测中心
+魔戒机场评测,Brand Review,https://aivpn.world/review/mojie/,Review Page,P1,魔戒机场评测：不限时长按量付费流量包适合谁？ | AIVPN.world,魔戒机场评测：按量付费不限时长方案深度分析
+飞鸟机场评测,Brand Review,https://aivpn.world/review/flyingbird/,Review Page,P1,飞鸟机场评测：IEPL 专线套餐价格、协议与节点梳理 | AIVPN.world,飞鸟机场评测：IEPL 专线性价比与套餐结构分析
+龙猫云评测,Brand Review,https://aivpn.world/review/totorocloud/,Review Page,P1,龙猫云评测：多入口 IPLC/IEPL 专线方案与适用人群 | AIVPN.world,龙猫云（TotoroCloud）评测：多入口专线架构梳理
+花云机场评测,Brand Review,https://aivpn.world/review/flowercloud/,Review Page,P1,FlowerCloud 花云机场评测：套餐档位与订阅安全机制解析 | AIVPN.world,FlowerCloud（花云）评测：老牌专线机场套餐与机制解析
+WgetCloud评测,Brand Review,https://aivpn.world/review/wgetcloud/,Review Page,P1,WgetCloud 全球加速评测：高端 BGP 专线定位与费用权衡 | AIVPN.world,WgetCloud 全球加速评测：高端专线架构与成本分析
+魔戒机场资料,Brand Profile,https://aivpn.world/airport/mojie/,Airport Profile,P2,魔戒机场（Mojie）资料卡：套餐价格、协议与注意事项 | AIVPN.world,魔戒机场（Mojie）结构化资料卡
+飞鸟机场资料,Brand Profile,https://aivpn.world/airport/flyingbird/,Airport Profile,P2,飞鸟机场（FlyingBird）资料卡：套餐、线路与协议参数 | AIVPN.world,飞鸟机场（FlyingBird）结构化资料卡
+龙猫云资料,Brand Profile,https://aivpn.world/airport/totorocloud/,Airport Profile,P2,龙猫云（TotoroCloud）资料卡：套餐价格与节点地区 | AIVPN.world,龙猫云（TotoroCloud）结构化资料卡
+花云资料,Brand Profile,https://aivpn.world/airport/flowercloud/,Airport Profile,P2,FlowerCloud 花云资料卡：套餐流量、倍率与协议说明 | AIVPN.world,FlowerCloud（花云）结构化资料卡
+WgetCloud资料,Brand Profile,https://aivpn.world/airport/wgetcloud/,Airport Profile,P2,WgetCloud 全球加速资料卡：专线档位、协议与地区覆盖 | AIVPN.world,WgetCloud（全球加速）结构化资料卡
+机场使用教程,Tutorial Hub,https://aivpn.world/guides/,Guides Index,P1,全平台机场使用教程中心：Windows、Android、iOS、macOS | AIVPN.world,全平台机场与 VPN 节点使用教程中心
+Windows机场教程,Tutorial,https://aivpn.world/guides/windows/,Tutorial Page,P1,Windows 机场使用教程：Clash Verge Rev 与 v2rayN 配置步骤 | AIVPN.world,Windows 电脑配置机场节点完整教程
+安卓机场教程,Tutorial,https://aivpn.world/guides/android/,Tutorial Page,P1,Android 安卓机场教程：Clash Meta 与 v2rayNG 导入订阅指南 | AIVPN.world,Android 安卓手机使用机场节点教程
+iOS小火箭教程,Tutorial,https://aivpn.world/guides/ios/,Tutorial Page,P1,iOS 机场使用教程：Shadowrocket 小火箭与 Stash 配置说明 | AIVPN.world,iOS / iPhone 配置机场节点与小火箭教程
+macOS机场教程,Tutorial,https://aivpn.world/guides/macos/,Tutorial Page,P1,macOS 机场使用教程：Clash Verge Rev、Stash 与 Surge 上手指南 | AIVPN.world,macOS 苹果电脑机场客户端配置教程
+机场订阅安全教程,Tutorial,https://aivpn.world/guides/subscription-safety/,Tutorial Page,P2,机场订阅链接安全与维护教程：更新失败排查与防泄露建议 | AIVPN.world,机场订阅链接管理、排查与安全维护教程
+机场怎么选,Question / Guide,https://aivpn.world/blog/how-to-choose-airport/,Blog Article,P1,2026 机场怎么选不踩坑？从线路、协议到计费的完整指南 | AIVPN.world,2026 机场选购完全指南：看懂线路、协议与计费规则
+机场每GB价格怎么算,Question / Guide,https://aivpn.world/blog/how-to-calculate-gb-cost/,Blog Article,P1,性价比机场怎么算每 GB 成本？月付、年付、倍率与按量对比 | AIVPN.world,如何科学计算机场每 GB 真实流量成本？
+机场月付还是年付,Question / Guide,https://aivpn.world/blog/monthly-vs-annual-plan/,Blog Article,P2,买机场选月付还是年付？不同周期风险与省钱权衡分析 | AIVPN.world,机场套餐选月付还是年付？务实风控与成本对比
+ChatGPT选什么VPN节点,Question / Guide,https://aivpn.world/blog/ai-vpn-node-selection-guide/,Blog Article,P1,使用 ChatGPT 与 Claude 如何挑选 VPN 节点？地区与 IP 建议 | AIVPN.world,使用 AI 服务如何挑选稳定的 VPN 节点与地区？
+什么是IEPL专线,Glossary / Informational,https://aivpn.world/glossary/iepl-iplc/,Glossary Entry,P2,什么是 IEPL 与 IPLC 专线？机场线路类型全解析 | AIVPN.world,什么是 IEPL 与 IPLC 国际专线？
+Shadowsocks Trojan VLESS区别,Glossary / Informational,https://aivpn.world/glossary/protocols-ss-trojan-vless-hy2/,Glossary Entry,P2,Shadowsocks、Trojan、VLESS 与 Hysteria2 协议有什么区别？ | AIVPN.world,常见代理协议解析：SS、Trojan、VLESS 与 Hysteria2
+机场节点倍率是什么,Glossary / Informational,https://aivpn.world/glossary/traffic-multiplier/,Glossary Entry,P2,什么是机场节点倍率？0.2x、1x 与 2x 流量计算规则详解 | AIVPN.world,什么是机场节点倍率（Traffic Multiplier）？
+机场订阅链接是什么,Glossary / Informational,https://aivpn.world/glossary/subscription-link/,Glossary Entry,P2,什么是机场订阅链接（Subscription URL）？原理与使用规范 | AIVPN.world,什么是机场订阅链接（Subscription URL）？
+原生IP与流媒体解锁,Glossary / Informational,https://aivpn.world/glossary/native-ip-and-unlock/,Glossary Entry,P2,什么是原生 IP、家宽 IP 与 DNS 流媒体解锁？ | AIVPN.world,什么是原生 IP 与流媒体/AI 地区解锁？

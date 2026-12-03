@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Android 安卓机场教程：Clash Meta 与 v2rayNG 导入订阅指南 | AIVPN.world</title>
+  <meta name="description" content="Android 安卓手机配置机场节点与 VPN 订阅的实用步骤：介绍 Clash Meta for Android 与 v2rayNG 的导入、分应用代理与后台保活设置。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aivpn.world/guides/android/">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AIVPN.world">
+  <meta property="og:title" content="Android 安卓机场教程：Clash Meta 与 v2rayNG 导入订阅指南 | AIVPN.world">
+  <meta property="og:description" content="Android 安卓手机配置机场节点与 VPN 订阅的实用步骤：介绍 Clash Meta for Android 与 v2rayNG 的导入、分应用代理与后台保活设置。">
+  <meta property="og:url" content="https://aivpn.world/guides/android/">
+  <meta property="og:image" content="https://aivpn.world/img/og-cover.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Android 安卓机场教程：Clash Meta 与 v2rayNG 导入订阅指南 | AIVPN.world">
+  <meta name="twitter:description" content="Android 安卓手机配置机场节点与 VPN 订阅的实用步骤：介绍 Clash Meta for Android 与 v2rayNG 的导入、分应用代理与后台保活设置。">
+  <meta name="twitter:image" content="https://aivpn.world/img/og-cover.svg">
+  <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "AIVPN.world",
+  "url": "https://aivpn.world/",
+  "logo": "https://aivpn.world/img/favicon.svg",
+  "description": "中文机场推荐、VPN 节点结构化资料库、性价比核算与跨平台客户端配置资讯门户。"
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://aivpn.world/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用教程",
+      "item": "https://aivpn.world/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Android 安卓手机使用机场节点教程",
+      "item": "https://aivpn.world/guides/android/"
+    }
+  ]
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Android 安卓手机使用机场节点教程",
+  "description": "Android 安卓手机配置机场节点与 VPN 订阅的实用步骤：介绍 Clash Meta for Android 与 v2rayNG 的导入、分应用代理与后台保活设置。",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "mainEntityOfPage": "https://aivpn.world/guides/android/",
+  "author": {
+    "@type": "Organization",
+    "name": "AIVPN.world 编辑组"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AIVPN.world"
+  }
+}
+</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AIVPN.world</span>
+        <span class="brand-sub">节点资料库</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="站内搜索">搜索</button>
+        <button type="button" class="icon-btn menu-toggle" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav">菜单</button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="移动端导航">
+      <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a><a href="../../airport/index.html">机场资料库</a><a href="../../glossary/index.html">知识百科</a>
+    </nav>
+  </header>
+
+  <nav class="breadcrumbs" aria-label="面包屑导航"><div class="container"><ol><li><a href="../../index.html">首页</a></li><li><a href="../../guides/index.html">使用教程</a></li><li aria-current="page">Android 安卓手机使用机场节点教程</li></ol></div></nav>
+
+  <main id="main-content">
+    
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-kicker">Android 教程</span>
+        <h1>Android 安卓手机使用机场节点教程</h1>
+        <p class="hero-lead">Android 安卓手机配置机场节点与 VPN 订阅的实用步骤：介绍 Clash Meta for Android 与 v2rayNG 的导入、分应用代理与后台保活设置。</p>
+        <div class="page-meta-bar">
+          <span>发布日期：2026-12-03</span>
+          <span>最后更新：2026-12-03</span>
+          <span>栏目：使用教程</span>
+        </div>
+      </div>
+    </section>
+    <div class="container content-layout">
+      <article class="prose">
+        
+        <h2 id="direct">安卓手机优先选哪款代理软件？</h2>
+        <div class="callout">
+          <p style="margin:0">安卓端推荐使用开源客户端 <strong>Clash Meta for Android（FlClash / CMFA）</strong> 或 <strong>v2rayNG</strong>。前者支持机场下发的完整分流规则，开箱即用；后者轻量省电、对单一 VLESS / Hysteria2 / VMess 节点兼容性强。</p>
+        </div>
+
+        <h2 id="cmfa">一、Clash Meta for Android 导入与启动</h2>
+        <ol>
+          <li><strong>下载正版 APK</strong>：通过 GitHub 官方 Release 下载对应手机架构的版本（近几年主流安卓手机均为 <code>arm64-v8a</code>）。</li>
+          <li><strong>导入订阅</strong>：点击首页【配置】→ 右上角【+】→ 选择【从 URL 导入】→ 粘贴机场 Clash 订阅链接，填写易识别的名称，设置自动更新间隔（如 1440 分钟即每天一次），点击右上角保存。</li>
+          <li><strong>激活配置并启动</strong>：勾选刚刚导入的配置返回主界面，点击顶部【已停止】卡片启动代理，首次启动需允许系统的“网络连接（VPN）请求”。</li>
+          <li><strong>切换节点</strong>：点击【代理】页即可测延迟并切换地区节点，保持顶部为“规则模式”可避免国内 App 绕路。</li>
+        </ol>
+
+        <h2 id="v2rayng">二、v2rayNG 简明配置流程</h2>
+        <p>打开 v2rayNG → 点击左上角菜单进入【订阅分组设置】→ 新增机场订阅链接 → 返回主界面点击右上角三点菜单选择【更新订阅】→ 在【设置】中将路由模式改为“绕过局域网及大陆地址”→ 选中目标节点并点击右下角连接按钮即可。</p>
+
+        <h2 id="battery">三、国产安卓手机后台保活与分应用代理</h2>
+        <ul>
+          <li><strong>关闭电池优化</strong>：在手机系统【应用管理】中将代理客户端的省电策略改为“无限制”，并在最近任务界面“锁定”该应用，防止切后台几分钟后断连。</li>
+          <li><strong>分应用代理（绕过国内银行/支付 App）</strong>：在客户端【覆写 / 访问控制】中可将网银、政务及高流量国内视频软件加入白名单，只让需要的海外应用走代理，既省电又减少风控干扰。</li>
+        </ul>
+        <p>了解更多协议差异与节点选择逻辑，可阅读 <a href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">代理协议对比百科</a> 与 <a href="../../blog/how-to-choose-airport/index.html">机场选购完全指南</a>。</p>
+      
+      </article>
+      <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#direct">安卓客户端怎么选</a></li><li><a href="#cmfa">Clash Meta 配置步骤</a></li><li><a href="#v2rayng">v2rayNG 配置步骤</a></li><li><a href="#battery">后台保活与分应用代理</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../glossary/subscription-link/index.html">订阅链接基础知识百科</a></li><li><a href="../../guides/windows/index.html">Windows 机场配置教程</a></li><li><a href="../../guides/ios/index.html">iOS 小火箭使用教程</a></li><li><a href="../../recommend/budget/index.html">低预算机场推荐专题</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+    <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
+    <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
+    <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>
+    <li><a href="../../editorial-policy/index.html">公开评分依据与资料标注规范</a></li>
+  </ul></div></aside>
+    </div>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="footer-brand" href="../../index.html">AIVPN.world</a>
+          <p>面向中文用户的独立机场节点资料库与代理网络选购资讯站。坚持公开资料核验、明确区分实测与官方信息，不虚构测速结果与用户评价。</p>
+        </div>
+        <div class="footer-col">
+          <h3>核心导航</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比机场排行</a></li>
+            <li><a href="../../airport/index.html">机场节点资料库</a></li>
+            <li><a href="../../compare/index.html">机场横向对比</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>教程与百科</h3>
+          <ul>
+            <li><a href="../../guides/windows/index.html">Windows 机场教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 安卓教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 小火箭教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 客户端教程</a></li>
+            <li><a href="../../glossary/index.html">代理网络知识百科</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>站点规范</h3>
+          <ul>
+            <li><a href="../../editorial-policy/index.html">编辑政策与评分依据</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式与勘误</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AIVPN.world · 静态 HTML 结构化中文科技资讯门户</span>
+        <span>信息核验更新日期：2026-12-03 · 仅供技术研究与合规网络信息参考</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="search-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <input type="search" id="site-search-input" placeholder="搜索机场名称、性价比排行、协议、教程或关键词..." autocomplete="off">
+        <button type="button" class="icon-btn" id="search-close-btn">关闭</button>
+      </div>
+      <div class="modal-results" id="site-search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/site-data.js" defer></script>
+  <script src="../../js/app.js" defer></script>
+</body>
+</html>
