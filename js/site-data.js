@@ -374,7 +374,7 @@ window.AIVPN_DATA = {
       "name": "跨界",
       "slug": "kuajie",
       "shortTagline": "全专线架构 · ¥20/月起 120GB",
-      "affiliateUrl": "https://vip02.kuajieaff.com/#/?code=CpJKZicY",
+      "affiliateUrl": "https://vip02.kuajieaff.com/#/?code=gUdHVaoC",
       "startingPrice": 20,
       "startingBillingLabel": "月付",
       "currency": "CNY",
