@@ -34,7 +34,7 @@
     } catch (err) {
       // ignore
     }
-    return ["breezenet", "yinxingren", "feiv"];
+    return ["breezenet", "muguang", "feimaoyun"];
   }
 
   var selectedIds = getInitialSelection();
@@ -257,7 +257,7 @@
 
   if (resetBtn) {
     resetBtn.addEventListener("click", function () {
-      selectedIds = ["breezenet", "yinxingren", "feiv"];
+      selectedIds = ["breezenet", "muguang", "feimaoyun"];
       renderAll();
     });
   }
