@@ -103,60 +103,52 @@
 
   <main id="main-content">
     
-    <section class="page-hero">
-      <div class="container">
-        <span class="section-kicker">Windows 教程</span>
-        <h1>Windows 电脑配置机场节点完整教程</h1>
-        <p class="hero-lead">面向 Windows 10/11 用户的机场节点上手指南：详解 Clash Verge Rev 与 v2rayN 的下载、订阅链接导入、规则分流模式与 TUN 全局接管设置。</p>
-        <div class="page-meta-bar">
-          <span>发布日期：2026-12-03</span>
-          <span>最后更新：2026-12-03</span>
-          <span>栏目：使用教程</span>
+      <section class="page-hero">
+        <div class="container">
+          <span class="section-kicker">Windows 教程</span>
+          <h1>Windows 电脑配置机场节点完整教程</h1>
+          <p class="hero-lead">面向 Windows 10/11 用户的机场节点上手指南：详解 Clash Verge Rev 与 v2rayN 的下载、订阅链接导入、规则分流模式与 TUN 全局接管设置。</p>
+          <div class="page-meta-bar">
+            <span>发布日期：2026-12-03</span>
+            <span>最后更新：2026-12-03</span>
+            <span>分类：桌面端配置</span>
+          </div>
         </div>
-      </div>
-    </section>
-    <div class="container content-layout">
-      <article class="prose">
-        
-        <h2 id="direct">快速结论：Windows 首选哪款客户端？</h2>
-        <div class="callout">
-          <p style="margin:0">绝大多数 Windows 10/11 用户优先推荐使用开源社区维护的 <strong>Clash Verge Rev</strong>（基于 Mihomo 内核，界面直观、原生支持 Clash 订阅与规则分流）；如果偏好轻量传统界面或经常使用 VLESS/Hysteria2 单节点，可选 <strong>v2rayN</strong>。</p>
-        </div>
-        <p>在下载客户端前，请先确认你已从机场官网获取到对应的<strong>订阅链接（Subscription URL）</strong>。尚未选购套餐的新手可先查阅 <a href="../../recommend/beginner/index.html">新手梯子推荐指南</a>。</p>
-
-        <h2 id="clash-verge">一、Clash Verge Rev 配置四步流程</h2>
-        <ol>
-          <li><strong>从官方开源仓库下载安装包</strong>：在 GitHub 官方发布页选择 <code>x64-setup.exe</code>（主流 64 位 Windows），切勿从不明第三方下载站获取修改版安装包。</li>
-          <li><strong>导入订阅链接</strong>：打开软件左侧【订阅（Profiles）】栏，粘贴机场面板提供的 Clash 订阅地址，点击【导入】。导入成功后点击该配置卡片使其高亮激活。</li>
-          <li><strong>选择节点与分流模式</strong>：切换到【代理（Proxies）】栏，确认顶部模式为 <strong>规则（Rule）</strong>。规则模式下国内网站直连、海外网站走代理，兼顾速度与流量节省。然后在节点分组中挑选延迟较低的香港、日本、新加坡或美国节点。</li>
-          <li><strong>开启系统代理</strong>：进入【设置（Settings）】，打开 <strong>系统代理（System Proxy）</strong> 开关。此时浏览器（Chrome / Edge / Firefox）即可正常通过所选机场节点访问海外网络。</li>
-        </ol>
-
-        <h2 id="v2rayn">二、v2rayN 基础配置要点</h2>
-        <p>如果你使用的是 v2rayN，核心步骤同样清晰：点击顶部【订阅分组】→【订阅分组设置】→ 添加机场的通用订阅地址并保存 → 点击【更新全部订阅（不通过代理）】拉取节点 → 选中一个节点按回车设为活动服务器 → 在底部状态栏将系统代理设为“自动配置系统代理”，路由设为“绕过大陆”。</p>
-
-        <h2 id="modes">三、系统代理与 TUN 模式有什么区别？</h2>
-        <ul>
-          <li><strong>系统代理（System Proxy）</strong>：仅接管遵守 Windows 系统代理设置的浏览器和部分桌面应用，资源占用极低，适合 90% 日常网页浏览与办公。</li>
-          <li><strong>TUN 虚拟网卡模式</strong>：接管终端命令行（如 Git、npm、Python pip）、UWP 应用或部分不走系统代理的桌面软件。在 Clash Verge Rev 中开启 TUN 模式通常需要先安装服务模式（Service Mode）。</li>
-        </ul>
-
-        <h2 id="troubleshoot">四、Windows 常见连不上排查清单</h2>
-        <ul>
-          <li><strong>检查系统时间</strong>：VMess 与 Trojan 协议对系统时钟敏感，请开启 Windows 自动同步时间（误差超过 1 分钟可能导致握手失败）。</li>
-          <li><strong>检查浏览器扩展冲突</strong>：如安装了 SwitchyOmega、其他 VPN 插件或杀毒软件网络劫持，先暂时关闭测试。</li>
-          <li><strong>订阅无法拉取</strong>：参考 <a href="../subscription-safety/index.html">订阅链接更新失败排查教程</a> 与 <a href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">主流代理协议知识百科</a>。</li>
-        </ul>
-      
-      </article>
-      <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#direct">快速结论与软件选择</a></li><li><a href="#clash-verge">Clash Verge Rev 配置步骤</a></li><li><a href="#v2rayn">v2rayN 配置要点</a></li><li><a href="#modes">规则模式与 TUN 模式区别</a></li><li><a href="#troubleshoot">常见连不上排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../glossary/subscription-link/index.html">订阅链接原理与格式百科</a></li><li><a href="../../guides/subscription-safety/index.html">订阅更新失败与安全维护</a></li><li><a href="../../recommend/beginner/index.html">新手梯子推荐与入门专题</a></li><li><a href="../../guides/macos/index.html">macOS 机场配置教程</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+      </section>
+      <div class="container content-layout">
+        <article class="prose">
+      <h2 id="direct">快速结论：Windows 首选哪款客户端？</h2>
+      <div class="callout"><p style="margin:0">绝大多数 Windows 10/11 用户优先推荐使用开源社区维护的 <strong>Clash Verge Rev</strong>（基于 Mihomo 内核，界面直观、原生支持 Clash 订阅与规则分流）；如果偏好轻量传统界面或经常使用 VLESS/Hysteria2 单节点，可选 <strong>v2rayN</strong>。</p></div>
+      <p>在下载客户端前，请先确认你已从机场官网获取到对应的<strong>订阅链接（Subscription URL）</strong>。尚未选购套餐的新手可先查阅 <a href="../../recommend/beginner/index.html">新手梯子推荐指南</a>。</p>
+      <h2 id="clash-verge">一、Clash Verge Rev 配置四步流程</h2>
+      <ol>
+        <li><strong>从官方开源仓库下载安装包</strong>：选择 <code>x64-setup.exe</code>（主流 64 位 Windows），切勿从不明第三方下载站获取修改版安装包。</li>
+        <li><strong>导入订阅链接</strong>：打开左侧【订阅（Profiles）】栏，粘贴机场面板提供的 Clash 订阅地址并点击【导入】，然后点击卡片激活。</li>
+        <li><strong>选择节点与分流模式</strong>：切换到【代理（Proxies）】栏，确认顶部模式为 <strong>规则（Rule）</strong>，随后选择延迟较低的香港、日本、新加坡或美国节点。</li>
+        <li><strong>开启系统代理</strong>：进入【设置（Settings）】，打开 <strong>系统代理（System Proxy）</strong> 开关，浏览器即可正常分流。</li>
+      </ol>
+      <h2 id="v2rayn">二、v2rayN 基础配置要点</h2>
+      <p>打开 v2rayN →【订阅分组设置】添加订阅 URL → 点击【更新全部订阅（不通过代理）】→ 回车激活节点 → 底部系统代理设为“自动配置系统代理”、路由设为“绕过大陆”。</p>
+      <h2 id="modes">三、系统代理与 TUN 模式有什么区别？</h2>
+      <ul>
+        <li><strong>系统代理</strong>：接管 Chrome/Edge 等浏览器流量，占用极低，适合 90% 日常网页使用。</li>
+        <li><strong>TUN 虚拟网卡模式</strong>：接管终端命令行（Git、npm、pip）及不走系统代理的桌面软件，开启前通常需安装服务模式。</li>
+      </ul>
+      <h2 id="troubleshoot">四、Windows 常见连不上排查清单</h2>
+      <ul>
+        <li>开启 Windows 自动同步时间，避免系统时间误差导致 VMess/Trojan 握手失败；</li>
+        <li>排查浏览器是否残留 SwitchyOmega 或其他旧 VPN 插件冲突；</li>
+        <li>订阅拉取失败请阅读 <a href="../subscription-safety/index.html">订阅链接安全与排查教程</a>。</li>
+      </ul>
+    </article>
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#direct">快速结论与软件选择</a></li><li><a href="#clash-verge">Clash Verge Rev 配置步骤</a></li><li><a href="#v2rayn">v2rayN 配置要点</a></li><li><a href="#modes">规则模式与 TUN 模式区别</a></li><li><a href="#troubleshoot">常见连不上排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/clash-verge-rev-windows/index.html">Clash Verge Rev 进阶规则教程</a></li><li><a href="../../guides/v2rayn-windows-guide/index.html">v2rayN 路由分流完整教程</a></li><li><a href="../../guides/subscription-safety/index.html">订阅更新失败与安全维护</a></li><li><a href="../../recommend/beginner/index.html">新手梯子推荐与入门专题</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>
     <li><a href="../../editorial-policy/index.html">公开评分依据与资料标注规范</a></li>
   </ul></div></aside>
-    </div>
-  
+      </div>
+    
   </main>
 
   <footer class="site-footer">

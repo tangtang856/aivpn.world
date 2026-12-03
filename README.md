@@ -15,8 +15,8 @@
 - `airport/`：可筛选机场资料库 + 14 个收录品牌资料卡（含专属推广直达入口）
 - `review/`：14 篇 17 项标准结构的独立品牌评测（区分公开资费整理与未实测项）
 - `compare/`：支持 2–4 家品牌同屏增删比较的横向对比工具
-- `guides/`：Windows / Android / iOS / macOS 及订阅安全维护 5 篇教程
-- `blog/`：5 篇深度选购与风控指南文章
+- `guides/`：覆盖 Windows / Android / iOS / macOS / Linux / OpenWrt / 开发者 CLI 与排错的 30 篇使用教程
+- `blog/`：覆盖预算场景、品牌辨析、AI 节点、协议科普、流媒体与安全防坑的 100 篇深度选购指南文章
 - `glossary/`：5 篇代理网络核心术语知识百科
 - `src/data/airports.ts` & `js/site-data.js`：统一结构化机场数据源
 - `scripts/`：静态构建打包、Bing SEO 质检、内链与相对路径校验、内容校验及 IndexNow 提交脚本

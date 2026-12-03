@@ -15,7 +15,7 @@
 1. 在 Bing Webmaster Tools 左侧菜单进入 **Sitemaps**。
 2. 点击 **Submit sitemap**，提交：
    `https://aivpn.world/sitemap-index.xml`
-3. 确认状态变为 `Success`，且已识别子站点地图 `https://aivpn.world/sitemap-0.xml` 中的 67 个正式 URL（已自动排除 `404.html`）。
+3. 确认状态变为 `Success`，且已识别子站点地图 `https://aivpn.world/sitemap-0.xml` 中的 187 个正式 URL（已自动排除 `404.html`）。
 
 ## 3. IndexNow 验证与增量提交
 

@@ -103,55 +103,44 @@
 
   <main id="main-content">
     
-    <section class="page-hero">
-      <div class="container">
-        <span class="section-kicker">macOS 教程</span>
-        <h1>macOS 苹果电脑机场客户端配置教程</h1>
-        <p class="hero-lead">面向 Apple Silicon（M1/M2/M3/M4）与 Intel Mac 用户的机场配置指南，对比 Clash Verge Rev、Stash 与 Surge，并附终端代理配置命令。</p>
-        <div class="page-meta-bar">
-          <span>发布日期：2026-12-03</span>
-          <span>最后更新：2026-12-03</span>
-          <span>栏目：使用教程</span>
+      <section class="page-hero">
+        <div class="container">
+          <span class="section-kicker">macOS 教程</span>
+          <h1>macOS 苹果电脑机场客户端配置教程</h1>
+          <p class="hero-lead">面向 Apple Silicon（M1/M2/M3/M4）与 Intel Mac 用户的机场配置指南，对比 Clash Verge Rev、Stash 与 Surge，并附终端代理配置命令。</p>
+          <div class="page-meta-bar">
+            <span>发布日期：2026-12-03</span>
+            <span>最后更新：2026-12-03</span>
+            <span>分类：桌面端配置</span>
+          </div>
         </div>
-      </div>
-    </section>
-    <div class="container content-layout">
-      <article class="prose">
-        
-        <h2 id="clients">macOS 客户端怎么选？</h2>
-        <div class="callout">
-          <p style="margin:0">绝大多数 Mac 用户首选免费开源的 <strong>Clash Verge Rev</strong>（完美支持 Apple Silicon 原生架构与 Mihomo 内核）；偏好 macOS 原生质感且愿付费的用户可选 <strong>Stash</strong>；重度网络调试与开发者可了解 <strong>Surge for Mac</strong>。</p>
-        </div>
-
-        <h2 id="setup">一、Clash Verge Rev 安装与导入流程</h2>
-        <ol>
-          <li><strong>区分芯片版本下载</strong>：M 系列芯片 Mac 下载 <code>aarch64.dmg</code>，老款 Intel 芯片下载 <code>x64.dmg</code>，拖入【应用程序】文件夹。</li>
-          <li><strong>处理首次打开安全提示</strong>：如系统提示无法验证开发者，可前往【系统设置 → 隐私与安全性】点击“仍要打开”。</li>
-          <li><strong>导入订阅与开启规则模式</strong>：在【订阅】栏粘贴机场提供的 Clash 订阅 URL 并激活；在【代理】栏确认使用 <strong>规则（Rule）</strong> 模式，手动选择低延迟节点。</li>
-          <li><strong>启用系统代理或增强模式（TUN）</strong>：普通浏览器使用只需打开【系统代理】；若需要让终端、Docker、Homebrew 等工具统一走分流规则，可启用 TUN 模式并按提示输入管理员密码授权。</li>
-        </ol>
-
-        <h2 id="terminal">二、Mac 开发者终端临时走代理命令</h2>
-        <p>当仅开启系统代理而未开 TUN 模式时，终端工具默认不会走 HTTP 代理。可在 Zsh / Bash 终端中执行临时环境变量（以 Clash 默认混合端口 7897 为例，请以你客户端实际端口为准）：</p>
-        <pre><code>export https_proxy=http://127.0.0.1:7897 http_proxy=http://127.0.0.1:7897 all_proxy=socks5://127.0.0.1:7897</code></pre>
-        <p>测试完毕后执行 <code>unset https_proxy http_proxy all_proxy</code> 即可恢复。</p>
-
-        <h2 id="faq">三、使用注意事项</h2>
-        <ul>
-          <li>退出客户端前请确认系统代理开关已自动关闭，否则可能出现浏览器提示“代理服务器拒绝连接”。</li>
-          <li>如果部分机场后台启用了手动订阅开关或临时更新校验机制，手动更新节点前请先登录官网面板确认状态。</li>
-          <li>延伸阅读：<a href="../subscription-safety/index.html">机场订阅链接安全与维护教程</a>。</li>
-        </ul>
-      
-      </article>
-      <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#clients">macOS 主流客户端对比</a></li><li><a href="#setup">Clash Verge Rev 安装与配置</a></li><li><a href="#terminal">开发者终端代理设置</a></li><li><a href="#faq">macOS 常见权限提示</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/windows/index.html">Windows 机场配置教程</a></li><li><a href="../../guides/ios/index.html">iOS 小火箭使用教程</a></li><li><a href="../../recommend/premium/index.html">高端专线机场推荐专题</a></li><li><a href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">代理协议对比知识百科</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+      </section>
+      <div class="container content-layout">
+        <article class="prose">
+      <h2 id="clients">macOS 客户端怎么选？</h2>
+      <div class="callout"><p style="margin:0">绝大多数 Mac 用户首选免费开源的 <strong>Clash Verge Rev</strong>；偏好苹果原生体验可选 <strong>Stash</strong>；重度网络调试与开发者可了解 <strong>Surge for Mac</strong>。</p></div>
+      <h2 id="setup">一、Clash Verge Rev 安装与导入流程</h2>
+      <ol>
+        <li>M 系列芯片下载 <code>aarch64.dmg</code>，Intel 芯片下载 <code>x64.dmg</code>，拖入应用程序。</li>
+        <li>在【订阅】栏粘贴机场 Clash 订阅 URL 并激活，切换顶部为【规则（Rule）】模式。</li>
+        <li>普通网页开启【系统代理】即可；需要终端、Docker 统一走代理时再授权开启 TUN 模式。</li>
+      </ol>
+      <h2 id="terminal">二、Mac 开发者终端临时走代理命令</h2>
+      <pre><code>export https_proxy=http://127.0.0.1:7897 http_proxy=http://127.0.0.1:7897 all_proxy=socks5://127.0.0.1:7897</code></pre>
+      <h2 id="faq">三、使用注意事项</h2>
+      <ul>
+        <li>退出软件前确保系统代理开关关闭，以免出现无法打开本地网页的现象；</li>
+        <li>若部分机场启用订阅安全开关，更新前先登录网页后台确认状态。</li>
+      </ul>
+    </article>
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#clients">macOS 主流客户端对比</a></li><li><a href="#setup">Clash Verge Rev 安装与配置</a></li><li><a href="#terminal">开发者终端代理设置</a></li><li><a href="#faq">macOS 常见权限提示</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/surge-macos-ios-guide/index.html">Surge Mac/iOS 核心配置教程</a></li><li><a href="../../guides/git-github-proxy/index.html">Git / GitHub 命令行加速教程</a></li><li><a href="../../guides/tun-mode-troubleshooting/index.html">TUN 模式失败排查指南</a></li><li><a href="../../guides/subscription-safety/index.html">订阅链接安全与维护</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>
     <li><a href="../../editorial-policy/index.html">公开评分依据与资料标注规范</a></li>
   </ul></div></aside>
-    </div>
-  
+      </div>
+    
   </main>
 
   <footer class="site-footer">

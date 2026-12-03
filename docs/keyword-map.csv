@@ -44,3 +44,123 @@ Shadowsocks Trojan VLESS区别,Glossary / Informational,https://aivpn.world/glos
 机场节点倍率是什么,Glossary / Informational,https://aivpn.world/glossary/traffic-multiplier/,Glossary Entry,P2,什么是机场节点倍率？0.2x、1x 与 2x 流量计算规则详解 | AIVPN.world,什么是机场节点倍率（Traffic Multiplier）？
 机场订阅链接是什么,Glossary / Informational,https://aivpn.world/glossary/subscription-link/,Glossary Entry,P2,什么是机场订阅链接（Subscription URL）？原理与使用规范 | AIVPN.world,什么是机场订阅链接（Subscription URL）？
 原生IP与流媒体解锁,Glossary / Informational,https://aivpn.world/glossary/native-ip-and-unlock/,Glossary Entry,P2,什么是原生 IP、家宽 IP 与 DNS 流媒体解锁？ | AIVPN.world,什么是原生 IP 与流媒体/AI 地区解锁？
+Windows 进阶,Tutorial / How-To,https://aivpn.world/guides/clash-verge-rev-windows/,Tutorial Page,P2,Clash Verge Rev 进阶教程：规则覆写、脚本分流与开机自启 | AIVPN.world,Clash Verge Rev Windows 进阶规则分流与覆写教程
+Windows 客户端,Tutorial / How-To,https://aivpn.world/guides/v2rayn-windows-guide/,Tutorial Page,P2,v2rayN 客户端完整配置教程：内核切换、路由规则与真连接测速 | AIVPN.world,v2rayN 客户端从安装到路由分流完整教程
+跨平台客户端,Tutorial / How-To,https://aivpn.world/guides/flclash-desktop-guide/,Tutorial Page,P2,FlClash 多端一致客户端配置教程：Windows/macOS/Android 通用 | AIVPN.world,FlClash 跨平台客户端配置与订阅同步教程
+Android 进阶,Tutorial / How-To,https://aivpn.world/guides/clash-meta-android/,Tutorial Page,P2,Clash Meta for Android 覆写规则、分应用代理与防杀后台教程 | AIVPN.world,Clash Meta for Android 覆写规则与省电保活教程
+Android 客户端,Tutorial / How-To,https://aivpn.world/guides/v2rayng-android-guide/,Tutorial Page,P2,v2rayNG 安卓端配置指南：自定义路由分流与订阅自动更新 | AIVPN.world,v2rayNG 安卓端订阅更新与自定义分流教程
+现代内核,Tutorial / How-To,https://aivpn.world/guides/sing-box-android-ios/,Tutorial Page,P2,sing-box 官方客户端入门教程：通用配置与节点导入指南 | AIVPN.world,sing-box 客户端通用配置与节点导入指南
+iOS 进阶,Tutorial / How-To,https://aivpn.world/guides/shadowrocket-rules-guide/,Tutorial Page,P2,Shadowrocket 小火箭进阶教程：自定义分流规则与规则集订阅 | AIVPN.world,Shadowrocket 小火箭自定义分流规则与去广告教程
+苹果生态,Tutorial / How-To,https://aivpn.world/guides/stash-ios-macos-guide/,Tutorial Page,P2,Stash 使用教程：iPhone、iPad 与 Mac 统一 Clash 配置指南 | AIVPN.world,Stash 跨苹果生态（iOS/macOS）Clash 配置同步教程
+iOS 进阶,Tutorial / How-To,https://aivpn.world/guides/quantumult-x-ios-guide/,Tutorial Page,P2,Quantumult X 圈 X 入门教程：服务器订阅与分流策略配置 | AIVPN.world,Quantumult X 圈 X 基础节点订阅与分流入门教程
+专业工具,Tutorial / How-To,https://aivpn.world/guides/surge-macos-ios-guide/,Tutorial Page,P2,Surge for Mac / iOS 核心配置教程：策略组、DNS 与网络调试 | AIVPN.world,Surge for Mac/iOS 核心配置与策略组管理教程
+Linux 教程,Tutorial / How-To,https://aivpn.world/guides/linux-desktop-mihomo/,Tutorial Page,P2,Ubuntu / Linux 桌面与服务器配置 Mihomo 代理完整指南 | AIVPN.world,Ubuntu / Debian Linux 桌面端 Mihomo 代理配置教程
+OpenWrt 教程,Tutorial / How-To,https://aivpn.world/guides/openwrt-passwall-guide/,Tutorial Page,P2,OpenWrt 软路由 PassWall 插件配置机场订阅与分流教程 | AIVPN.world,OpenWrt 软路由 PassWall 插件配置机场订阅教程
+OpenWrt 教程,Tutorial / How-To,https://aivpn.world/guides/openwrt-openclash-guide/,Tutorial Page,P2,OpenWrt OpenClash 旁路由配置指南：Fake-IP 模式与内核更新 | AIVPN.world,OpenWrt OpenClash 旁路由透明代理配置指南
+Docker 代理,Tutorial / How-To,https://aivpn.world/guides/docker-proxy-config/,Tutorial Page,P2,Docker 守护进程与容器拉取镜像代理配置教程（systemd/daemon.json） | AIVPN.world,Docker 守护进程与容器拉取镜像代理配置教程
+Git / GitHub,Tutorial / How-To,https://aivpn.world/guides/git-github-proxy/,Tutorial Page,P2,Git / GitHub CLI 拉取代码与 SSH 加速代理设置教程 | AIVPN.world,Git / GitHub CLI 拉取代码与 SSH 加速代理设置教程
+包管理器代理,Tutorial / How-To,https://aivpn.world/guides/npm-pip-uv-proxy/,Tutorial Page,P2,Node.js (npm/pnpm) 与 Python (pip/uv) 命令行代理教程 | AIVPN.world,Node.js (npm/pnpm) 与 Python (pip/uv) 命令行代理教程
+IDE 与 AI 编程,Tutorial / How-To,https://aivpn.world/guides/vscode-cursor-proxy/,Tutorial Page,P2,VS Code、Cursor 与 AI 编程助手网络代理排查教程 | AIVPN.world,VS Code、Cursor 与 AI 编程助手网络代理排查教程
+浏览器排错,Tutorial / How-To,https://aivpn.world/guides/chrome-edge-switchyomega/,Tutorial Page,P2,Chrome / Edge 浏览器代理冲突与 SwitchyOmega 排查指南 | AIVPN.world,Chrome / Edge 浏览器分流与系统代理冲突排查指南
+DNS 与隐私,Tutorial / How-To,https://aivpn.world/guides/dns-leak-and-fakeip/,Tutorial Page,P2,Fake-IP 与 Redir-Host 模式选择及 DNS 泄露检查教程 | AIVPN.world,Fake-IP 与 Redir-Host 模式选择及 DNS 泄露检查教程
+系统排错,Tutorial / How-To,https://aivpn.world/guides/tun-mode-troubleshooting/,Tutorial Page,P2,Windows / macOS 开启 TUN 模式失败与权限修复指南 | AIVPN.world,Windows/macOS 开启 TUN 模式失败与权限修复指南
+iOS 安全必读,Tutorial / How-To,https://aivpn.world/guides/ios-apple-id-safety/,Tutorial Page,P2,外区 Apple ID 注册、礼品卡充值与防锁机安全操作教程 | AIVPN.world,外区 Apple ID 注册、充值与防封锁安全操作教程
+AI 客户端配置,Tutorial / How-To,https://aivpn.world/guides/chatgpt-app-proxy-setup/,Tutorial Page,P2,ChatGPT 桌面端与移动端 App 固定节点防风控配置教程 | AIVPN.world,ChatGPT 桌面端与移动端 App 固定节点防风控配置教程
+AI 规则分流,Tutorial / How-To,https://aivpn.world/guides/claude-gemini-split-routing/,Tutorial Page,P2,为 Claude、Gemini 与 Copilot 配置独立策略组与固定出口教程 | AIVPN.world,为 Claude、Gemini 与 Copilot 配置独立策略组教程
+电视大屏,Tutorial / How-To,https://aivpn.world/guides/smart-tv-appletv-proxy/,Tutorial Page,P2,Apple TV（tvOS）与安卓智能电视接入机场节点教程 | AIVPN.world,Apple TV（tvOS）与安卓智能电视接入机场节点教程
+游戏与主机,Tutorial / How-To,https://aivpn.world/guides/steam-console-udp-proxy/,Tutorial Page,P2,Steam 社区、主机商店更新与代理 UDP 转发排查教程 | AIVPN.world,游戏主机与 Steam 商店社区加速代理及 NAT 排查教程
+学生预算,Informational / Commercial,https://aivpn.world/blog/student-budget-airport-guide/,Blog Article,P2,学生党低预算机场怎么选？月付 ¥4.9–¥16 档位实操盘点 | AIVPN.world,学生党低预算机场怎么选？月付 ¥5–¥16 档位盘点
+轻度用户,Informational / Commercial,https://aivpn.world/blog/light-user-pay-as-you-go-guide/,Blog Article,P2,轻度查资料用户选月付还是不限时流量包？真实成本对比 | AIVPN.world,轻度查资料用户选月付还是不限时流量包？
+大流量影音,Informational / Commercial,https://aivpn.world/blog/heavy-4k-streaming-traffic-plan/,Blog Article,P2,4K 流媒体爱好者每月需要多少流量？200GB–500GB 套餐规划 | AIVPN.world,4K 流媒体爱好者每月需要多少流量？套餐容量规划
+远程办公,Informational / Commercial,https://aivpn.world/blog/remote-worker-stability-setup/,Blog Article,P2,跨境远程办公与自由职业者的双线路容灾方案 | AIVPN.world,跨境远程办公与自由职业者的双线路容灾方案
+开发者指南,Informational / Commercial,https://aivpn.world/blog/developer-github-ai-airport-guide/,Blog Article,P2,程序员与 AI 开发者如何挑选代理节点与协议？ | AIVPN.world,程序员与 AI 开发者如何挑选代理节点与协议？
+多设备并发,Informational / Commercial,https://aivpn.world/blog/multi-device-family-plan-guide/,Blog Article,P2,手机、电脑、平板多设备同时在线怎么看并发限制？ | AIVPN.world,手机、电脑、平板多设备同时在线怎么看并发限制？
+跨境运营,Informational / Commercial,https://aivpn.world/blog/cross-border-ecommerce-node-guide/,Blog Article,P2,跨境电商卖家查资料与日常运营选机场节点的注意事项 | AIVPN.world,跨境电商卖家运营后台选机场节点注意事项
+防失联策略,Informational / Commercial,https://aivpn.world/blog/backup-airport-necessity/,Blog Article,P2,为什么主力机场之外必须准备一条备用梯子？ | AIVPN.world,为什么主力机场之外必须准备一条备用梯子？
+超低价剖析,Informational / Commercial,https://aivpn.world/blog/under-10-rmb-airport-analysis/,Blog Article,P2,月付 10 元以内机场能用吗？成本边界与真实档位分析 | AIVPN.world,月付 10 元以内机场能用吗？成本边界与真实档位分析
+主力甜蜜点,Informational / Commercial,https://aivpn.world/blog/15-to-25-rmb-sweet-spot/,Blog Article,P2,15 到 25 元月付档位为什么是机场主力甜蜜点？ | AIVPN.world,15 到 25 元月付档位为什么是机场主力甜蜜点？
+进阶预算评估,Informational / Commercial,https://aivpn.world/blog/30-rmb-plus-premium-worth-it/,Blog Article,P2,月付 30 元以上的进阶套餐比平价基础版多在哪里？ | AIVPN.world,月付 30 元以上的专线机场比平价机场多在哪里？
+临时差旅,Informational / Commercial,https://aivpn.world/blog/short-term-travel-airport-plan/,Blog Article,P2,短期出差或临时项目如何低成本配置机场套餐？ | AIVPN.world,短期出差或临时项目如何低成本配置机场套餐？
+学术科研,Informational / Commercial,https://aivpn.world/blog/academic-research-paper-access/,Blog Article,P2,科研人员查阅 Google Scholar 与海外文献库怎么选稳定节点？ | AIVPN.world,科研人员查阅海外学术文献库怎么选稳定节点？
+流量估算,Informational / Commercial,https://aivpn.world/blog/podcast-youtube-background-traffic/,Blog Article,P2,仅听海外播客和看 1080P 视频每月消耗多少 GB？ | AIVPN.world,仅听海外播客和看 1080P 视频每月消耗多少 GB？
+用量评估,Informational / Commercial,https://aivpn.world/blog/how-much-traffic-per-month/,Blog Article,P2,如何准确估算自己每月真实的机场流量需求？ | AIVPN.world,如何准确估算自己每月真实的机场流量需求？
+低预算对比,Informational / Commercial,https://aivpn.world/blog/breezenet-vs-feiv-low-budget/,Blog Article,P2,微风网络 vs 飞V：¥8 与 ¥4.9 超低门槛方案怎么选？ | AIVPN.world,微风网络 vs 飞V：¥8 与 ¥4.9 超低门槛方案怎么选？
+大流量性价比,Informational / Commercial,https://aivpn.world/blog/breezenet-vs-feimaoyun-value/,Blog Article,P2,微风网络 vs 飞猫云：200GB 与 350GB 大流量月付对比 | AIVPN.world,微风网络 vs 飞猫云：200GB 与 350GB 大流量月付对比
+纯专线对决,Informational / Commercial,https://aivpn.world/blog/yinxingren-vs-flashleap-iepl/,Blog Article,P2,隐形人 vs 闪跃 FlashLeap：同为 ¥24/月纯专线怎么选？ | AIVPN.world,隐形人 vs 闪跃 FlashLeap：两款 IEPL/IPLC 纯专线对比
+¥20 档专线对比,Informational / Commercial,https://aivpn.world/blog/muguang-vs-kuajie-20-rmb/,Blog Article,P2,暮光网络 vs 跨界：同为 ¥20/月 120GB 专线方案差异解析 | AIVPN.world,暮光网络 vs 跨界：同为 ¥20/月 120GB 专线方案差异解析
+IPLC 专线对比,Informational / Commercial,https://aivpn.world/blog/wuyou-vs-lingmao-iplc/,Blog Article,P2,无忧 vs 灵猫：¥19 与 ¥25 IPLC 专线入局成本权衡 | AIVPN.world,无忧 vs 灵猫：¥19 与 ¥25 IPLC 专线入局成本权衡
+年付折算辨析,Informational / Commercial,https://aivpn.world/blog/firefly-vs-feimaoyun-annual/,Blog Article,P2,萤火虫 vs 飞猫云：年付折算低价与标准月付深度对比 | AIVPN.world,萤火虫 vs 飞猫云：年付折算低价与标准月付深度对比
+¥20 均衡对比,Informational / Commercial,https://aivpn.world/blog/lingdongcloud-vs-quanqiuyun/,Blog Article,P2,灵动云 vs 全球云：¥20 档优化节点与中转架构对比 | AIVPN.world,灵动云 vs 全球云：¥20 档优化节点与中转架构对比
+中高端对比,Informational / Commercial,https://aivpn.world/blog/laddercloud-vs-wavenet-advanced/,Blog Article,P2,梯子云 vs 浪网 WaveNet：中高端大流量与欧洲节点对比 | AIVPN.world,梯子云 vs 浪网 WaveNet：中高端大流量与欧洲节点对比
+5-8 设备对比,Informational / Commercial,https://aivpn.world/blog/yinxingren-vs-wavenet-multi-device/,Blog Article,P2,隐形人 vs 浪网 WaveNet：5–8 台设备并发需求怎么挑？ | AIVPN.world,隐形人 vs 浪网：5–8 台设备并发需求怎么挑？
+飞V 深度选型,Informational / Commercial,https://aivpn.world/blog/feiv-unlimited-vs-monthly-plan/,Blog Article,P2,飞V ¥29 不限时流量包与 ¥4.9 月付版适用人群拆解 | AIVPN.world,飞V ¥29 不限时流量包与 ¥4.9 月付版适用人群拆解
+协议专题,Informational / Commercial,https://aivpn.world/blog/vless-airports-comparison/,Blog Article,P2,支持 VLESS 协议的 5 家机场方案对比（微风/暮光/萤火虫/浪网/全球云） | AIVPN.world,支持 VLESS 协议的机场方案全对比
+Hysteria2 协议,Informational / Commercial,https://aivpn.world/blog/hysteria2-airports-analysis/,Blog Article,P2,哪些场景适合选择支持 Hysteria2 协议的机场？ | AIVPN.world,哪些场景适合选择支持 Hysteria2 协议的机场（以隐形人为例）？
+欧洲节点指南,Informational / Commercial,https://aivpn.world/blog/uk-germany-node-airports/,Blog Article,P2,需要英国与德国欧洲节点时，这几家机场怎么选？ | AIVPN.world,需要英国与德国欧洲节点时，这几家机场怎么选？
+韩国节点指南,Informational / Commercial,https://aivpn.world/blog/korea-node-airports-guide/,Blog Article,P2,需要韩国节点配合韩区业务或游戏，如何筛选机场？ | AIVPN.world,需要韩国节点配合韩区业务或游戏，如何筛选机场？
+专线品牌汇总,Informational / Commercial,https://aivpn.world/blog/iplc-pure-line-brands-overview/,Blog Article,P2,14 家品牌中标注 IEPL/IPLC 专线架构的方案全梳理 | AIVPN.world,14 家品牌中标注 IEPL/IPLC 专线架构的方案全梳理
+大流量进阶榜,Informational / Commercial,https://aivpn.world/blog/high-traffic-300gb-plus-plans/,Blog Article,P2,每月需要 300GB–500GB 超大流量的进阶套餐全盘点 | AIVPN.world,每月需要 300GB–500GB 超大流量的进阶套餐全盘点
+年付折算风险,Informational / Commercial,https://aivpn.world/blog/annual-discount-vs-monthly-trial/,Blog Article,P2,年付折算 ¥7–8/月值不值得直接入手？先测后买清单 | AIVPN.world,年付折算 ¥7–8/月值不值得直接入手？先测后买清单
+高并发盘点,Informational / Commercial,https://aivpn.world/blog/6-to-8-devices-airport-roundup/,Blog Article,P2,支持 6–8 台设备并发的进阶套餐整理与共享红线 | AIVPN.world,支持 6–8 台设备并发的进阶套餐整理与共享红线
+ChatGPT 排错,Informational / Commercial,https://aivpn.world/blog/chatgpt-plus-region-lock-fix/,Blog Article,P2,ChatGPT Plus 提示地区不支持或频繁验证怎么解决？ | AIVPN.world,ChatGPT Plus 提示地区不支持或频繁验证怎么解决？
+Claude 风控,Informational / Commercial,https://aivpn.world/blog/claude-account-safety-ip-tips/,Blog Article,P2,Claude 注册与日常对话对 VPN 节点 IP 有哪些要求？ | AIVPN.world,Claude 注册与日常对话对 VPN 节点 IP 有哪些要求？
+Gemini / AI Studio,Informational / Commercial,https://aivpn.world/blog/gemini-ai-studio-node-guide/,Blog Article,P2,访问 Google Gemini 与 AI Studio 应该挑选哪个国家节点？ | AIVPN.world,访问 Google Gemini 与 AI Studio 应该挑选哪个国家节点？
+AI 搜索分流,Informational / Commercial,https://aivpn.world/blog/perplexity-copilot-routing-tips/,Blog Article,P2,Perplexity 与 Microsoft Copilot 的分流规则与节点建议 | AIVPN.world,Perplexity 与 Microsoft Copilot 的分流规则与节点建议
+Midjourney / Discord,Informational / Commercial,https://aivpn.world/blog/midjourney-discord-network-guide/,Blog Article,P2,Midjourney 与 Discord 生图加载慢的代理节点优化思路 | AIVPN.world,Midjourney 与 Discord 生图加载慢的代理节点优化思路
+AI 编程排错,Informational / Commercial,https://aivpn.world/blog/cursor-ai-ide-connection-fix/,Blog Article,P2,Cursor 编辑器报错连接超时？代理分流与 TUN 模式排查 | AIVPN.world,Cursor 编辑器报错连接超时？代理分流与 TUN 模式排查
+API 开发调用,Informational / Commercial,https://aivpn.world/blog/openai-api-terminal-proxy/,Blog Article,P2,本地开发调用 OpenAI / Anthropic API 如何正确配置代理？ | AIVPN.world,本地开发调用 OpenAI / Anthropic API 如何正确配置代理？
+AI 地区限制,Informational / Commercial,https://aivpn.world/blog/hong-kong-nodes-ai-restriction/,Blog Article,P2,为什么很多 AI 平台无法直接使用香港节点？原理与替代地区 | AIVPN.world,为什么很多 AI 平台无法直接使用香港节点？原理与替代地区
+节点区域选择,Informational / Commercial,https://aivpn.world/blog/japan-vs-us-nodes-for-ai/,Blog Article,P2,用 AI 选日本节点还是美国节点？延迟与功能差异对比 | AIVPN.world,用 AI 选日本节点还是美国节点？延迟与功能差异对比
+节点区域评估,Informational / Commercial,https://aivpn.world/blog/singapore-taiwan-nodes-for-ai/,Blog Article,P2,新加坡与台湾节点适合用来长期使用 AI 服务吗？ | AIVPN.world,新加坡与台湾节点适合用来长期使用 AI 服务吗？
+防风控必看,Informational / Commercial,https://aivpn.world/blog/why-auto-select-breaks-ai/,Blog Article,P2,为什么客户端开启“自动测速切换”容易导致 AI 账号异常？ | AIVPN.world,为什么客户端开启“自动测速切换”容易导致 AI 账号异常？
+账号安全习惯,Informational / Commercial,https://aivpn.world/blog/browser-fingerprint-and-ip-consistency/,Blog Article,P2,除了更换 VPN 节点，还有哪些习惯影响海外账号风控？ | AIVPN.world,除了更换 VPN 节点，还有哪些习惯影响海外账号风控？
+移动端 AI,Informational / Commercial,https://aivpn.world/blog/mobile-app-chatgpt-routing/,Blog Article,P2,手机端 ChatGPT App 无法登录或转圈的常见网络原因 | AIVPN.world,手机端 ChatGPT App 无法登录或转圈的常见网络原因
+AI 语音连接,Informational / Commercial,https://aivpn.world/blog/ai-voice-mode-udp-requirements/,Blog Article,P2,ChatGPT 实时语音对话对代理 UDP 转发有什么要求？ | AIVPN.world,ChatGPT 实时语音对话对代理 UDP 转发有什么要求？
+三网路由科普,Informational / Commercial,https://aivpn.world/blog/china-telecom-unicom-mobile-routing/,Blog Article,P2,电信、联通、移动三网跨境访问特征为什么差这么大？ | AIVPN.world,电信、联通、移动三网跨境访问特征为什么差这么大？
+架构解析,Informational / Commercial,https://aivpn.world/blog/bgp-entry-what-it-means/,Blog Article,P2,机场介绍里常说的“BGP 入口”到底起到什么作用？ | AIVPN.world,机场介绍里常说的“BGP 入口”到底起到什么作用？
+入口容灾,Informational / Commercial,https://aivpn.world/blog/anycast-vs-single-entry/,Blog Article,P2,单入口、多入口与 Anycast 智能接入对断流恢复的影响 | AIVPN.world,单入口、多入口与 Anycast 智能接入对断流恢复的影响
+传输层对比,Informational / Commercial,https://aivpn.world/blog/tcp-vs-udp-quic-proxy/,Blog Article,P2,代理传输层选 TCP（Trojan/VLESS）还是 QUIC/UDP（Hysteria2）？ | AIVPN.world,代理传输层选 TCP（Trojan/VLESS）还是 QUIC/UDP（Hysteria2）？
+协议演进,Informational / Commercial,https://aivpn.world/blog/tls-fingerprint-and-reality/,Blog Article,P2,浅析 TLS 指纹识别与现代代理协议的隐蔽性演进 | AIVPN.world,浅析 TLS 指纹识别与现代代理协议的隐蔽性演进
+晚高峰原理,Informational / Commercial,https://aivpn.world/blog/why-evening-peak-slows-down/,Blog Article,P2,为什么每晚 20:00–23:00 跨境网络容易卡顿与丢包？ | AIVPN.world,为什么每晚 20:00–23:00 跨境网络容易卡顿与丢包？
+指标解读,Informational / Commercial,https://aivpn.world/blog/packet-loss-vs-ping-latency/,Blog Article,P2,测速时看延迟（Ping）还是看丢包率（Packet Loss）更重要？ | AIVPN.world,测速时看延迟（Ping）还是看丢包率（Packet Loss）更重要？
+体验差异,Informational / Commercial,https://aivpn.world/blog/speedtest-vs-real-browsing/,Blog Article,P2,为什么测速几百兆但打开网页依然感觉转圈慢？ | AIVPN.world,为什么测速几百兆但打开网页依然感觉转圈慢？
+底层调优,Informational / Commercial,https://aivpn.world/blog/mtu-and-dns-resolution-delay/,Blog Article,P2,影响网页首字节时间（TTFB）的 DNS 解析与握手细节 | AIVPN.world,影响网页首字节时间（TTFB）的 DNS 解析与握手细节
+Clash 内核解析,Informational / Commercial,https://aivpn.world/blog/fake-ip-vs-redir-host-deep-dive/,Blog Article,P2,Clash 中 Fake-IP 与 Redir-Host 的底层差异与取舍 | AIVPN.world,Clash 中 Fake-IP 与 Redir-Host 的底层差异与取舍
+内核生态,Informational / Commercial,https://aivpn.world/blog/clash-mihomo-vs-singbox-core/,Blog Article,P2,Mihomo（Clash.Meta）与 sing-box 两大主流代理内核对比 | AIVPN.world,Mihomo（Clash.Meta）与 sing-box 两大主流代理内核对比
+协议演进,Informational / Commercial,https://aivpn.world/blog/v2ray-vmess-vs-vless-evolution/,Blog Article,P2,从 VMess 到 VLESS：V2Ray 协议家族演进全梳理 | AIVPN.world,从 VMess 到 VLESS：V2Ray 协议家族演进全梳理
+Shadowsocks 解析,Informational / Commercial,https://aivpn.world/blog/shadowsocks-aead-2022-explained/,Blog Article,P2,Shadowsocks AEAD 与 SS-2022 在专线机场中的现状 | AIVPN.world,Shadowsocks AEAD 与 SS-2022 在专线机场中的现状
+Trojan 协议,Informational / Commercial,https://aivpn.world/blog/trojan-protocol-pros-and-cons/,Blog Article,P2,Trojan 协议为什么能长期作为机场标配之一？ | AIVPN.world,Trojan 协议为什么能长期作为机场标配之一？
+QUIC 提速协议,Informational / Commercial,https://aivpn.world/blog/hysteria2-brutal-congestion/,Blog Article,P2,Hysteria2 在高丢包公网下的拥塞控制原理与适用边界 | AIVPN.world,Hysteria2 在高丢包公网下的拥塞控制原理与适用边界
+IPv6 分流建议,Informational / Commercial,https://aivpn.world/blog/ipv4-vs-ipv6-proxy-nodes/,Blog Article,P2,机场节点开启 IPv6 分流是加分项还是踩坑点？ | AIVPN.world,机场节点开启 IPv6 分流是加分项还是踩坑点？
+参数辨析,Informational / Commercial,https://aivpn.world/blog/port-bandwidth-vs-actual-speed/,Blog Article,P2,套餐里写的“500 Mbps / 1000 Mbps 端口带宽”是什么意思？ | AIVPN.world,套餐里写的“500 Mbps / 1000 Mbps 端口带宽”是什么意思？
+NAT 与联机,Informational / Commercial,https://aivpn.world/blog/fullcone-nat-gaming-voice/,Blog Article,P2,什么是 FullCone NAT？联机游戏与语音通话选节点必看 | AIVPN.world,什么是 FullCone NAT？联机游戏与语音通话选节点必看
+流媒体科普,Informational / Commercial,https://aivpn.world/blog/netflix-self-produced-vs-full-unlock/,Blog Article,P2,Netflix“仅看自制剧”与“全解锁非自制剧”怎么区分？ | AIVPN.world,Netflix“仅看自制剧”与“全解锁非自制剧”怎么区分？
+流媒体选区,Informational / Commercial,https://aivpn.world/blog/disney-hbo-youtube-premium-regions/,Blog Article,P2,Disney+、HBO Max 与 YouTube Premium 选区攻略 | AIVPN.world,Disney+、HBO Max 与 YouTube Premium 选区攻略
+番剧与港澳台,Informational / Commercial,https://aivpn.world/blog/bilibili-hk-tw-node-guide/,Blog Article,P2,观看 Bilibili 港澳台番剧与巴哈姆特动画疯怎么选节点？ | AIVPN.world,观看 Bilibili 港澳台番剧与巴哈姆特动画疯怎么选节点？
+短视频与 IP,Informational / Commercial,https://aivpn.world/blog/tiktok-region-ip-basics/,Blog Article,P2,海外短视频平台对节点 IP 纯净度与时区定位有哪些要求？ | AIVPN.world,海外短视频平台对节点 IP 纯净度与时区定位有哪些要求？
+安全警示,Informational / Commercial,https://aivpn.world/blog/free-vpn-and-public-nodes-risks/,Blog Article,P2,为什么强烈不建议长期使用免费 VPN 与公开免费节点？ | AIVPN.world,为什么强烈不建议长期使用免费 VPN 与公开免费节点？
+避坑指南,Informational / Commercial,https://aivpn.world/blog/one-rmb-unlimited-traffic-trap/,Blog Article,P2,警惕“1 元无限流量”营销套路：超售、跑路与隐私风险 | AIVPN.world,警惕“1 元无限流量”营销套路：超售、跑路与隐私风险
+防钓鱼指南,Informational / Commercial,https://aivpn.world/blog/how-to-spot-phishing-airport-sites/,Blog Article,P2,如何辨别搜索引擎里的仿冒机场官网与钓鱼下载站？ | AIVPN.world,如何辨别搜索引擎里的仿冒机场官网与钓鱼下载站？
+订阅隐私,Informational / Commercial,https://aivpn.world/blog/subscription-converter-privacy-risk/,Blog Article,P2,在线订阅转换网站安全吗？如何避免个人 Token 泄露？ | AIVPN.world,在线订阅转换网站安全吗？如何避免个人 Token 泄露？
+账号条款,Informational / Commercial,https://aivpn.world/blog/shared-account-ip-ban-risk/,Blog Article,P2,多人合租单人机场套餐为什么容易被封号或限速？ | AIVPN.world,多人合租单人机场套餐为什么容易被封号或限速？
+合规使用,Informational / Commercial,https://aivpn.world/blog/bt-pt-download-ban-explained/,Blog Article,P2,为什么几乎所有机场都禁止通过节点进行 BT/PT 下载？ | AIVPN.world,为什么几乎所有机场都禁止通过节点进行 BT/PT 下载？
+风险控制,Informational / Commercial,https://aivpn.world/blog/airport-shutdown-warning-signs/,Blog Article,P2,如何降低机场服务变动风险？日常分散配置与及时止损原则 | AIVPN.world,如何降低机场服务变动风险？日常分散配置与及时止损原则
+家庭网络架构,Informational / Commercial,https://aivpn.world/blog/router-proxy-vs-device-client/,Blog Article,P2,家里装软路由透明代理好，还是手机电脑各自装客户端好？ | AIVPN.world,家里装软路由透明代理好，还是手机电脑各自装客户端好？
+Windows 常见病,Informational / Commercial,https://aivpn.world/blog/windows-system-proxy-not-clearing/,Blog Article,P2,电脑关机或退出代理软件后无法上网？系统代理残留修复 | AIVPN.world,电脑关机或退出代理软件后无法上网？系统代理残留修复
+iPhone 省电,Informational / Commercial,https://aivpn.world/blog/ios-battery-drain-proxy-check/,Blog Article,P2,iPhone 开代理耗电变快？排查规则循环与后台刷新 | AIVPN.world,iPhone 开代理耗电变快？排查规则循环与后台刷新
+安卓网络切换,Informational / Commercial,https://aivpn.world/blog/android-wifi-cellular-handoff/,Blog Article,P2,安卓手机在 Wi-Fi 与 5G 切换时节点断流的解决思路 | AIVPN.world,安卓手机在 Wi-Fi 与 5G 切换时节点断流的解决思路
+误区澄清,Informational / Commercial,https://aivpn.world/blog/airport-node-count-myth/,Blog Article,P2,节点数量越多越好吗？如何看懂地区精简与节点质量 | AIVPN.world,节点数量越多越好吗？如何看懂地区精简与节点质量
+条款阅读,Informational / Commercial,https://aivpn.world/blog/how-to-read-airport-tos/,Blog Article,P2,下单前 1 分钟快速看懂机场服务条款（ToS）的关键条目 | AIVPN.world,下单前 1 分钟快速看懂机场服务条款（ToS）的关键条目
+计费细节,Informational / Commercial,https://aivpn.world/blog/traffic-reset-date-explained/,Blog Article,P2,自然月 1 号重置 vs 购买日周期重置，哪种计费更直观？ | AIVPN.world,自然月 1 号重置 vs 购买日周期重置，哪种计费更直观？
+流量续费,Informational / Commercial,https://aivpn.world/blog/upgrade-plan-mid-month-tips/,Blog Article,P2,流量提前用完怎么办？加购流量包与升级套餐的常见规则 | AIVPN.world,流量提前用完怎么办？加购流量包与升级套餐的常见规则
+支付与记录,Informational / Commercial,https://aivpn.world/blog/payment-methods-safety-checklist/,Blog Article,P2,购买代理服务时的常见支付方式与订单留存习惯 | AIVPN.world,购买代理服务时的常见支付方式与订单留存习惯
+分流异常,Informational / Commercial,https://aivpn.world/blog/why-wechat-qq-slow-when-proxied/,Blog Article,P2,开启代理后微信、QQ 或国内网盘变慢？分流规则检查清单 | AIVPN.world,开启代理后微信、QQ 或国内网盘变慢？分流规则检查清单
+Mac 开发排错,Informational / Commercial,https://aivpn.world/blog/macos-terminal-git-npm-slow/,Blog Article,P2,Mac 开启系统代理后终端 git clone 依然超时的原因与解法 | AIVPN.world,Mac 开启系统代理后终端 git clone 依然超时的原因与解法
+营销术语辨析,Informational / Commercial,https://aivpn.world/blog/dual-isp-residential-ip-claim-check/,Blog Article,P2,如何理性看待商家宣传的“双 ISP 原生住宅解锁”？ | AIVPN.world,如何理性看待商家宣传的“双 ISP 原生住宅解锁”？
+测速误区,Informational / Commercial,https://aivpn.world/blog/airport-latency-test-limitations/,Blog Article,P2,为什么客户端里的“真连接延迟”只代表参考，不能直接当网速？ | AIVPN.world,为什么客户端里的“真连接延迟”只代表参考，不能直接当网速？
+策略组技巧,Informational / Commercial,https://aivpn.world/blog/url-test-vs-manual-node-selection/,Blog Article,P2,自动测速分组（URL-Test）和手动选节点各自适合什么场景？ | AIVPN.world,自动测速分组（URL-Test）和手动选节点各自适合什么场景？
+模式一文通,Informational / Commercial,https://aivpn.world/blog/rule-vs-global-vs-direct-mode/,Blog Article,P2,客户端的“规则、全局、直连”三种模式一文讲透 | AIVPN.world,客户端的“规则、全局、直连”三种模式一文讲透
+规则进阶,Informational / Commercial,https://aivpn.world/blog/adblock-rules-in-clash-pros-cons/,Blog Article,P2,在代理软件里顺便开启去广告规则有哪些利弊？ | AIVPN.world,在代理软件里顺便开启去广告规则有哪些利弊？
+系统清洁,Informational / Commercial,https://aivpn.world/blog/clean-uninstall-old-vpn-clients/,Blog Article,P2,更换新代理客户端前，为什么建议清理旧版 VPN 虚拟网卡？ | AIVPN.world,更换新代理客户端前，为什么建议清理旧版 VPN 虚拟网卡？
+买前清单,Informational / Commercial,https://aivpn.world/blog/2026-airport-selection-checklist/,Blog Article,P2,2026 购买机场前最终 10 项自检清单（可直接对照打钩） | AIVPN.world,2026 购买机场前最终 10 项自检清单（可直接对照打钩）
+冗余架构,Informational / Commercial,https://aivpn.world/blog/building-personal-network-redundancy/,Blog Article,P2,个人数字工作者的网络冗余设计：宽带、节点与 DNS 三层备份 | AIVPN.world,个人数字工作者的网络冗余设计：宽带、节点与 DNS 三层备份

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlClash 多端一致客户端配置教程：Windows/macOS/Android 通用 | AIVPN.world</title>
+  <meta name="description" content="介绍基于 Flutter 与 ClashMeta 内核开发的 FlClash 客户端在电脑与手机端的安装、订阅导入、快捷键切换及局域网共享设置。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aivpn.world/guides/flclash-desktop-guide/">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AIVPN.world">
+  <meta property="og:title" content="FlClash 多端一致客户端配置教程：Windows/macOS/Android 通用 | AIVPN.world">
+  <meta property="og:description" content="介绍基于 Flutter 与 ClashMeta 内核开发的 FlClash 客户端在电脑与手机端的安装、订阅导入、快捷键切换及局域网共享设置。">
+  <meta property="og:url" content="https://aivpn.world/guides/flclash-desktop-guide/">
+  <meta property="og:image" content="https://aivpn.world/img/og-cover.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FlClash 多端一致客户端配置教程：Windows/macOS/Android 通用 | AIVPN.world">
+  <meta name="twitter:description" content="介绍基于 Flutter 与 ClashMeta 内核开发的 FlClash 客户端在电脑与手机端的安装、订阅导入、快捷键切换及局域网共享设置。">
+  <meta name="twitter:image" content="https://aivpn.world/img/og-cover.svg">
+  <link rel="icon" type="image/svg+xml" href="../../img/favicon.svg">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "AIVPN.world",
+  "url": "https://aivpn.world/",
+  "logo": "https://aivpn.world/img/favicon.svg",
+  "description": "中文机场推荐、VPN 节点结构化资料库、性价比核算与跨平台客户端配置资讯门户。"
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://aivpn.world/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用教程",
+      "item": "https://aivpn.world/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "FlClash 跨平台客户端配置与订阅同步教程",
+      "item": "https://aivpn.world/guides/flclash-desktop-guide/"
+    }
+  ]
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "FlClash 跨平台客户端配置与订阅同步教程",
+  "description": "介绍基于 Flutter 与 ClashMeta 内核开发的 FlClash 客户端在电脑与手机端的安装、订阅导入、快捷键切换及局域网共享设置。",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "mainEntityOfPage": "https://aivpn.world/guides/flclash-desktop-guide/",
+  "author": {
+    "@type": "Organization",
+    "name": "AIVPN.world 编辑组"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AIVPN.world"
+  }
+}
+</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>AIVPN.world</span>
+        <span class="brand-sub">节点资料库</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="站内搜索">搜索</button>
+        <button type="button" class="icon-btn menu-toggle" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav">菜单</button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="移动端导航">
+      <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a><a href="../../airport/index.html">机场资料库</a><a href="../../glossary/index.html">知识百科</a>
+    </nav>
+  </header>
+
+  <nav class="breadcrumbs" aria-label="面包屑导航"><div class="container"><ol><li><a href="../../index.html">首页</a></li><li><a href="../../guides/index.html">使用教程</a></li><li aria-current="page">FlClash 跨平台客户端配置与订阅同步教程</li></ol></div></nav>
+
+  <main id="main-content">
+    
+      <section class="page-hero">
+        <div class="container">
+          <span class="section-kicker">跨平台客户端</span>
+          <h1>FlClash 跨平台客户端配置与订阅同步教程</h1>
+          <p class="hero-lead">介绍基于 Flutter 与 ClashMeta 内核开发的 FlClash 客户端在电脑与手机端的安装、订阅导入、快捷键切换及局域网共享设置。</p>
+          <div class="page-meta-bar">
+            <span>发布日期：2026-12-03</span>
+            <span>最后更新：2026-12-03</span>
+            <span>分类：桌面端配置</span>
+          </div>
+        </div>
+      </section>
+      <div class="container content-layout">
+        <article class="prose">
+      <h2 id="focus">核心要点结论</h2>
+      <div class="callout"><p style="margin:0">FlClash 在 Windows、macOS、Linux 与 Android 上保持完全一致的界面逻辑，适合希望多台设备一套操作习惯搞定的新老用户。</p></div>
+      <p>如果你尚未选定合适的节点订阅服务，可先前往 <a href="../../ranking/value/index.html">性价比机场排行榜</a> 或 <a href="../../compare/index.html">14 家机场横向对比工具</a> 挑选支持对应协议（VLESS / Trojan / Shadowsocks / Hysteria2）的入门月付方案。</p>
+      <h2 id="steps">分步操作指南</h2>
+      <ol><li>根据设备系统下载对应安装包（Windows 选 exe、Mac 区分 Apple Silicon 与 Intel、安卓选 arm64 APK）。</li>
+<li>进入【配置】页点击右下角【+】，选择“通过 URL 导入”，粘贴机场 Clash 订阅链接。</li>
+<li>在【代理】页确认模式为“规则（Rule）”，并为常用节点组挑选延迟较低的地区节点。</li>
+<li>在【仪表盘】打开代理总开关；若需局域网内其他设备（如游戏机或电视）共享代理，打开【允许局域网连接】并查看本机内网 IP 与端口。</li></ol>
+      <h2 id="tips">注意事项与常见排查</h2>
+      <ul><li>局域网共享仅限家庭内部可信 Wi-Fi 使用，切勿在公共场所 Wi-Fi 下长期开放。</li>
+<li>搭配支持多设备并发（4–8 台）的机场方案使用体验更佳。</li>
+<li>支持 WebDAV 备份配置文件，方便换机快速恢复。</li></ul>
+      <p>延伸阅读：<a href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">常见代理协议解析</a> ｜ <a href="../../glossary/subscription-link/index.html">订阅链接基础知识</a> ｜ <a href="../../blog/how-to-choose-airport/index.html">机场选购完全指南</a>。</p>
+    </article>
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/index.html">返回全平台教程中心</a></li><li><a href="../../guides/subscription-safety/index.html">订阅链接安全与维护</a></li><li><a href="../../recommend/beginner/index.html">新手梯子推荐专题</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+    <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
+    <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
+    <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>
+    <li><a href="../../editorial-policy/index.html">公开评分依据与资料标注规范</a></li>
+  </ul></div></aside>
+      </div>
+    
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="footer-brand" href="../../index.html">AIVPN.world</a>
+          <p>面向中文用户的独立机场节点资料库与代理网络选购资讯站。坚持公开资料核验、明确区分实测与官方信息，不虚构测速结果与用户评价。</p>
+        </div>
+        <div class="footer-col">
+          <h3>核心导航</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比机场排行</a></li>
+            <li><a href="../../airport/index.html">机场节点资料库</a></li>
+            <li><a href="../../compare/index.html">机场横向对比</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>教程与百科</h3>
+          <ul>
+            <li><a href="../../guides/windows/index.html">Windows 机场教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 安卓教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 小火箭教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 客户端教程</a></li>
+            <li><a href="../../glossary/index.html">代理网络知识百科</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>站点规范</h3>
+          <ul>
+            <li><a href="../../editorial-policy/index.html">编辑政策与评分依据</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式与勘误</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AIVPN.world · 静态 HTML 结构化中文科技资讯门户</span>
+        <span>信息核验更新日期：2026-12-03 · 仅供技术研究与合规网络信息参考</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="search-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <input type="search" id="site-search-input" placeholder="搜索机场名称、性价比排行、协议、教程或关键词..." autocomplete="off">
+        <button type="button" class="icon-btn" id="search-close-btn">关闭</button>
+      </div>
+      <div class="modal-results" id="site-search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/site-data.js" defer></script>
+  <script src="../../js/app.js" defer></script>
+</body>
+</html>
