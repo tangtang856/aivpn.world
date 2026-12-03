@@ -141,7 +141,9 @@
       </section>
       <div class="container content-layout">
         <article class="prose">
-          <h2 id="specs">一、核心技术参数规格表</h2>
+          
+          <h2 id="specs">一、品牌技术定位与核心参数规格表</h2>
+          <p>灵动云采用平衡务实的优化节点加速架构与简洁的双档月付方案：均衡基础版 ¥20/月 100GB（参考端口 400 Mbps），畅享月付版 ¥36/月 260GB（参考端口翻倍到 800 Mbps，每 GB 成本降至 ¥0.138）。全系采用 Trojan 与 <a class="inline-auto-link" href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">Shadowsocks</a> 双主流通用协议，覆盖港、台、日、新、美五大核心节点地区与 4–6 台设备并发。</p>
           <div class="table-wrap"><table>
             <tbody>
               <tr><th style="width:190px">品牌名称</th><td><strong>灵动云</strong></td></tr>
@@ -157,7 +159,8 @@
             </tbody>
           </table></div>
 
-          <h2 id="plans">二、在售套餐、流量配额与端口带宽明细</h2>
+          <h2 id="plans">二、在售套餐详表与单档位精细拆解</h2>
+          <p>灵动云 目前提供 2 个公开核验主力套餐档位（支持 1x 基础倍率估算参考），建议根据每月流量规模、设备并发数与参考端口上限理性匹配：</p>
           <div class="table-wrap"><table>
     <thead>
       <tr>
@@ -193,8 +196,29 @@
           </tr>
     </tbody>
   </table></div>
+          <div class="grid-2" style="margin:1rem 0">
+    <div class="card">
+          <div class="card-meta"><span>档位 #1</span><span>月付</span></div>
+          <h3 class="card-title">均衡基础版（月付）（¥20 / 100GB）</h3>
+          <p style="font-size:0.88rem;margin-bottom:0.5rem"><strong>单价效率：</strong>¥0.200/GB ｜ <strong>参考端口：</strong>400 Mbps ｜ <strong>并发设备：</strong>4台设备。</p>
+          <p style="font-size:0.86rem;margin:0;color:var(--text-secondary)"><strong>容量评估：</strong>折合每日可用约 3.3 GB，适合对应强度连续使用。按 1x 基础倍率折算（折合 ¥0.200/GB）；参考端口 400 Mbps、4 台设备。</p>
+        </div>
+<div class="card">
+          <div class="card-meta"><span>档位 #2</span><span>月付</span></div>
+          <h3 class="card-title">畅享月付版（月付）（¥36 / 260GB）</h3>
+          <p style="font-size:0.88rem;margin-bottom:0.5rem"><strong>单价效率：</strong>¥0.138/GB ｜ <strong>参考端口：</strong>800 Mbps ｜ <strong>并发设备：</strong>6台设备。</p>
+          <p style="font-size:0.86rem;margin:0;color:var(--text-secondary)"><strong>容量评估：</strong>折合每日可用约 8.7 GB，适合对应强度连续使用。按 1x 基础倍率折算（折合 ¥0.138/GB）；参考端口 800 Mbps、6 台设备。</p>
+        </div>
+  </div>
 
-          <h2 id="speedtest">三、区域节点分布与第三方测速基准表</h2>
+          <h2 id="architecture">三、线路架构解析与三网运营商适配建议</h2>
+          <p>灵动云的工程思路主打轻简稳定：避免过多偏门地区和繁杂节点列表带来的切换困扰，聚焦港台日新美高频主力路线，以 Trojan 提供优质 TLS 抗干扰能力，并以 Shadowsocks 提供全设备轻量接入保障。基础版到畅享版的 2.6 倍流量跨度（100GB → 260GB）与端口翻倍（400 → 800 Mbps）让升级激励十分合理。</p>
+          <div class="callout">
+            <div class="callout-title">国内电信 / 联通 / 移动宽带选路实战建议</div>
+            <p style="margin:0">无论是电信、联通还是移动宽带用户，日常轻量检索与办公优先使用香港、日本与新加坡节点；如果偶尔遇到网络对 Shadowsocks 连接敏感，立刻切至 Trojan 节点通常能保持流畅通讯。</p>
+          </div>
+
+          <h2 id="speedtest">四、区域节点分布、测速基准与全平台客户端矩阵</h2>
           
     <div class="meter-grid">
     <div class="meter-card">
@@ -295,14 +319,50 @@
       </tbody>
     </table></div>
   
+          <h3 style="margin-top:1.35rem">各操作系统推荐客户端与内核兼容性</h3>
+          
+    <p>采用 Trojan/Shadowsocks 经典协议栈，市面新老版本主流客户端均可直接解析导入。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>操作平台</th><th>推荐客户端</th><th>配置与内核说明</th><th>对应教程</th></tr></thead>
+      <tbody>
+        <tr>
+          <td style="white-space:nowrap"><strong>Windows PC</strong></td>
+          <td>Clash Verge Rev / v2rayN</td>
+          <td><small>订阅导入后开启系统代理或 TUN 模式</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/windows/index.html">查看配置指南 →</a></td>
+        </tr><tr>
+          <td style="white-space:nowrap"><strong>macOS</strong></td>
+          <td>Clash Verge Rev / Surge / Stash</td>
+          <td><small>Apple Silicon 原生通用客户端低功耗后台运行</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/macos/index.html">查看配置指南 →</a></td>
+        </tr><tr>
+          <td style="white-space:nowrap"><strong>iOS / iPadOS</strong></td>
+          <td>Shadowrocket / Stash / Quantumult X</td>
+          <td><small>推荐 Shadowrocket 最新版，一键扫码导入自适应订阅</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/ios/index.html">查看配置指南 →</a></td>
+        </tr><tr>
+          <td style="white-space:nowrap"><strong>Android 安卓</strong></td>
+          <td>Clash Meta for Android / v2rayNG</td>
+          <td><small>原生全兼容，开启按 App 分流节省电量</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/android/index.html">查看配置指南 →</a></td>
+        </tr><tr>
+          <td style="white-space:nowrap"><strong>OpenWrt 软路由</strong></td>
+          <td>OpenClash / Passwall2</td>
+          <td><small>核对 Meta/sing-box 核心版本与并发上限避免超限</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/openwrt-openclash-guide/index.html">查看配置指南 →</a></td>
+        </tr>
+      </tbody>
+    </table></div>
+  
 
-          <h2 id="sources">四、资料来源与横向比价</h2>
+          <h2 id="sources">五、资料来源、核验边界与横向比价</h2>
           <ul><li>资费与流量提取自参考站 https://jiediantuijian.shop/airport/lingdongcloud/（2026-12-03）</li><li>核验状态：参考公开资费整理，尚未完成本站独立实测</li></ul>
           <div style="display:flex;gap:0.55rem;flex-wrap:wrap;margin-top:1rem">
             <a class="btn btn-primary btn-sm" href="https://varnexa.lingdongaff.com/#/?code=kd4yTgUr" target="_blank" rel="nofollow sponsored noopener noreferrer">前往 灵动云 官网 →</a>
             <a class="btn btn-secondary btn-sm" href="../../review/lingdongcloud/index.html">看选购决策评测（优缺点与竞品对比）</a>
             <a class="btn btn-secondary btn-sm" href="../../compare/index.html?brands=lingdongcloud,quanqiuyun">与 全球云 同屏对比</a>
           </div>
+      
           
     <section class="related-reading-box" aria-label="灵动云 延伸选型与配套指南">
       <div class="related-reading-head">
@@ -343,7 +403,7 @@
     </nav>
   
         </article>
-        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#specs">核心参数规格表</a></li><li><a href="#plans">套餐、流量与端口表</a></li><li><a href="#speedtest">节点与测速基准</a></li><li><a href="#sources">资料来源与比价</a></li></ul></div><div class="sidebar-card"><h3>快速直达</h3><p style="font-size:0.86rem;margin-bottom:0.75rem">起步 ¥20 · 日本参考 48 ms</p><a class="btn btn-primary btn-sm" href="https://varnexa.lingdongaff.com/#/?code=kd4yTgUr" target="_blank" rel="nofollow sponsored noopener noreferrer">访问官网注册 →</a></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../review/lingdongcloud/index.html">灵动云 选购决策评测</a></li><li><a href="../../compare/index.html?brands=lingdongcloud,quanqiuyun">进入 14 家横向对比工具</a></li><li><a href="../../airport/index.html">返回 14 家机场资料库</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行榜</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#specs">品牌定位与规格表</a></li><li><a href="#plans">套餐拆解与端口明细</a></li><li><a href="#architecture">线路与三网适配建议</a></li><li><a href="#speedtest">节点测速与客户端矩阵</a></li><li><a href="#sources">资料来源与比价</a></li></ul></div><div class="sidebar-card"><h3>快速直达</h3><p style="font-size:0.86rem;margin-bottom:0.75rem">起步 ¥20 · 日本参考 48 ms</p><a class="btn btn-primary btn-sm" href="https://varnexa.lingdongaff.com/#/?code=kd4yTgUr" target="_blank" rel="nofollow sponsored noopener noreferrer">访问官网注册 →</a></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../review/lingdongcloud/index.html">灵动云 选购决策评测</a></li><li><a href="../../compare/index.html?brands=lingdongcloud,quanqiuyun">进入 14 家横向对比工具</a></li><li><a href="../../airport/index.html">返回 14 家机场资料库</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行榜</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>

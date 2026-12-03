@@ -141,14 +141,16 @@
       </section>
       <div class="container content-layout">
         <article class="prose">
-          <h2 id="specs">一、核心技术参数规格表</h2>
+          
+          <h2 id="specs">一、品牌技术定位与核心参数规格表</h2>
+          <p>微风网络 Breezenet 在同批 14 家收录品牌中主打“极低月付门槛 + IEPL/IPLC 专线架构 + 现代与传统三协议并行”。其产品策略非常鲜明：入门版以 ¥8/月提供 200GB 流量和 500 Mbps 参考端口，将每 GB 标称成本压低至 ¥0.040；面向重度视频与多设备用户的进阶版则在 ¥18/月档位放开到 500GB 流量、1000 Mbps 参考端口与 6 台并发设备配额（¥0.036/GB），是目前全库标准月付单位流量成本最低的专线品牌。</p>
           <div class="table-wrap"><table>
             <tbody>
               <tr><th style="width:190px">品牌名称</th><td><strong>微风网络 Breezenet</strong></td></tr>
               <tr><th>起步价格与周期</th><td><strong>¥8</strong>（月付）</td></tr>
               <tr><th>每 GB 标称成本</th><td><strong>¥0.040 / GB</strong>（按月付基础档 1x 折算）</td></tr>
-              <tr><th>线路架构</th><td>IEPL / IPLC 专线网络（参考资料）</td></tr>
-              <tr><th>支持加密协议</th><td>VLESS / Shadowsocks / Trojan</td></tr>
+              <tr><th>线路架构</th><td><a class="inline-auto-link" href="../../glossary/iepl-iplc/index.html">IEPL</a> / IPLC 专线网络（参考资料）</td></tr>
+              <tr><th>支持加密协议</th><td>VLESS / <a class="inline-auto-link" href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">Shadowsocks</a> / Trojan</td></tr>
               <tr><th>节点地区分布</th><td>香港、台湾、日本、新加坡、美国、英国（共 6 大测试区域）</td></tr>
               <tr><th>设备并发限制</th><td>4–6 台设备并发（按套餐档位区分）</td></tr>
               <tr><th>AI 服务适配</th><td>参考资料标注支持 ChatGPT Plus、Claude、Perplexity、Midjourney（尚未独立实测）</td></tr>
@@ -157,7 +159,8 @@
             </tbody>
           </table></div>
 
-          <h2 id="plans">二、在售套餐、流量配额与端口带宽明细</h2>
+          <h2 id="plans">二、在售套餐详表与单档位精细拆解</h2>
+          <p>微风网络 Breezenet 目前提供 2 个公开核验主力套餐档位（支持 1x 基础倍率估算参考），建议根据每月流量规模、设备并发数与参考端口上限理性匹配：</p>
           <div class="table-wrap"><table>
     <thead>
       <tr>
@@ -193,8 +196,29 @@
           </tr>
     </tbody>
   </table></div>
+          <div class="grid-2" style="margin:1rem 0">
+    <div class="card">
+          <div class="card-meta"><span>档位 #1</span><span>月付</span></div>
+          <h3 class="card-title">微风入门版（月付）（¥8 / 200GB）</h3>
+          <p style="font-size:0.88rem;margin-bottom:0.5rem"><strong>单价效率：</strong>¥0.040/GB ｜ <strong>参考端口：</strong>500 Mbps ｜ <strong>并发设备：</strong>4台设备。</p>
+          <p style="font-size:0.86rem;margin:0;color:var(--text-secondary)"><strong>容量评估：</strong>折合每日可用约 6.7 GB，适合对应强度连续使用。按 1x 基础倍率折算（折合 ¥0.040/GB）；参考端口带宽 500 Mbps、4 台设备。</p>
+        </div>
+<div class="card">
+          <div class="card-meta"><span>档位 #2</span><span>月付</span></div>
+          <h3 class="card-title">微风进阶版（月付）（¥18 / 500GB）</h3>
+          <p style="font-size:0.88rem;margin-bottom:0.5rem"><strong>单价效率：</strong>¥0.036/GB ｜ <strong>参考端口：</strong>1000 Mbps ｜ <strong>并发设备：</strong>6台设备。</p>
+          <p style="font-size:0.86rem;margin:0;color:var(--text-secondary)"><strong>容量评估：</strong>折合每日可用约 16.7 GB，适合对应强度连续使用。按 1x 基础倍率折算（折合 ¥0.036/GB）；参考端口带宽 1000 Mbps、6 台设备。</p>
+        </div>
+  </div>
 
-          <h2 id="speedtest">三、区域节点分布与第三方测速基准表</h2>
+          <h2 id="architecture">三、线路架构解析与三网运营商适配建议</h2>
+          <p>从公开披露的线路结构来看，微风网络 Breezenet 在入口端承接三网流量后接入 IEPL/IPLC 专线骨干，并同时保留 VLESS、Shadowsocks 与 Trojan 三套协议栈。在协议层面上，VLESS 擅长以极小加密开销完成现代 TLS 握手并适配 Clash Meta / sing-box 内核，Shadowsocks 则保证老旧路由器与轻量插件的低内存兼容性，Trojan 则能在对常规 HTTPS TLS 特征更友好的宽带环境中扮演稳妥兜底角色。</p>
+          <div class="callout">
+            <div class="callout-title">国内电信 / 联通 / 移动宽带选路实战建议</div>
+            <p style="margin:0">针对国内三大宽带运营环境：电信用户在工作日白天与常规晚间可优先测试香港及日本专线节点；联通用户直连与跨境出口通常表现相对均衡，建议在新加坡与日本节点间比对 RTT 抖动；移动用户及校园网环境在晚 20:00–23:00 拥塞时段若遇个别入口丢包，建议在 VLESS 与 Trojan 端口间手动切换并固定 1–2 个低抖动中转节点。</p>
+          </div>
+
+          <h2 id="speedtest">四、区域节点分布、测速基准与全平台客户端矩阵</h2>
           
     <div class="meter-grid">
     <div class="meter-card">
@@ -295,14 +319,50 @@
       </tbody>
     </table></div>
   
+          <h3 style="margin-top:1.35rem">各操作系统推荐客户端与内核兼容性</h3>
+          
+    <p>含 VLESS 现代协议，需使用支持 Mihomo/sing-box 内核的最新版客户端。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>操作平台</th><th>推荐客户端</th><th>配置与内核说明</th><th>对应教程</th></tr></thead>
+      <tbody>
+        <tr>
+          <td style="white-space:nowrap"><strong>Windows PC</strong></td>
+          <td>Clash Verge Rev / v2rayN (v6+)</td>
+          <td><small>开启 TUN + Mihomo 内核可完整支持 VLESS/Hy2</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/windows/index.html">查看配置指南 →</a></td>
+        </tr><tr>
+          <td style="white-space:nowrap"><strong>macOS</strong></td>
+          <td>Clash Verge Rev / Surge / Stash</td>
+          <td><small>Apple Silicon 原生通用客户端低功耗后台运行</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/macos/index.html">查看配置指南 →</a></td>
+        </tr><tr>
+          <td style="white-space:nowrap"><strong>iOS / iPadOS</strong></td>
+          <td>Shadowrocket / Stash / Quantumult X</td>
+          <td><small>推荐 Shadowrocket 最新版，一键扫码导入自适应订阅</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/ios/index.html">查看配置指南 →</a></td>
+        </tr><tr>
+          <td style="white-space:nowrap"><strong>Android 安卓</strong></td>
+          <td>Clash Meta for Android / v2rayNG</td>
+          <td><small>务必安装 Clash Meta 或最新 v2rayNG 以解析全部节点</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/android/index.html">查看配置指南 →</a></td>
+        </tr><tr>
+          <td style="white-space:nowrap"><strong>OpenWrt 软路由</strong></td>
+          <td>OpenClash / Passwall2</td>
+          <td><small>核对 Meta/sing-box 核心版本与并发上限避免超限</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/openwrt-openclash-guide/index.html">查看配置指南 →</a></td>
+        </tr>
+      </tbody>
+    </table></div>
+  
 
-          <h2 id="sources">四、资料来源与横向比价</h2>
+          <h2 id="sources">五、资料来源、核验边界与横向比价</h2>
           <ul><li>资费与流量提取自参考站 https://jiediantuijian.shop/airport/breezenet/（2026-12-03）</li><li>核验状态：参考公开资费整理，尚未完成本站独立晚高峰实测</li></ul>
           <div style="display:flex;gap:0.55rem;flex-wrap:wrap;margin-top:1rem">
             <a class="btn btn-primary btn-sm" href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="nofollow sponsored noopener noreferrer">前往 微风网络 Breezenet 官网 →</a>
             <a class="btn btn-secondary btn-sm" href="../../review/breezenet/index.html">看选购决策评测（优缺点与竞品对比）</a>
             <a class="btn btn-secondary btn-sm" href="../../compare/index.html?brands=breezenet,muguang">与 暮光网络 同屏对比</a>
           </div>
+      
           
     <section class="related-reading-box" aria-label="微风网络 Breezenet 延伸选型与配套指南">
       <div class="related-reading-head">
@@ -343,7 +403,7 @@
     </nav>
   
         </article>
-        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#specs">核心参数规格表</a></li><li><a href="#plans">套餐、流量与端口表</a></li><li><a href="#speedtest">节点与测速基准</a></li><li><a href="#sources">资料来源与比价</a></li></ul></div><div class="sidebar-card"><h3>快速直达</h3><p style="font-size:0.86rem;margin-bottom:0.75rem">起步 ¥8 · 日本参考 32 ms</p><a class="btn btn-primary btn-sm" href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="nofollow sponsored noopener noreferrer">访问官网注册 →</a></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../review/breezenet/index.html">微风网络 Breezenet 选购决策评测</a></li><li><a href="../../compare/index.html?brands=breezenet,muguang">进入 14 家横向对比工具</a></li><li><a href="../../airport/index.html">返回 14 家机场资料库</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行榜</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#specs">品牌定位与规格表</a></li><li><a href="#plans">套餐拆解与端口明细</a></li><li><a href="#architecture">线路与三网适配建议</a></li><li><a href="#speedtest">节点测速与客户端矩阵</a></li><li><a href="#sources">资料来源与比价</a></li></ul></div><div class="sidebar-card"><h3>快速直达</h3><p style="font-size:0.86rem;margin-bottom:0.75rem">起步 ¥8 · 日本参考 32 ms</p><a class="btn btn-primary btn-sm" href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="nofollow sponsored noopener noreferrer">访问官网注册 →</a></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../review/breezenet/index.html">微风网络 Breezenet 选购决策评测</a></li><li><a href="../../compare/index.html?brands=breezenet,muguang">进入 14 家横向对比工具</a></li><li><a href="../../airport/index.html">返回 14 家机场资料库</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行榜</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>

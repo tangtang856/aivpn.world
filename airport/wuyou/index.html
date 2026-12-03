@@ -141,13 +141,15 @@
       </section>
       <div class="container content-layout">
         <article class="prose">
-          <h2 id="specs">一、核心技术参数规格表</h2>
+          
+          <h2 id="specs">一、品牌技术定位与核心参数规格表</h2>
+          <p>无忧聚焦 ¥19/月级别的纯 IPLC 国际专线入门体验，主打简洁务实的两档月付体系：基础版 ¥19/月 含 100GB 流量，进阶版 ¥36/月 升级至 260GB（单价从 ¥0.190/GB 降为 ¥0.138/GB，性价比明显提升）。协议选用最成熟普遍的 <a class="inline-auto-link" href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">Shadowsocks</a> 与 V2Ray，区域聚焦港台日新美核心五大节点圈。</p>
           <div class="table-wrap"><table>
             <tbody>
               <tr><th style="width:190px">品牌名称</th><td><strong>无忧</strong></td></tr>
               <tr><th>起步价格与周期</th><td><strong>¥19</strong>（月付）</td></tr>
               <tr><th>每 GB 标称成本</th><td><strong>¥0.190 / GB</strong>（按月付基础档 1x 折算）</td></tr>
-              <tr><th>线路架构</th><td>IPLC 国际专线（参考资料）</td></tr>
+              <tr><th>线路架构</th><td><a class="inline-auto-link" href="../../glossary/iepl-iplc/index.html">IPLC</a> 国际专线（参考资料）</td></tr>
               <tr><th>支持加密协议</th><td>Shadowsocks / V2Ray</td></tr>
               <tr><th>节点地区分布</th><td>香港、台湾、日本、新加坡、美国（共 6 大测试区域）</td></tr>
               <tr><th>设备并发限制</th><td>4–6 台设备并发</td></tr>
@@ -157,7 +159,8 @@
             </tbody>
           </table></div>
 
-          <h2 id="plans">二、在售套餐、流量配额与端口带宽明细</h2>
+          <h2 id="plans">二、在售套餐详表与单档位精细拆解</h2>
+          <p>无忧 目前提供 2 个公开核验主力套餐档位（支持 1x 基础倍率估算参考），建议根据每月流量规模、设备并发数与参考端口上限理性匹配：</p>
           <div class="table-wrap"><table>
     <thead>
       <tr>
@@ -193,8 +196,29 @@
           </tr>
     </tbody>
   </table></div>
+          <div class="grid-2" style="margin:1rem 0">
+    <div class="card">
+          <div class="card-meta"><span>档位 #1</span><span>月付</span></div>
+          <h3 class="card-title">无忧基础版（月付）（¥19 / 100GB）</h3>
+          <p style="font-size:0.88rem;margin-bottom:0.5rem"><strong>单价效率：</strong>¥0.190/GB ｜ <strong>参考端口：</strong>400 Mbps ｜ <strong>并发设备：</strong>4台设备。</p>
+          <p style="font-size:0.86rem;margin:0;color:var(--text-secondary)"><strong>容量评估：</strong>折合每日可用约 3.3 GB，适合对应强度连续使用。按 1x 基础倍率折算（折合 ¥0.190/GB）；参考端口 400 Mbps、4 台设备。</p>
+        </div>
+<div class="card">
+          <div class="card-meta"><span>档位 #2</span><span>月付</span></div>
+          <h3 class="card-title">无忧进阶版（月付）（¥36 / 260GB）</h3>
+          <p style="font-size:0.88rem;margin-bottom:0.5rem"><strong>单价效率：</strong>¥0.138/GB ｜ <strong>参考端口：</strong>800 Mbps ｜ <strong>并发设备：</strong>6台设备。</p>
+          <p style="font-size:0.86rem;margin:0;color:var(--text-secondary)"><strong>容量评估：</strong>折合每日可用约 8.7 GB，适合对应强度连续使用。按 1x 基础倍率折算（折合 ¥0.138/GB）；参考端口 800 Mbps、6 台设备。</p>
+        </div>
+  </div>
 
-          <h2 id="speedtest">三、区域节点分布与第三方测速基准表</h2>
+          <h2 id="architecture">三、线路架构解析与三网运营商适配建议</h2>
+          <p>全 IPLC 国际专线架构的核心价值在于降低跨国公网国际出口高峰时段的不可预测丢包，尤其在每晚 20:00–23:00 跨海传输容易拥塞的时间段，纯专线往往具备更平滑的 RTT 表现。由于无忧未追求花哨的多协议堆砌，而是打磨 Shadowsocks 与 V2Ray 两条经典链路，几乎任何一台老版本安卓手机、旧版 Windows 客户端或路由器插件都能开箱即用。</p>
+          <div class="callout">
+            <div class="callout-title">国内电信 / 联通 / 移动宽带选路实战建议</div>
+            <p style="margin:0">电信、联通、移动用户在无忧平台上主要围绕港台日新美五地进行日常分流即可。因为基础档 100GB 月度流量相对紧凑，强烈建议在所有设备中默认启用客户端 `Rule`（规则模式）而非全盘 `Global`（全局代理），以免 Steam 游戏下载、系统更新与国内高清视频无意间走专线耗光额度。</p>
+          </div>
+
+          <h2 id="speedtest">四、区域节点分布、测速基准与全平台客户端矩阵</h2>
           
     <div class="meter-grid">
     <div class="meter-card">
@@ -295,14 +319,50 @@
       </tbody>
     </table></div>
   
+          <h3 style="margin-top:1.35rem">各操作系统推荐客户端与内核兼容性</h3>
+          
+    <p>采用 Shadowsocks/V2Ray 经典协议栈，市面新老版本主流客户端均可直接解析导入。</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>操作平台</th><th>推荐客户端</th><th>配置与内核说明</th><th>对应教程</th></tr></thead>
+      <tbody>
+        <tr>
+          <td style="white-space:nowrap"><strong>Windows PC</strong></td>
+          <td>Clash Verge Rev / v2rayN</td>
+          <td><small>订阅导入后开启系统代理或 TUN 模式</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/windows/index.html">查看配置指南 →</a></td>
+        </tr><tr>
+          <td style="white-space:nowrap"><strong>macOS</strong></td>
+          <td>Clash Verge Rev / Surge / Stash</td>
+          <td><small>Apple Silicon 原生通用客户端低功耗后台运行</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/macos/index.html">查看配置指南 →</a></td>
+        </tr><tr>
+          <td style="white-space:nowrap"><strong>iOS / iPadOS</strong></td>
+          <td>Shadowrocket / Stash / Quantumult X</td>
+          <td><small>推荐 Shadowrocket 最新版，一键扫码导入自适应订阅</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/ios/index.html">查看配置指南 →</a></td>
+        </tr><tr>
+          <td style="white-space:nowrap"><strong>Android 安卓</strong></td>
+          <td>Clash Meta for Android / v2rayNG</td>
+          <td><small>原生全兼容，开启按 App 分流节省电量</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/android/index.html">查看配置指南 →</a></td>
+        </tr><tr>
+          <td style="white-space:nowrap"><strong>OpenWrt 软路由</strong></td>
+          <td>OpenClash / Passwall2</td>
+          <td><small>核对 Meta/sing-box 核心版本与并发上限避免超限</small></td>
+          <td style="white-space:nowrap"><a href="../../guides/openwrt-openclash-guide/index.html">查看配置指南 →</a></td>
+        </tr>
+      </tbody>
+    </table></div>
+  
 
-          <h2 id="sources">四、资料来源与横向比价</h2>
+          <h2 id="sources">五、资料来源、核验边界与横向比价</h2>
           <ul><li>资费与流量提取自参考站 https://jiediantuijian.shop/airport/wuyou/（2026-12-03）</li><li>核验状态：参考公开资费整理，尚未完成本站独立实测</li></ul>
           <div style="display:flex;gap:0.55rem;flex-wrap:wrap;margin-top:1rem">
             <a class="btn btn-primary btn-sm" href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" target="_blank" rel="nofollow sponsored noopener noreferrer">前往 无忧 官网 →</a>
             <a class="btn btn-secondary btn-sm" href="../../review/wuyou/index.html">看选购决策评测（优缺点与竞品对比）</a>
             <a class="btn btn-secondary btn-sm" href="../../compare/index.html?brands=wuyou,lingmao">与 灵猫 同屏对比</a>
           </div>
+      
           
     <section class="related-reading-box" aria-label="无忧 延伸选型与配套指南">
       <div class="related-reading-head">
@@ -343,7 +403,7 @@
     </nav>
   
         </article>
-        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#specs">核心参数规格表</a></li><li><a href="#plans">套餐、流量与端口表</a></li><li><a href="#speedtest">节点与测速基准</a></li><li><a href="#sources">资料来源与比价</a></li></ul></div><div class="sidebar-card"><h3>快速直达</h3><p style="font-size:0.86rem;margin-bottom:0.75rem">起步 ¥19 · 日本参考 33 ms</p><a class="btn btn-primary btn-sm" href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" target="_blank" rel="nofollow sponsored noopener noreferrer">访问官网注册 →</a></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../review/wuyou/index.html">无忧 选购决策评测</a></li><li><a href="../../compare/index.html?brands=wuyou,lingmao">进入 14 家横向对比工具</a></li><li><a href="../../airport/index.html">返回 14 家机场资料库</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行榜</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#specs">品牌定位与规格表</a></li><li><a href="#plans">套餐拆解与端口明细</a></li><li><a href="#architecture">线路与三网适配建议</a></li><li><a href="#speedtest">节点测速与客户端矩阵</a></li><li><a href="#sources">资料来源与比价</a></li></ul></div><div class="sidebar-card"><h3>快速直达</h3><p style="font-size:0.86rem;margin-bottom:0.75rem">起步 ¥19 · 日本参考 33 ms</p><a class="btn btn-primary btn-sm" href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" target="_blank" rel="nofollow sponsored noopener noreferrer">访问官网注册 →</a></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../review/wuyou/index.html">无忧 选购决策评测</a></li><li><a href="../../compare/index.html?brands=wuyou,lingmao">进入 14 家横向对比工具</a></li><li><a href="../../airport/index.html">返回 14 家机场资料库</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行榜</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>
