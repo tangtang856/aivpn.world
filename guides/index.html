@@ -54,23 +54,42 @@
 <body>
   <a class="skip-link" href="#main-content">跳至正文内容</a>
 
+  <div class="top-ticker">
+    <div class="container ticker-inner">
+      <div class="ticker-status">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>AIVPN.world 资料库同步：14 家机场资费 · 100 篇选购深文 · 30 篇客户端教程（核验 2026-12-03）</span>
+      </div>
+      <div class="ticker-links">
+        <a href="../airport/index.html">14家资料库</a>
+        <a href="../ranking/value/index.html">每GB单价榜</a>
+        <a href="../editorial-policy/index.html">评分与推广披露</a>
+      </div>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-logo" href="../index.html">
-        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span class="brand-shield" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+        </span>
         <span>AIVPN.world</span>
-        <span class="brand-sub">节点资料库</span>
+        <span class="brand-sub">NODE LAB</span>
       </a>
       <nav class="main-nav" aria-label="主导航">
-        <a href="../index.html">首页</a><a href="../recommend/index.html">机场推荐</a><a href="../ranking/index.html">机场排行</a><a href="../review/index.html">机场评测</a><a href="../compare/index.html">机场对比</a><a href="../guides/index.html" class="is-active" aria-current="page">使用教程</a><a href="../blog/index.html">博客文章</a>
+        <a href="../index.html">首页</a><a href="../recommend/index.html">机场推荐<span class="nav-count">6</span></a><a href="../ranking/index.html">机场排行<span class="nav-count">4</span></a><a href="../review/index.html">机场评测<span class="nav-count">14</span></a><a href="../compare/index.html">对比<span class="nav-count">PK</span></a><a href="../guides/index.html" class="is-active" aria-current="page">使用教程<span class="nav-count">30</span></a><a href="../blog/index.html">博客文章<span class="nav-count">100</span></a>
       </nav>
       <div class="header-actions">
-        <button type="button" class="icon-btn" data-open-search aria-label="站内搜索">搜索</button>
+        <button type="button" class="search-pill-btn" data-open-search aria-label="站内搜索">
+          <span>全站检索</span>
+          <span class="kbd-hint">Ctrl+K</span>
+        </button>
         <button type="button" class="icon-btn menu-toggle" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav">菜单</button>
       </div>
     </div>
     <nav class="mobile-nav" id="mobile-nav" aria-label="移动端导航">
-      <a href="../index.html">首页</a><a href="../recommend/index.html">机场推荐</a><a href="../ranking/index.html">机场排行</a><a href="../review/index.html">机场评测</a><a href="../compare/index.html">机场对比</a><a href="../guides/index.html">使用教程</a><a href="../blog/index.html">博客文章</a><a href="../airport/index.html">机场资料库</a><a href="../glossary/index.html">知识百科</a>
+      <a href="../index.html"><span>首页</span><span>→</span></a><a href="../recommend/index.html"><span>机场推荐</span><span>→</span></a><a href="../ranking/index.html"><span>机场排行</span><span>→</span></a><a href="../review/index.html"><span>机场评测</span><span>→</span></a><a href="../compare/index.html"><span>对比</span><span>→</span></a><a href="../guides/index.html"><span>使用教程</span><span>→</span></a><a href="../blog/index.html"><span>博客文章</span><span>→</span></a><a href="../airport/index.html"><span>机场资料库 (14 家)</span><span>→</span></a><a href="../glossary/index.html"><span>知识百科词典</span><span>→</span></a>
     </nav>
   </header>
 
@@ -80,9 +99,9 @@
     
     <section class="page-hero">
       <div class="container">
-        <span class="section-kicker">Guides &amp; Tutorials</span>
+        <span class="section-kicker">Guides &amp; Tutorials Workbench</span>
         <h1>全平台机场与 VPN 节点使用教程中心（共 30 篇）</h1>
-        <p class="hero-lead">覆盖 Windows、Android、iOS、macOS、Linux、OpenWrt 软路由、开发者命令行/IDE、AI 应用固定分流与系统排错，支持按平台分类筛选。</p>
+        <p class="hero-lead">覆盖 Windows、Android、iOS、macOS、Linux、OpenWrt 软路由、开发者命令行/IDE、AI 应用固定分流与系统排错，支持左侧分类与实时搜索过滤。</p>
         <div class="page-meta-bar">
           <span>教程总数：30 篇</span>
           <span>最后更新：2026-12-03</span>
@@ -90,10 +109,20 @@
       </div>
     </section>
     <section class="section">
-      <div class="container"><div class="filter-pills" data-pill-group data-pill-target="[data-guide-sec]">
-    <button type="button" class="pill-btn is-active" data-filter="all">全部 30 篇</button>
-    <button type="button" class="pill-btn" data-filter="桌面端配置">桌面端配置</button><button type="button" class="pill-btn" data-filter="移动端配置">移动端配置</button><button type="button" class="pill-btn" data-filter="排错与安全">排错与安全</button><button type="button" class="pill-btn" data-filter="跨平台客户端">跨平台客户端</button><button type="button" class="pill-btn" data-filter="路由器与透明代理">路由器与透明代理</button><button type="button" class="pill-btn" data-filter="开发者与 CLI">开发者与 CLI</button><button type="button" class="pill-btn" data-filter="AI 场景实战">AI 场景实战</button>
-  </div><div style="margin-bottom:2.25rem" data-guide-sec data-tags="桌面端配置">
+      <div class="container workbench-layout">
+        <aside class="workbench-nav" data-wb-nav>
+    <h2>教程分类工作台 (30 篇)</h2>
+    <div style="margin-bottom:0.85rem">
+      <label for="wb-search-input" class="sr-only">搜索教程</label>
+      <input type="search" id="wb-search-input" placeholder="过滤教程（如 TUN / Docker / iOS）..." style="width:100%;min-height:36px;padding:0.38rem 0.65rem;border:1px solid var(--border-strong);border-radius:var(--radius-sm);font-family:inherit;font-size:0.86rem">
+    </div>
+    <div class="workbench-cat-list">
+      <button type="button" class="workbench-cat-btn is-active" data-wb-cat="all">全部教程 <span class="workbench-count">30</span></button>
+      <button type="button" class="workbench-cat-btn" data-wb-cat="桌面端配置">桌面端配置 <span class="workbench-count">6</span></button><button type="button" class="workbench-cat-btn" data-wb-cat="移动端配置">移动端配置 <span class="workbench-count">8</span></button><button type="button" class="workbench-cat-btn" data-wb-cat="排错与安全">排错与安全 <span class="workbench-count">4</span></button><button type="button" class="workbench-cat-btn" data-wb-cat="跨平台客户端">跨平台客户端 <span class="workbench-count">2</span></button><button type="button" class="workbench-cat-btn" data-wb-cat="路由器与透明代理">路由器与透明代理 <span class="workbench-count">3</span></button><button type="button" class="workbench-cat-btn" data-wb-cat="开发者与 CLI">开发者与 CLI <span class="workbench-count">5</span></button><button type="button" class="workbench-cat-btn" data-wb-cat="AI 场景实战">AI 场景实战 <span class="workbench-count">2</span></button>
+    </div>
+    <p id="wb-result-count" style="font-size:0.8rem;color:var(--text-muted);margin:0.85rem 0 0">当前匹配 30 篇教程</p>
+  </aside>
+        <div><div style="margin-bottom:2.25rem" data-wb-sec="桌面端配置">
         <div class="section-head" style="margin-bottom:0.9rem">
           <div>
             <span class="section-kicker">桌面端配置</span>
@@ -101,7 +130,7 @@
           </div>
         </div>
         <div class="editorial-list">
-          <div class="editorial-row">
+          <div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">Windows 教程</span>
               <h3><a href="windows/index.html">Windows 电脑配置机场节点完整教程</a></h3>
@@ -109,7 +138,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="windows/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">macOS 教程</span>
               <h3><a href="macos/index.html">macOS 苹果电脑机场客户端配置教程</a></h3>
@@ -117,7 +146,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="macos/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">Windows 进阶</span>
               <h3><a href="clash-verge-rev-windows/index.html">Clash Verge Rev Windows 进阶规则分流与覆写教程</a></h3>
@@ -125,7 +154,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="clash-verge-rev-windows/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">Windows 客户端</span>
               <h3><a href="v2rayn-windows-guide/index.html">v2rayN 客户端从安装到路由分流完整教程</a></h3>
@@ -133,7 +162,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="v2rayn-windows-guide/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">跨平台客户端</span>
               <h3><a href="flclash-desktop-guide/index.html">FlClash 跨平台客户端配置与订阅同步教程</a></h3>
@@ -141,7 +170,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="flclash-desktop-guide/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">Linux 教程</span>
               <h3><a href="linux-desktop-mihomo/index.html">Ubuntu / Debian Linux 桌面端 Mihomo 代理配置教程</a></h3>
@@ -151,7 +180,7 @@
           </div>
         </div>
       </div>
-<div style="margin-bottom:2.25rem" data-guide-sec data-tags="移动端配置">
+<div style="margin-bottom:2.25rem" data-wb-sec="移动端配置">
         <div class="section-head" style="margin-bottom:0.9rem">
           <div>
             <span class="section-kicker">移动端配置</span>
@@ -159,7 +188,7 @@
           </div>
         </div>
         <div class="editorial-list">
-          <div class="editorial-row">
+          <div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">Android 教程</span>
               <h3><a href="android/index.html">Android 安卓手机使用机场节点教程</a></h3>
@@ -167,7 +196,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="android/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">iOS / iPhone 教程</span>
               <h3><a href="ios/index.html">iOS / iPhone 配置机场节点与小火箭教程</a></h3>
@@ -175,7 +204,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="ios/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">Android 进阶</span>
               <h3><a href="clash-meta-android/index.html">Clash Meta for Android 覆写规则与省电保活教程</a></h3>
@@ -183,7 +212,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="clash-meta-android/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">Android 客户端</span>
               <h3><a href="v2rayng-android-guide/index.html">v2rayNG 安卓端订阅更新与自定义分流教程</a></h3>
@@ -191,7 +220,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="v2rayng-android-guide/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">现代内核</span>
               <h3><a href="sing-box-android-ios/index.html">sing-box 客户端通用配置与节点导入指南</a></h3>
@@ -199,7 +228,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="sing-box-android-ios/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">iOS 进阶</span>
               <h3><a href="shadowrocket-rules-guide/index.html">Shadowrocket 小火箭自定义分流规则与去广告教程</a></h3>
@@ -207,7 +236,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="shadowrocket-rules-guide/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">iOS 进阶</span>
               <h3><a href="quantumult-x-ios-guide/index.html">Quantumult X 圈 X 基础节点订阅与分流入门教程</a></h3>
@@ -215,7 +244,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="quantumult-x-ios-guide/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">iOS 安全必读</span>
               <h3><a href="ios-apple-id-safety/index.html">外区 Apple ID 注册、充值与防封锁安全操作教程</a></h3>
@@ -225,7 +254,7 @@
           </div>
         </div>
       </div>
-<div style="margin-bottom:2.25rem" data-guide-sec data-tags="排错与安全">
+<div style="margin-bottom:2.25rem" data-wb-sec="排错与安全">
         <div class="section-head" style="margin-bottom:0.9rem">
           <div>
             <span class="section-kicker">排错与安全</span>
@@ -233,7 +262,7 @@
           </div>
         </div>
         <div class="editorial-list">
-          <div class="editorial-row">
+          <div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">订阅与安全维护</span>
               <h3><a href="subscription-safety/index.html">机场订阅链接管理、排查与安全维护教程</a></h3>
@@ -241,7 +270,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="subscription-safety/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">浏览器排错</span>
               <h3><a href="chrome-edge-switchyomega/index.html">Chrome / Edge 浏览器分流与系统代理冲突排查指南</a></h3>
@@ -249,7 +278,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="chrome-edge-switchyomega/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">DNS 与隐私</span>
               <h3><a href="dns-leak-and-fakeip/index.html">Fake-IP 与 Redir-Host 模式选择及 DNS 泄露检查教程</a></h3>
@@ -257,7 +286,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="dns-leak-and-fakeip/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">系统排错</span>
               <h3><a href="tun-mode-troubleshooting/index.html">Windows/macOS 开启 TUN 模式失败与权限修复指南</a></h3>
@@ -267,7 +296,7 @@
           </div>
         </div>
       </div>
-<div style="margin-bottom:2.25rem" data-guide-sec data-tags="跨平台客户端">
+<div style="margin-bottom:2.25rem" data-wb-sec="跨平台客户端">
         <div class="section-head" style="margin-bottom:0.9rem">
           <div>
             <span class="section-kicker">跨平台客户端</span>
@@ -275,7 +304,7 @@
           </div>
         </div>
         <div class="editorial-list">
-          <div class="editorial-row">
+          <div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">苹果生态</span>
               <h3><a href="stash-ios-macos-guide/index.html">Stash 跨苹果生态（iOS/macOS）Clash 配置同步教程</a></h3>
@@ -283,7 +312,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="stash-ios-macos-guide/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">专业工具</span>
               <h3><a href="surge-macos-ios-guide/index.html">Surge for Mac/iOS 核心配置与策略组管理教程</a></h3>
@@ -293,7 +322,7 @@
           </div>
         </div>
       </div>
-<div style="margin-bottom:2.25rem" data-guide-sec data-tags="路由器与透明代理">
+<div style="margin-bottom:2.25rem" data-wb-sec="路由器与透明代理">
         <div class="section-head" style="margin-bottom:0.9rem">
           <div>
             <span class="section-kicker">路由器与透明代理</span>
@@ -301,7 +330,7 @@
           </div>
         </div>
         <div class="editorial-list">
-          <div class="editorial-row">
+          <div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">OpenWrt 教程</span>
               <h3><a href="openwrt-passwall-guide/index.html">OpenWrt 软路由 PassWall 插件配置机场订阅教程</a></h3>
@@ -309,7 +338,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="openwrt-passwall-guide/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">OpenWrt 教程</span>
               <h3><a href="openwrt-openclash-guide/index.html">OpenWrt OpenClash 旁路由透明代理配置指南</a></h3>
@@ -317,7 +346,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="openwrt-openclash-guide/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">电视大屏</span>
               <h3><a href="smart-tv-appletv-proxy/index.html">Apple TV（tvOS）与安卓智能电视接入机场节点教程</a></h3>
@@ -327,7 +356,7 @@
           </div>
         </div>
       </div>
-<div style="margin-bottom:2.25rem" data-guide-sec data-tags="开发者与 CLI">
+<div style="margin-bottom:2.25rem" data-wb-sec="开发者与 CLI">
         <div class="section-head" style="margin-bottom:0.9rem">
           <div>
             <span class="section-kicker">开发者与 CLI</span>
@@ -335,7 +364,7 @@
           </div>
         </div>
         <div class="editorial-list">
-          <div class="editorial-row">
+          <div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">Docker 代理</span>
               <h3><a href="docker-proxy-config/index.html">Docker 守护进程与容器拉取镜像代理配置教程</a></h3>
@@ -343,7 +372,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="docker-proxy-config/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">Git / GitHub</span>
               <h3><a href="git-github-proxy/index.html">Git / GitHub CLI 拉取代码与 SSH 加速代理设置教程</a></h3>
@@ -351,7 +380,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="git-github-proxy/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">包管理器代理</span>
               <h3><a href="npm-pip-uv-proxy/index.html">Node.js (npm/pnpm) 与 Python (pip/uv) 命令行代理教程</a></h3>
@@ -359,7 +388,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="npm-pip-uv-proxy/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">IDE 与 AI 编程</span>
               <h3><a href="vscode-cursor-proxy/index.html">VS Code、Cursor 与 AI 编程助手网络代理排查教程</a></h3>
@@ -367,7 +396,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="vscode-cursor-proxy/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">游戏与主机</span>
               <h3><a href="steam-console-udp-proxy/index.html">游戏主机与 Steam 商店社区加速代理及 NAT 排查教程</a></h3>
@@ -377,7 +406,7 @@
           </div>
         </div>
       </div>
-<div style="margin-bottom:2.25rem" data-guide-sec data-tags="AI 场景实战">
+<div style="margin-bottom:2.25rem" data-wb-sec="AI 场景实战">
         <div class="section-head" style="margin-bottom:0.9rem">
           <div>
             <span class="section-kicker">AI 场景实战</span>
@@ -385,7 +414,7 @@
           </div>
         </div>
         <div class="editorial-list">
-          <div class="editorial-row">
+          <div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">AI 客户端配置</span>
               <h3><a href="chatgpt-app-proxy-setup/index.html">ChatGPT 桌面端与移动端 App 固定节点防风控配置教程</a></h3>
@@ -393,7 +422,7 @@
             </div>
             <a class="btn btn-secondary btn-sm" href="chatgpt-app-proxy-setup/index.html" style="flex-shrink:0">阅读教程 →</a>
           </div>
-<div class="editorial-row">
+<div class="editorial-row" data-wb-item>
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.3rem">AI 规则分流</span>
               <h3><a href="claude-gemini-split-routing/index.html">为 Claude、Gemini 与 Copilot 配置独立策略组教程</a></h3>
@@ -403,6 +432,7 @@
           </div>
         </div>
       </div></div>
+      </div>
     </section>
   
   </main>

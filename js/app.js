@@ -1,6 +1,7 @@
 /* ==========================================================================
-   AIVPN.world — Lightweight Vanilla JS Interactions
-   Handles: Mobile Nav, Search Modal, Table Filter Pills, Directory Filter
+   AIVPN.world — Lightweight Vanilla JS Interactions (v3.0)
+   Handles: Mobile Nav, Command Search, Hero Matcher Widget, Dashboard Tabs,
+            Workbench Filter/Search, Directory Filter
    Zero external libraries · Full file:// compatibility
    ========================================================================== */
 (function () {
@@ -10,6 +11,14 @@
 
   function resolveUrl(relPath) {
     return rootPrefix + relPath;
+  }
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
   }
 
   /* 1. Mobile Navigation Drawer */
@@ -23,7 +32,7 @@
     });
   }
 
-  /* 2. Global Site Search Modal */
+  /* 2. Global Command Search Modal */
   var searchOpenBtns = document.querySelectorAll("[data-open-search]");
   var searchModal = document.getElementById("search-modal");
   var searchInput = document.getElementById("site-search-input");
@@ -52,8 +61,8 @@
       return;
     }
 
-    var html = matched
-      .slice(0, 16)
+    searchResults.innerHTML = matched
+      .slice(0, 18)
       .map(function (item) {
         return (
           '<a class="search-result-item" href="' +
@@ -69,7 +78,6 @@
         );
       })
       .join("");
-    searchResults.innerHTML = html;
   }
 
   function openSearch() {
@@ -93,9 +101,7 @@
   for (var i = 0; i < searchOpenBtns.length; i++) {
     searchOpenBtns[i].addEventListener("click", openSearch);
   }
-  if (searchCloseBtn) {
-    searchCloseBtn.addEventListener("click", closeSearch);
-  }
+  if (searchCloseBtn) searchCloseBtn.addEventListener("click", closeSearch);
   if (searchModal) {
     searchModal.addEventListener("click", function (e) {
       if (e.target === searchModal) closeSearch();
@@ -114,7 +120,76 @@
     }
   });
 
-  /* 3. Airport Directory Interactive Filter (on /airport/index.html) */
+  /* 3. Hero Interactive Quick-Matcher Widget */
+  var widgetTabs = document.querySelectorAll("[data-hero-pick]");
+  var widgetBox = document.getElementById("hero-widget-result");
+  if (widgetTabs.length && widgetBox && window.AIVPN_DATA && window.AIVPN_DATA.airports) {
+    var byId = {};
+    for (var aIdx = 0; aIdx < window.AIVPN_DATA.airports.length; aIdx++) {
+      byId[window.AIVPN_DATA.airports[aIdx].id] = window.AIVPN_DATA.airports[aIdx];
+    }
+
+    var pickReasons = {
+      breezenet: "IEPL/IPLC 专线入门低门槛，¥8/月即享 200GB 与 VLESS/SS/Trojan 三协议。",
+      yinxingren: "IEPL 纯专线 + 5–8 台设备并发 + Hysteria2 支持，覆盖英韩欧美亚太 7 大区。",
+      feiv: "¥4.9/月最低试错门槛，另提供 ¥29/200GB 不限时流量包作零月租备用。",
+      feimaoyun: "标准月付 ¥16/月含 350GB 大流量（¥0.046/GB），年付折算低至约 ¥7/月。"
+    };
+
+    for (var wIdx = 0; wIdx < widgetTabs.length; wIdx++) {
+      widgetTabs[wIdx].addEventListener("click", function () {
+        var id = this.getAttribute("data-hero-pick");
+        var a = byId[id];
+        if (!a) return;
+
+        for (var t = 0; t < widgetTabs.length; t++) {
+          widgetTabs[t].classList.toggle("is-active", widgetTabs[t] === this);
+        }
+
+        widgetBox.innerHTML =
+          '<div class="widget-result-title">' +
+          escapeHtml(a.name) +
+          '</div><div class="widget-result-meta">' +
+          escapeHtml(pickReasons[id] || a.shortTagline) +
+          '</div><div class="widget-kv"><div><span>月付起步</span><strong>¥' +
+          escapeHtml(a.startingPrice) +
+          '</strong></div><div><span>每 GB 单价</span><strong>' +
+          (a.perGB !== null ? "¥" + a.perGB.toFixed(3) : "-") +
+          '</strong></div><div><span>设备并发</span><strong>' +
+          escapeHtml(a.deviceLimit) +
+          '</strong></div></div><div style="display:flex;gap:0.5rem;flex-wrap:wrap">' +
+          '<a class="btn btn-primary btn-sm" href="' +
+          resolveUrl("airport/" + escapeHtml(a.slug) + "/index.html") +
+          '" style="flex:1">看套餐与测速</a>' +
+          '<a class="btn btn-ghost-dark btn-sm" href="' +
+          escapeHtml(a.affiliateUrl) +
+          '" target="_blank" rel="nofollow sponsored noopener noreferrer">官网 →</a></div>';
+      });
+    }
+  }
+
+  /* 4. Multi-Tab Dashboard Switcher */
+  var tabGroups = document.querySelectorAll("[data-tab-group]");
+  for (var tg = 0; tg < tabGroups.length; tg++) {
+    (function (group) {
+      var btns = group.querySelectorAll("[data-tab-target]");
+      for (var b = 0; b < btns.length; b++) {
+        btns[b].addEventListener("click", function () {
+          var targetId = this.getAttribute("data-tab-target");
+          var container = group.parentElement;
+          var panels = container ? container.querySelectorAll("[data-tab-panel]") : [];
+          for (var x = 0; x < btns.length; x++) {
+            btns[x].classList.toggle("is-active", btns[x] === this);
+          }
+          for (var p = 0; p < panels.length; p++) {
+            panels[p].classList.toggle("is-active", panels[p].id === targetId);
+          }
+        });
+      }
+    })(tabGroups[tg]);
+  }
+
+  /* 5. Airport Directory Interactive Filter (on /airport/index.html) */
   var filterBilling = document.getElementById("filter-billing");
   var filterProtocol = document.getElementById("filter-protocol");
   var filterScenario = document.getElementById("filter-scenario");
@@ -147,7 +222,7 @@
   if (filterProtocol) filterProtocol.addEventListener("change", applyDirectoryFilters);
   if (filterScenario) filterScenario.addEventListener("change", applyDirectoryFilters);
 
-  /* 4. Interactive Pill Filter for Tables & Category Sections */
+  /* 6. Interactive Pill Filter for Tables & Category Sections */
   var pillGroups = document.querySelectorAll("[data-pill-group]");
   for (var g = 0; g < pillGroups.length; g++) {
     (function (group) {
@@ -171,11 +246,55 @@
     })(pillGroups[g]);
   }
 
-  function escapeHtml(str) {
-    return String(str)
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
+  /* 7. Workbench Split Directory (Category Buttons + Live Text Filter) */
+  var wbNav = document.querySelector("[data-wb-nav]");
+  var wbSearch = document.getElementById("wb-search-input");
+  var wbCount = document.getElementById("wb-result-count");
+  var wbSections = document.querySelectorAll("[data-wb-sec]");
+  if (wbNav && wbSections.length) {
+    var wbBtns = wbNav.querySelectorAll("[data-wb-cat]");
+    var activeCat = "all";
+
+    function applyWorkbenchFilter() {
+      var q = wbSearch ? wbSearch.value.trim().toLowerCase() : "";
+      var visibleRows = 0;
+
+      for (var s = 0; s < wbSections.length; s++) {
+        var sec = wbSections[s];
+        var secCat = sec.getAttribute("data-wb-sec");
+        var catMatch = activeCat === "all" || secCat === activeCat;
+        var rows = sec.querySelectorAll("[data-wb-item]");
+        var secVisible = 0;
+
+        for (var r = 0; r < rows.length; r++) {
+          var row = rows[r];
+          var txt = row.textContent.toLowerCase();
+          var showRow = catMatch && (!q || txt.indexOf(q) !== -1);
+          row.style.display = showRow ? "" : "none";
+          if (showRow) {
+            secVisible++;
+            visibleRows++;
+          }
+        }
+        sec.style.display = secVisible > 0 ? "" : "none";
+      }
+
+      if (wbCount) {
+        wbCount.textContent = "当前匹配 " + visibleRows + " 篇内容";
+      }
+    }
+
+    for (var wb = 0; wb < wbBtns.length; wb++) {
+      wbBtns[wb].addEventListener("click", function () {
+        activeCat = this.getAttribute("data-wb-cat") || "all";
+        for (var x = 0; x < wbBtns.length; x++) {
+          wbBtns[x].classList.toggle("is-active", wbBtns[x] === this);
+        }
+        applyWorkbenchFilter();
+      });
+    }
+    if (wbSearch) {
+      wbSearch.addEventListener("input", applyWorkbenchFilter);
+    }
   }
 })();
