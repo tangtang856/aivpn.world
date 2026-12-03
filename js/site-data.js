@@ -906,172 +906,172 @@ window.AIVPN_DATA = {
       "keywords": "免责声明 风险提示"
     },
     {
-      "title": "微风网络 Breezenet 资料卡（¥8起）",
+      "title": "微风网络 Breezenet如何？套餐价格、流量、节点与测速资料（¥8起）",
       "path": "airport/breezenet/index.html",
       "type": "品牌资料",
-      "keywords": "微风网络 Breezenet breezenet IEPL / IPLC 专线网络（参考资料） VLESS Shadowsocks Trojan IEPL/IPLC 专线 · ¥8/月起 200GB"
+      "keywords": "微风网络 Breezenet 微风网络 Breezenet如何 微风网络 Breezenet怎么样 breezenet 套餐价格 流量 节点 测速 IEPL / IPLC 专线网络（参考资料） VLESS Shadowsocks Trojan"
     },
     {
-      "title": "微风网络 Breezenet 独立评测",
+      "title": "微风网络 Breezenet怎么样？17 项套餐资费与测速深度评测",
       "path": "review/breezenet/index.html",
       "type": "独立评测",
-      "keywords": "微风网络 Breezenet评测 breezenet IEPL / IPLC 专线网络（参考资料） VLESS Shadowsocks Trojan"
+      "keywords": "微风网络 Breezenet怎么样 微风网络 Breezenet评测 breezenet 晚高峰测速 IEPL / IPLC 专线网络（参考资料） VLESS Shadowsocks Trojan"
     },
     {
-      "title": "暮光网络 资料卡（¥20起）",
+      "title": "暮光网络如何？套餐价格、流量、节点与测速资料（¥20起）",
       "path": "airport/muguang/index.html",
       "type": "品牌资料",
-      "keywords": "暮光网络 muguang 专线节点架构（参考资料） VLESS Shadowsocks 专线节点 · ¥20/月起 120GB · VLESS"
+      "keywords": "暮光网络 暮光网络如何 暮光网络怎么样 muguang 套餐价格 流量 节点 测速 专线节点架构（参考资料） VLESS Shadowsocks"
     },
     {
-      "title": "暮光网络 独立评测",
+      "title": "暮光网络怎么样？17 项套餐资费与测速深度评测",
       "path": "review/muguang/index.html",
       "type": "独立评测",
-      "keywords": "暮光网络评测 muguang 专线节点架构（参考资料） VLESS Shadowsocks"
+      "keywords": "暮光网络怎么样 暮光网络评测 muguang 晚高峰测速 专线节点架构（参考资料） VLESS Shadowsocks"
     },
     {
-      "title": "飞猫云 资料卡（¥16起）",
+      "title": "飞猫云如何？套餐价格、流量、节点与测速资料（¥16起）",
       "path": "airport/feimaoyun/index.html",
       "type": "品牌资料",
-      "keywords": "飞猫云 feimaoyun IEPL/IPLC 专线 + 优质中转混合链路（参考资料） Shadowsocks V2Ray Trojan IEPL/IPLC 混合中转 · 年付折算 ¥7/月起"
+      "keywords": "飞猫云 飞猫云如何 飞猫云怎么样 feimaoyun 套餐价格 流量 节点 测速 IEPL/IPLC 专线 + 优质中转混合链路（参考资料） Shadowsocks V2Ray Trojan"
     },
     {
-      "title": "飞猫云 独立评测",
+      "title": "飞猫云怎么样？17 项套餐资费与测速深度评测",
       "path": "review/feimaoyun/index.html",
       "type": "独立评测",
-      "keywords": "飞猫云评测 feimaoyun IEPL/IPLC 专线 + 优质中转混合链路（参考资料） Shadowsocks V2Ray Trojan"
+      "keywords": "飞猫云怎么样 飞猫云评测 feimaoyun 晚高峰测速 IEPL/IPLC 专线 + 优质中转混合链路（参考资料） Shadowsocks V2Ray Trojan"
     },
     {
-      "title": "无忧 资料卡（¥19起）",
+      "title": "无忧如何？套餐价格、流量、节点与测速资料（¥19起）",
       "path": "airport/wuyou/index.html",
       "type": "品牌资料",
-      "keywords": "无忧 wuyou IPLC 国际专线（参考资料） Shadowsocks V2Ray IPLC 专线 · ¥19/月起 100GB"
+      "keywords": "无忧 无忧如何 无忧怎么样 wuyou 套餐价格 流量 节点 测速 IPLC 国际专线（参考资料） Shadowsocks V2Ray"
     },
     {
-      "title": "无忧 独立评测",
+      "title": "无忧怎么样？17 项套餐资费与测速深度评测",
       "path": "review/wuyou/index.html",
       "type": "独立评测",
-      "keywords": "无忧评测 wuyou IPLC 国际专线（参考资料） Shadowsocks V2Ray"
+      "keywords": "无忧怎么样 无忧评测 wuyou 晚高峰测速 IPLC 国际专线（参考资料） Shadowsocks V2Ray"
     },
     {
-      "title": "灵猫 资料卡（¥25起）",
+      "title": "灵猫如何？套餐价格、流量、节点与测速资料（¥25起）",
       "path": "airport/lingmao/index.html",
       "type": "品牌资料",
-      "keywords": "灵猫 lingmao IPLC 专线网络（参考资料） V2Ray Shadowsocks IPLC 专线 · ¥25/月起 150GB"
+      "keywords": "灵猫 灵猫如何 灵猫怎么样 lingmao 套餐价格 流量 节点 测速 IPLC 专线网络（参考资料） V2Ray Shadowsocks"
     },
     {
-      "title": "灵猫 独立评测",
+      "title": "灵猫怎么样？17 项套餐资费与测速深度评测",
       "path": "review/lingmao/index.html",
       "type": "独立评测",
-      "keywords": "灵猫评测 lingmao IPLC 专线网络（参考资料） V2Ray Shadowsocks"
+      "keywords": "灵猫怎么样 灵猫评测 lingmao 晚高峰测速 IPLC 专线网络（参考资料） V2Ray Shadowsocks"
     },
     {
-      "title": "闪跃 FlashLeap 资料卡（¥24起）",
+      "title": "闪跃 FlashLeap如何？套餐价格、流量、节点与测速资料（¥24起）",
       "path": "airport/flashleap/index.html",
       "type": "品牌资料",
-      "keywords": "闪跃 FlashLeap flashleap IPLC 纯专线骨干（参考资料） Shadowsocks Trojan V2Ray IPLC 纯专线 · ¥24/月起 150GB"
+      "keywords": "闪跃 FlashLeap 闪跃 FlashLeap如何 闪跃 FlashLeap怎么样 flashleap 套餐价格 流量 节点 测速 IPLC 纯专线骨干（参考资料） Shadowsocks Trojan V2Ray"
     },
     {
-      "title": "闪跃 FlashLeap 独立评测",
+      "title": "闪跃 FlashLeap怎么样？17 项套餐资费与测速深度评测",
       "path": "review/flashleap/index.html",
       "type": "独立评测",
-      "keywords": "闪跃 FlashLeap评测 flashleap IPLC 纯专线骨干（参考资料） Shadowsocks Trojan V2Ray"
+      "keywords": "闪跃 FlashLeap怎么样 闪跃 FlashLeap评测 flashleap 晚高峰测速 IPLC 纯专线骨干（参考资料） Shadowsocks Trojan V2Ray"
     },
     {
-      "title": "萤火虫（Firefly） 资料卡（¥16起）",
+      "title": "萤火虫（Firefly）如何？套餐价格、流量、节点与测速资料（¥16起）",
       "path": "airport/firefly/index.html",
       "type": "品牌资料",
-      "keywords": "萤火虫（Firefly） firefly 优质优化线路（参考资料） VLESS Trojan 优质线路 · VLESS/Trojan · 年付折算 ¥8/月起"
+      "keywords": "萤火虫（Firefly） 萤火虫（Firefly）如何 萤火虫（Firefly）怎么样 firefly 套餐价格 流量 节点 测速 优质优化线路（参考资料） VLESS Trojan"
     },
     {
-      "title": "萤火虫（Firefly） 独立评测",
+      "title": "萤火虫（Firefly）怎么样？17 项套餐资费与测速深度评测",
       "path": "review/firefly/index.html",
       "type": "独立评测",
-      "keywords": "萤火虫（Firefly）评测 firefly 优质优化线路（参考资料） VLESS Trojan"
+      "keywords": "萤火虫（Firefly）怎么样 萤火虫（Firefly）评测 firefly 晚高峰测速 优质优化线路（参考资料） VLESS Trojan"
     },
     {
-      "title": "跨界 资料卡（¥20起）",
+      "title": "跨界如何？套餐价格、流量、节点与测速资料（¥20起）",
       "path": "airport/kuajie/index.html",
       "type": "品牌资料",
-      "keywords": "跨界 kuajie 全专线网络架构（参考资料） Shadowsocks Trojan 全专线架构 · ¥20/月起 120GB"
+      "keywords": "跨界 跨界如何 跨界怎么样 kuajie 套餐价格 流量 节点 测速 全专线网络架构（参考资料） Shadowsocks Trojan"
     },
     {
-      "title": "跨界 独立评测",
+      "title": "跨界怎么样？17 项套餐资费与测速深度评测",
       "path": "review/kuajie/index.html",
       "type": "独立评测",
-      "keywords": "跨界评测 kuajie 全专线网络架构（参考资料） Shadowsocks Trojan"
+      "keywords": "跨界怎么样 跨界评测 kuajie 晚高峰测速 全专线网络架构（参考资料） Shadowsocks Trojan"
     },
     {
-      "title": "隐形人 资料卡（¥24起）",
+      "title": "隐形人如何？套餐价格、流量、节点与测速资料（¥24起）",
       "path": "airport/yinxingren/index.html",
       "type": "品牌资料",
-      "keywords": "隐形人 yinxingren IEPL 纯专线架构（参考资料） Shadowsocks Trojan Hysteria2 IEPL 纯专线 · ¥24/月起 144GB · 5–8 设备"
+      "keywords": "隐形人 隐形人如何 隐形人怎么样 yinxingren 套餐价格 流量 节点 测速 IEPL 纯专线架构（参考资料） Shadowsocks Trojan Hysteria2"
     },
     {
-      "title": "隐形人 独立评测",
+      "title": "隐形人怎么样？17 项套餐资费与测速深度评测",
       "path": "review/yinxingren/index.html",
       "type": "独立评测",
-      "keywords": "隐形人评测 yinxingren IEPL 纯专线架构（参考资料） Shadowsocks Trojan Hysteria2"
+      "keywords": "隐形人怎么样 隐形人评测 yinxingren 晚高峰测速 IEPL 纯专线架构（参考资料） Shadowsocks Trojan Hysteria2"
     },
     {
-      "title": "飞V 资料卡（¥4.9起）",
+      "title": "飞V如何？套餐价格、流量、节点与测速资料（¥4.9起）",
       "path": "airport/feiv/index.html",
       "type": "品牌资料",
-      "keywords": "飞V feiv 优化线路（参考资料） Trojan V2Ray ¥4.9/月超低门槛 + ¥29/200GB 不限时"
+      "keywords": "飞V 飞V如何 飞V怎么样 feiv 套餐价格 流量 节点 测速 优化线路（参考资料） Trojan V2Ray"
     },
     {
-      "title": "飞V 独立评测",
+      "title": "飞V怎么样？17 项套餐资费与测速深度评测",
       "path": "review/feiv/index.html",
       "type": "独立评测",
-      "keywords": "飞V评测 feiv 优化线路（参考资料） Trojan V2Ray"
+      "keywords": "飞V怎么样 飞V评测 feiv 晚高峰测速 优化线路（参考资料） Trojan V2Ray"
     },
     {
-      "title": "梯子云 LadderCloud 资料卡（¥25起）",
+      "title": "梯子云 LadderCloud如何？套餐价格、流量、节点与测速资料（¥25起）",
       "path": "airport/laddercloud/index.html",
       "type": "品牌资料",
-      "keywords": "梯子云 LadderCloud laddercloud 优化中转 / 专线结合架构（参考资料） Shadowsocks Trojan V2Ray 优化中转/专线 · ¥25/月起 125GB"
+      "keywords": "梯子云 LadderCloud 梯子云 LadderCloud如何 梯子云 LadderCloud怎么样 laddercloud 套餐价格 流量 节点 测速 优化中转 / 专线结合架构（参考资料） Shadowsocks Trojan V2Ray"
     },
     {
-      "title": "梯子云 LadderCloud 独立评测",
+      "title": "梯子云 LadderCloud怎么样？17 项套餐资费与测速深度评测",
       "path": "review/laddercloud/index.html",
       "type": "独立评测",
-      "keywords": "梯子云 LadderCloud评测 laddercloud 优化中转 / 专线结合架构（参考资料） Shadowsocks Trojan V2Ray"
+      "keywords": "梯子云 LadderCloud怎么样 梯子云 LadderCloud评测 laddercloud 晚高峰测速 优化中转 / 专线结合架构（参考资料） Shadowsocks Trojan V2Ray"
     },
     {
-      "title": "浪网 WaveNet 资料卡（¥30起）",
+      "title": "浪网 WaveNet如何？套餐价格、流量、节点与测速资料（¥30起）",
       "path": "airport/wavenet/index.html",
       "type": "品牌资料",
-      "keywords": "浪网 WaveNet wavenet 自研客户端优化线路（参考资料） VLESS Trojan 自研优化线路 · ¥30/月起 150GB · 5–8 设备"
+      "keywords": "浪网 WaveNet 浪网 WaveNet如何 浪网 WaveNet怎么样 wavenet 套餐价格 流量 节点 测速 自研客户端优化线路（参考资料） VLESS Trojan"
     },
     {
-      "title": "浪网 WaveNet 独立评测",
+      "title": "浪网 WaveNet怎么样？17 项套餐资费与测速深度评测",
       "path": "review/wavenet/index.html",
       "type": "独立评测",
-      "keywords": "浪网 WaveNet评测 wavenet 自研客户端优化线路（参考资料） VLESS Trojan"
+      "keywords": "浪网 WaveNet怎么样 浪网 WaveNet评测 wavenet 晚高峰测速 自研客户端优化线路（参考资料） VLESS Trojan"
     },
     {
-      "title": "灵动云 资料卡（¥20起）",
+      "title": "灵动云如何？套餐价格、流量、节点与测速资料（¥20起）",
       "path": "airport/lingdongcloud/index.html",
       "type": "品牌资料",
-      "keywords": "灵动云 lingdongcloud 优化节点加速架构（参考资料） Trojan Shadowsocks 优化节点加速 · ¥20/月起 100GB · Trojan"
+      "keywords": "灵动云 灵动云如何 灵动云怎么样 lingdongcloud 套餐价格 流量 节点 测速 优化节点加速架构（参考资料） Trojan Shadowsocks"
     },
     {
-      "title": "灵动云 独立评测",
+      "title": "灵动云怎么样？17 项套餐资费与测速深度评测",
       "path": "review/lingdongcloud/index.html",
       "type": "独立评测",
-      "keywords": "灵动云评测 lingdongcloud 优化节点加速架构（参考资料） Trojan Shadowsocks"
+      "keywords": "灵动云怎么样 灵动云评测 lingdongcloud 晚高峰测速 优化节点加速架构（参考资料） Trojan Shadowsocks"
     },
     {
-      "title": "全球云 资料卡（¥20起）",
+      "title": "全球云如何？套餐价格、流量、节点与测速资料（¥20起）",
       "path": "airport/quanqiuyun/index.html",
       "type": "品牌资料",
-      "keywords": "全球云 quanqiuyun 中转优化架构（参考资料） VLESS Trojan 中转优化架构 · ¥20/月起 120GB · VLESS/Trojan"
+      "keywords": "全球云 全球云如何 全球云怎么样 quanqiuyun 套餐价格 流量 节点 测速 中转优化架构（参考资料） VLESS Trojan"
     },
     {
-      "title": "全球云 独立评测",
+      "title": "全球云怎么样？17 项套餐资费与测速深度评测",
       "path": "review/quanqiuyun/index.html",
       "type": "独立评测",
-      "keywords": "全球云评测 quanqiuyun 中转优化架构（参考资料） VLESS Trojan"
+      "keywords": "全球云怎么样 全球云评测 quanqiuyun 晚高峰测速 中转优化架构（参考资料） VLESS Trojan"
     },
     {
       "title": "Windows 电脑配置机场节点完整教程",

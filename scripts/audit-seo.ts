@@ -101,6 +101,14 @@ for (const file of files) {
     errors.push(`[MISSING OG/TWITTER] ${relPath}`);
   }
 
+  // Brand TDK Keywords check (required on all airport/ and review/ pages)
+  if (/^(airport|review)\//.test(relPath)) {
+    const kwMatch = html.match(/<meta\s+name=["']keywords["']\s+content=["']([^"']+)["']/i);
+    if (!kwMatch || !kwMatch[1].trim()) {
+      errors.push(`[MISSING TDK KEYWORDS] ${relPath}`);
+    }
+  }
+
   // JSON-LD Schema validation
   const ldRegex = /<script\s+type=["']application\/ld\+json["']>([\s\S]*?)<\/script>/gi;
   let m;
