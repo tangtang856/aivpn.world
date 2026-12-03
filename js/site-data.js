@@ -738,10 +738,10 @@ window.AIVPN_DATA = {
       "keywords": "机场推荐 机场节点 性价比机场 梯子推荐 vpn vpn机场 vpn节点 vpn推荐"
     },
     {
-      "title": "机场推荐专题总览",
+      "title": "分场景选型实战方案：学生/AI/4K/弱网搭配指南",
       "path": "recommend/index.html",
-      "type": "推荐专题",
-      "keywords": "vpn机场 机场推荐 场景选择"
+      "type": "选型方案",
+      "keywords": "分场景选型 主线备用组合 学生低预算 AI开发 弱网出差"
     },
     {
       "title": "低预算与性价比机场推荐",
