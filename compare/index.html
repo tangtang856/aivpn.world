@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>机场横向对比工具：价格、流量、每 GB 成本与协议同屏比较 | AIVPN.world</title>
-  <meta name="description" content="支持选择 2–4 家中文机场同屏对比起步价、套餐流量、每 GB 成本、节点地区、支持协议、设备限制、AI 与流媒体支持及优缺点。">
+  <title>机场横向对比工具：14 家价格、流量、每 GB 成本与协议同屏比较 | AIVPN.world</title>
+  <meta name="description" content="支持从 14 家中文机场中自由选择 2–4 家同屏对比起步价、套餐流量、每 GB 成本、节点地区、支持协议、设备并发与优缺点。">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://aivpn.world/compare/">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AIVPN.world">
-  <meta property="og:title" content="机场横向对比工具：价格、流量、每 GB 成本与协议同屏比较 | AIVPN.world">
-  <meta property="og:description" content="支持选择 2–4 家中文机场同屏对比起步价、套餐流量、每 GB 成本、节点地区、支持协议、设备限制、AI 与流媒体支持及优缺点。">
+  <meta property="og:title" content="机场横向对比工具：14 家价格、流量、每 GB 成本与协议同屏比较 | AIVPN.world">
+  <meta property="og:description" content="支持从 14 家中文机场中自由选择 2–4 家同屏对比起步价、套餐流量、每 GB 成本、节点地区、支持协议、设备并发与优缺点。">
   <meta property="og:url" content="https://aivpn.world/compare/">
   <meta property="og:image" content="https://aivpn.world/img/og-cover.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="机场横向对比工具：价格、流量、每 GB 成本与协议同屏比较 | AIVPN.world">
-  <meta name="twitter:description" content="支持选择 2–4 家中文机场同屏对比起步价、套餐流量、每 GB 成本、节点地区、支持协议、设备限制、AI 与流媒体支持及优缺点。">
+  <meta name="twitter:title" content="机场横向对比工具：14 家价格、流量、每 GB 成本与协议同屏比较 | AIVPN.world">
+  <meta name="twitter:description" content="支持从 14 家中文机场中自由选择 2–4 家同屏对比起步价、套餐流量、每 GB 成本、节点地区、支持协议、设备并发与优缺点。">
   <meta name="twitter:image" content="https://aivpn.world/img/og-cover.svg">
   <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
   <link rel="stylesheet" href="../css/style.css">
@@ -81,12 +81,9 @@
     <section class="page-hero">
       <div class="container">
         <span class="section-kicker">Side-by-Side Tool</span>
-        <h1>机场与 VPN 服务横向对比工具</h1>
-        <p class="hero-lead">自由选择 2–4 家已收录机场同屏对比价格、套餐流量、每 GB 标称成本、协议、节点地区、设备限制、AI 与流媒体支持及注意事项。所有数据读取自统一资料库。</p>
-        <div class="page-meta-bar">
-          <span>最后核验：2026-12-03</span>
-          <span>支持移动端横向滚动与快速切换组合</span>
-        </div>
+        <h1>机场与 VPN 服务横向对比工具（14 家全库支持）</h1>
+        <p class="hero-lead">从 14 家已收录机场中自由选择 2–4 家同屏对比价格、套餐流量、每 GB 标称成本、协议、地区、并发设备数与优缺点。</p>
+        <div class="page-meta-bar"><span>最后核验：2026-12-03</span><span>支持移动端横向滚动与 URL 快捷组合</span></div>
       </div>
     </section>
     <section class="section">
@@ -95,40 +92,42 @@
           <label for="compare-add-select" class="sr-only">选择要添加对比的机场品牌</label>
           <select id="compare-add-select">
             <option value="">选择要添加的品牌（最多 4 家）...</option>
-            <option value="mojie">魔戒机场（Mojie）</option><option value="flyingbird">飞鸟机场（FlyingBird）</option><option value="totorocloud">龙猫云（TotoroCloud）</option><option value="flowercloud">FlowerCloud（花云）</option><option value="wgetcloud">WgetCloud（全球加速）</option>
+            <option value="breezenet">微风网络 Breezenet</option><option value="muguang">暮光网络</option><option value="feimaoyun">飞猫云</option><option value="wuyou">无忧</option><option value="lingmao">灵猫</option><option value="flashleap">闪跃 FlashLeap</option><option value="firefly">萤火虫（Firefly）</option><option value="kuajie">跨界</option><option value="yinxingren">隐形人</option><option value="feiv">飞V</option><option value="laddercloud">梯子云 LadderCloud</option><option value="wavenet">浪网 WaveNet</option><option value="lingdongcloud">灵动云</option><option value="quanqiuyun">全球云</option>
           </select>
           <button type="button" class="btn btn-primary btn-sm" id="compare-add-btn">添加到对比</button>
           <button type="button" class="btn btn-secondary btn-sm" id="compare-reset-btn">恢复默认对比</button>
         </div>
 
         <div class="compare-chips" id="compare-chips" aria-live="polite"></div>
-        <p id="compare-status" style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1rem">当前默认展示 3 家热门不同类型机场对比，你可自由增删 2–4 家品牌。</p>
+        <p id="compare-status" style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1rem">当前默认展示微风网络、隐形人与飞V 三家不同定位品牌，可从下拉框自由替换。</p>
 
-        <div id="compare-table-container">
-          <div class="table-wrap"><table>
+        <div id="compare-table-container"><div class="table-wrap"><table>
     <thead>
       <tr>
         <th>对比维度</th>
-        <th>飞鸟机场（FlyingBird）<br><small style="font-weight:400;color:#64748b">IEPL/IPLC 专线 · ¥15/月起步</small></th><th>龙猫云（TotoroCloud）<br><small style="font-weight:400;color:#64748b">多入口 IPLC/IEPL · 标称不限设备</small></th><th>魔戒机场（Mojie）<br><small style="font-weight:400;color:#64748b">纯按量付费 · 流量不限时长</small></th>
+        <th>微风网络 Breezenet<br><small style="font-weight:400;color:#64748b">IEPL/IPLC 专线 · ¥8/月起 200GB</small></th><th>隐形人<br><small style="font-weight:400;color:#64748b">IEPL 纯专线 · ¥24/月起 144GB · 5–8 设备</small></th><th>飞V<br><small style="font-weight:400;color:#64748b">¥4.9/月超低门槛 + ¥29/200GB 不限时</small></th>
       </tr>
     </thead>
     <tbody>
-      <tr><th>起步价格与周期</th><td><strong>¥15</strong>（月付）</td><td><strong>¥15</strong>（月付）</td><td><strong>¥19.9</strong>（不限时流量包）</td></tr>
-      <tr><th>套餐流量参考</th><td>100GB / 月起</td><td>100GB / 月起</td><td>130GB 起（不限时长）</td></tr>
-      <tr><th>线路架构</th><td>IEPL / IPLC 国际专线（公开资料）</td><td>多入口 IPLC / IEPL 专线（公开资料）</td><td>直连节点 + 公网隧道中转（公开资料）</td></tr>
-      <tr><th>支持协议</th><td>Shadowsocks / Trojan / VLESS</td><td>Shadowsocks / Trojan</td><td>VMess (V2Ray) / Trojan / Hysteria2</td></tr>
-      <tr><th>节点地区（公开）</th><td>香港、台湾、日本、新加坡、美国、土耳其、阿根廷</td><td>香港、台湾、日本、新加坡、美国（具体节点以面板为准）</td><td>香港、日本、新加坡、美国、台湾（以实时面板为准）</td></tr>
-      <tr><th>设备限制</th><td>尚未核实（以官网套餐说明为准）</td><td>公开资料标注不限设备数（建议遵守单人合理使用条款，尚未独立核实）</td><td>尚未核实（以官网实时规则为准）</td></tr>
-      <tr><th>AI 服务支持</th><td>公开资料标注支持 ChatGPT、Claude、Gemini（尚未完成本站实测）</td><td>公开资料标注支持 ChatGPT、Claude、Copilot、Gemini（尚未独立实测）</td><td>公开资料提及部分节点可用，具体 AI 解锁稳定度尚未独立实测</td></tr>
-      <tr><th>流媒体支持</th><td>公开资料标注支持 Netflix、Disney+、HBO（尚未完成本站实测）</td><td>公开资料标注支持 Netflix、Disney+、HBO、TikTok（尚未独立实测）</td><td>定位偏向基础性价比，流媒体原生解锁表现尚未独立实测</td></tr>
-      <tr><th>核验状态</th><td><span class="badge badge-warn">公开资料整理（未实测）</span></td><td><span class="badge badge-warn">公开资料整理（未实测）</span></td><td><span class="badge badge-warn">公开资料整理（未实测）</span></td></tr>
+      <tr><th>起步价格与周期</th><td><strong>¥8</strong>（月付）</td><td><strong>¥24</strong>（月付）</td><td><strong>¥4.9</strong>（月付（另有不限时 ¥29/200GB））</td></tr>
+      <tr><th>套餐流量参考</th><td>200GB（月付） / 500GB（月付）</td><td>144GB（月付） / 350GB（月付）</td><td>100GB（月付） / 200GB（不限时按量）</td></tr>
+      <tr><th>线路架构</th><td>IEPL / IPLC 专线网络（参考资料）</td><td>IEPL 纯专线架构（参考资料）</td><td>优化线路（参考资料）</td></tr>
+      <tr><th>支持协议</th><td>VLESS / Shadowsocks / Trojan</td><td>Shadowsocks / Trojan / Hysteria2</td><td>Trojan / V2Ray</td></tr>
+      <tr><th>节点地区（参考）</th><td>香港、台湾、日本、新加坡、美国、英国</td><td>香港、台湾、日本、新加坡、美国、英国、韩国</td><td>香港、台湾、日本、新加坡、美国</td></tr>
+      <tr><th>设备并发限制</th><td>4–6 台设备并发（按套餐档位区分）</td><td>5–8 台设备并发</td><td>3–5 台设备并发</td></tr>
+      <tr><th>AI 服务支持</th><td>参考资料标注支持 ChatGPT Plus、Claude、Perplexity、Midjourney（尚未独立实测）</td><td>参考资料标注支持 ChatGPT、Claude、Midjourney、Gemini、Copilot（尚未独立实测）</td><td>参考资料标注支持 ChatGPT、Claude（尚未独立实测）</td></tr>
+      <tr><th>流媒体支持</th><td>参考资料标注支持 Netflix、Disney+、YouTube 4K、TikTok（尚未独立实测）</td><td>参考资料标注支持 Netflix 4K、Disney+、YouTube Premium、HBO Max（尚未独立实测）</td><td>参考资料标注支持 YouTube HD、Bilibili 港澳台（尚未独立实测）</td></tr>
+      <tr><th>直达官网</th><td><a class="btn btn-primary btn-sm" href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 →</a></td><td><a class="btn btn-primary btn-sm" href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 →</a></td><td><a class="btn btn-primary btn-sm" href="https://varnexa.flyvaff.com/#/?code=Ks7qO8qe" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 →</a></td></tr>
     </tbody>
-  </table></div>
-        </div>
+  </table></div></div>
 
         <div class="callout" style="margin-top:1.75rem">
-          <div class="callout-title">如何正确解读横向对比表？</div>
-          <p style="margin:0">请重点留意“每 GB 标称成本”下方的周期说明：月付套餐按月重置，不限时按量包无月度清零压力，而尚未核实最新流量的高端档位则不显示每 GB 单价。建议结合 <a href="../ranking/value/index.html">性价比排行榜</a> 与各品牌 <a href="../review/index.html">独立评测</a> 综合判断。</p>
+          <div class="callout-title">常用对比快捷入口</div>
+          <p style="margin:0">
+            <a href="index.html?brands=breezenet,feimaoyun,feiv,firefly">低预算四强对比</a> ｜
+            <a href="index.html?brands=yinxingren,flashleap,lingmao,wavenet">中高端专线对比</a> ｜
+            <a href="index.html?brands=muguang,kuajie,wuyou,quanqiuyun">¥19–20 均衡档对比</a>
+          </p>
         </div>
       </div>
     </section>

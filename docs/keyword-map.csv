@@ -1,30 +1,34 @@
 Keyword,Intent,Target URL,Page Type,Priority,Title,H1
 机场推荐,Commercial / Core Hub,https://aivpn.world/,Homepage,P0,2026 机场推荐与 VPN 节点评测指南 - 性价比机场排行与梯子对比 | AIVPN.world,2026 机场推荐与 VPN 节点选购指南：性价比排行与结构化资料库
-机场节点,Commercial / Informational,https://aivpn.world/airport/,Airport Directory,P0,机场节点资料库：线路类型、协议与地区分布一览 | AIVPN.world,机场节点与服务商结构化资料库
-性价比机场,Commercial Investigation,https://aivpn.world/ranking/value/,Ranking Page,P0,2026 性价比机场排行榜：按每 GB 成本透明核算 | AIVPN.world,2026 性价比机场排行榜（每 GB 流量成本核算）
+机场节点,Commercial / Informational,https://aivpn.world/airport/,Airport Directory,P0,机场节点资料库：14 家品牌线路类型、协议与地区分布一览 | AIVPN.world,机场节点与服务商结构化资料库（共 14 家）
+性价比机场,Commercial Investigation,https://aivpn.world/ranking/value/,Ranking Page,P0,2026 性价比机场排行榜：14 家品牌按每 GB 成本透明核算 | AIVPN.world,2026 性价比机场排行榜（14 家每 GB 流量成本核算）
 梯子推荐,Commercial / Beginner,https://aivpn.world/recommend/beginner/,Recommend Hub,P0,新手梯子推荐与入门选购指南：低门槛稳定上手方案 | AIVPN.world,新手梯子推荐：从零看懂机场套餐与客户端配置
 vpn,Informational / Comparison,https://aivpn.world/blog/airport-vs-traditional-vpn/,Blog Article,P0,VPN 与机场有什么区别？协议架构、速度与使用场景对比 | AIVPN.world,VPN 与机场有什么区别？架构原理与适用场景全面对比
-vpn机场,Commercial / Hub,https://aivpn.world/recommend/,Recommend Index,P0,VPN 机场推荐专题中心：按预算、线路与场景精准筛选 | AIVPN.world,VPN 机场推荐专题：按真实使用场景选择合适方案
+vpn机场,Commercial / Hub,https://aivpn.world/recommend/,Recommend Index,P0,VPN 机场推荐专题中心：按预算、线路与场景精准筛选 | AIVPN.world,VPN 机场推荐专题：按真实使用场景筛选 14 家品牌
 vpn节点,Informational / Scenario,https://aivpn.world/recommend/ai/,Recommend Hub,P0,AI 服务适用 VPN 节点推荐：ChatGPT 与 Claude 地区与线路选择 | AIVPN.world,AI 服务适用 VPN 节点与机场选型指南
-vpn推荐,Commercial / Overall,https://aivpn.world/ranking/overall/,Ranking Page,P0,2026 综合机场与 VPN 推荐排行榜：公开可核验维度对比 | AIVPN.world,2026 综合机场与 VPN 推荐排行榜
-便宜机场推荐,Commercial Investigation,https://aivpn.world/recommend/budget/,Recommend Hub,P1,低预算机场推荐：月付低门槛与按量付费方案整理 | AIVPN.world,低预算机场推荐与省钱选型方案
-高端专线机场,Commercial Investigation,https://aivpn.world/recommend/premium/,Recommend Hub,P1,高端专线机场推荐：IPLC/IEPL 与 BGP 加速架构解析 | AIVPN.world,高端专线机场推荐与专线架构选型
-稳定机场推荐,Commercial Investigation,https://aivpn.world/recommend/stable/,Recommend Hub,P1,稳定优先机场推荐：多入口容灾与晚高峰选购思路 | AIVPN.world,稳定优先机场推荐：如何筛选晚高峰抗波动线路
-流媒体解锁机场,Commercial Investigation,https://aivpn.world/recommend/streaming/,Recommend Hub,P1,流媒体解锁机场推荐：Netflix 与 Disney+ 节点选择要点 | AIVPN.world,流媒体适用机场与解锁节点选购指南
-低预算机场排行,Commercial Investigation,https://aivpn.world/ranking/budget/,Ranking Page,P1,低预算机场排行榜：入门起步价与小额试错方案对比 | AIVPN.world,低预算与入门级机场排行榜
-稳定机场排行,Commercial Investigation,https://aivpn.world/ranking/stable/,Ranking Page,P1,专线与稳定架构机场排行榜：线路机制公开对比 | AIVPN.world,专线与稳定架构机场排行榜
-机场横向对比,Commercial / Tool,https://aivpn.world/compare/,Compare Tool,P1,机场横向对比工具：价格、流量、每 GB 成本与协议同屏比较 | AIVPN.world,机场与 VPN 服务横向对比工具
-机场评测,Commercial Investigation,https://aivpn.world/review/,Review Index,P1,独立机场评测中心：区分官方公开资料与核验状态 | AIVPN.world,独立机场评测中心
-魔戒机场评测,Brand Review,https://aivpn.world/review/mojie/,Review Page,P1,魔戒机场评测：不限时长按量付费流量包适合谁？ | AIVPN.world,魔戒机场评测：按量付费不限时长方案深度分析
-飞鸟机场评测,Brand Review,https://aivpn.world/review/flyingbird/,Review Page,P1,飞鸟机场评测：IEPL 专线套餐价格、协议与节点梳理 | AIVPN.world,飞鸟机场评测：IEPL 专线性价比与套餐结构分析
-龙猫云评测,Brand Review,https://aivpn.world/review/totorocloud/,Review Page,P1,龙猫云评测：多入口 IPLC/IEPL 专线方案与适用人群 | AIVPN.world,龙猫云（TotoroCloud）评测：多入口专线架构梳理
-花云机场评测,Brand Review,https://aivpn.world/review/flowercloud/,Review Page,P1,FlowerCloud 花云机场评测：套餐档位与订阅安全机制解析 | AIVPN.world,FlowerCloud（花云）评测：老牌专线机场套餐与机制解析
-WgetCloud评测,Brand Review,https://aivpn.world/review/wgetcloud/,Review Page,P1,WgetCloud 全球加速评测：高端 BGP 专线定位与费用权衡 | AIVPN.world,WgetCloud 全球加速评测：高端专线架构与成本分析
-魔戒机场资料,Brand Profile,https://aivpn.world/airport/mojie/,Airport Profile,P2,魔戒机场（Mojie）资料卡：套餐价格、协议与注意事项 | AIVPN.world,魔戒机场（Mojie）结构化资料卡
-飞鸟机场资料,Brand Profile,https://aivpn.world/airport/flyingbird/,Airport Profile,P2,飞鸟机场（FlyingBird）资料卡：套餐、线路与协议参数 | AIVPN.world,飞鸟机场（FlyingBird）结构化资料卡
-龙猫云资料,Brand Profile,https://aivpn.world/airport/totorocloud/,Airport Profile,P2,龙猫云（TotoroCloud）资料卡：套餐价格与节点地区 | AIVPN.world,龙猫云（TotoroCloud）结构化资料卡
-花云资料,Brand Profile,https://aivpn.world/airport/flowercloud/,Airport Profile,P2,FlowerCloud 花云资料卡：套餐流量、倍率与协议说明 | AIVPN.world,FlowerCloud（花云）结构化资料卡
-WgetCloud资料,Brand Profile,https://aivpn.world/airport/wgetcloud/,Airport Profile,P2,WgetCloud 全球加速资料卡：专线档位、协议与地区覆盖 | AIVPN.world,WgetCloud（全球加速）结构化资料卡
+vpn推荐,Commercial / Overall,https://aivpn.world/ranking/overall/,Ranking Page,P0,2026 综合机场与 VPN 推荐排行榜：14 家公开资费对比 | AIVPN.world,2026 综合机场与 VPN 推荐排行榜（14 家全收录）
+便宜机场推荐,Commercial Investigation,https://aivpn.world/recommend/budget/,Recommend Hub,P1,低预算机场推荐：¥4.9起月付与高性价比大流量方案 | AIVPN.world,低预算机场推荐与省钱选型方案
+高端专线机场,Commercial Investigation,https://aivpn.world/recommend/premium/,Recommend Hub,P1,高端专线机场推荐：IEPL/IPLC 纯专线与多设备方案 | AIVPN.world,高端专线机场推荐与专线架构选型
+稳定机场推荐,Commercial Investigation,https://aivpn.world/recommend/stable/,Recommend Hub,P1,稳定优先机场推荐：纯专线架构与双节点容灾思路 | AIVPN.world,稳定优先机场推荐：如何筛选晚高峰抗波动线路
+流媒体解锁机场,Commercial Investigation,https://aivpn.world/recommend/streaming/,Recommend Hub,P1,流媒体解锁机场推荐：Netflix 与 Disney+ 节点与大流量规划 | AIVPN.world,流媒体适用机场与解锁节点选购指南
+低预算机场排行,Commercial Investigation,https://aivpn.world/ranking/budget/,Ranking Page,P1,低预算机场排行榜：14 家月付入门起步价与小额试错对比 | AIVPN.world,低预算与入门级机场排行榜（按标准月付起步价）
+稳定机场排行,Commercial Investigation,https://aivpn.world/ranking/stable/,Ranking Page,P1,专线与稳定架构机场排行榜：14 家线路机制公开对比 | AIVPN.world,专线与稳定架构机场排行榜（14 家线路分层）
+机场横向对比,Commercial / Tool,https://aivpn.world/compare/,Compare Tool,P1,机场横向对比工具：14 家价格、流量、每 GB 成本与协议同屏比较 | AIVPN.world,机场与 VPN 服务横向对比工具（14 家全库支持）
+机场评测,Commercial Investigation,https://aivpn.world/review/,Review Index,P1,独立机场评测中心：14 家品牌资费与核验审查 | AIVPN.world,独立机场评测中心（共 14 篇完整审查）
+微风网络评测,Brand Review,https://aivpn.world/review/breezenet/,Review Page,P1,微风网络 Breezenet评测：2026 套餐价格、每 GB 成本与协议梳理 | AIVPN.world,微风网络 Breezenet评测：IEPL/IPLC 专线 · ¥8/月起 200GB 套餐与架构深度分析
+暮光网络评测,Brand Review,https://aivpn.world/review/muguang/,Review Page,P1,暮光网络评测：2026 套餐价格、每 GB 成本与协议梳理 | AIVPN.world,暮光网络评测：专线节点 · ¥20/月起 120GB · VLESS 套餐与架构深度分析
+飞猫云评测,Brand Review,https://aivpn.world/review/feimaoyun/,Review Page,P1,飞猫云评测：2026 套餐价格、每 GB 成本与协议梳理 | AIVPN.world,飞猫云评测：IEPL/IPLC 混合中转 · 年付折算 ¥7/月起 套餐与架构深度分析
+无忧机场评测,Brand Review,https://aivpn.world/review/wuyou/,Review Page,P1,无忧评测：2026 套餐价格、每 GB 成本与协议梳理 | AIVPN.world,无忧评测：IPLC 专线 · ¥19/月起 100GB 套餐与架构深度分析
+灵猫机场评测,Brand Review,https://aivpn.world/review/lingmao/,Review Page,P1,灵猫评测：2026 套餐价格、每 GB 成本与协议梳理 | AIVPN.world,灵猫评测：IPLC 专线 · ¥25/月起 150GB 套餐与架构深度分析
+闪跃FlashLeap评测,Brand Review,https://aivpn.world/review/flashleap/,Review Page,P1,闪跃 FlashLeap评测：2026 套餐价格、每 GB 成本与协议梳理 | AIVPN.world,闪跃 FlashLeap评测：IPLC 纯专线 · ¥24/月起 150GB 套餐与架构深度分析
+萤火虫Firefly评测,Brand Review,https://aivpn.world/review/firefly/,Review Page,P1,萤火虫（Firefly）评测：2026 套餐价格、每 GB 成本与协议梳理 | AIVPN.world,萤火虫（Firefly）评测：优质线路 · VLESS/Trojan · 年付折算 ¥8/月起 套餐与架构深度分析
+跨界机场评测,Brand Review,https://aivpn.world/review/kuajie/,Review Page,P1,跨界评测：2026 套餐价格、每 GB 成本与协议梳理 | AIVPN.world,跨界评测：全专线架构 · ¥20/月起 120GB 套餐与架构深度分析
+隐形人机场评测,Brand Review,https://aivpn.world/review/yinxingren/,Review Page,P1,隐形人评测：2026 套餐价格、每 GB 成本与协议梳理 | AIVPN.world,隐形人评测：IEPL 纯专线 · ¥24/月起 144GB · 5–8 设备 套餐与架构深度分析
+飞V机场评测,Brand Review,https://aivpn.world/review/feiv/,Review Page,P1,飞V评测：2026 套餐价格、每 GB 成本与协议梳理 | AIVPN.world,飞V评测：¥4.9/月超低门槛 + ¥29/200GB 不限时 套餐与架构深度分析
+梯子云LadderCloud评测,Brand Review,https://aivpn.world/review/laddercloud/,Review Page,P1,梯子云 LadderCloud评测：2026 套餐价格、每 GB 成本与协议梳理 | AIVPN.world,梯子云 LadderCloud评测：优化中转/专线 · ¥25/月起 125GB 套餐与架构深度分析
+浪网WaveNet评测,Brand Review,https://aivpn.world/review/wavenet/,Review Page,P1,浪网 WaveNet评测：2026 套餐价格、每 GB 成本与协议梳理 | AIVPN.world,浪网 WaveNet评测：自研优化线路 · ¥30/月起 150GB · 5–8 设备 套餐与架构深度分析
+灵动云评测,Brand Review,https://aivpn.world/review/lingdongcloud/,Review Page,P1,灵动云评测：2026 套餐价格、每 GB 成本与协议梳理 | AIVPN.world,灵动云评测：优化节点加速 · ¥20/月起 100GB · Trojan 套餐与架构深度分析
+全球云评测,Brand Review,https://aivpn.world/review/quanqiuyun/,Review Page,P1,全球云评测：2026 套餐价格、每 GB 成本与协议梳理 | AIVPN.world,全球云评测：中转优化架构 · ¥20/月起 120GB · VLESS/Trojan 套餐与架构深度分析
 机场使用教程,Tutorial Hub,https://aivpn.world/guides/,Guides Index,P1,全平台机场使用教程中心：Windows、Android、iOS、macOS | AIVPN.world,全平台机场与 VPN 节点使用教程中心
 Windows机场教程,Tutorial,https://aivpn.world/guides/windows/,Tutorial Page,P1,Windows 机场使用教程：Clash Verge Rev 与 v2rayN 配置步骤 | AIVPN.world,Windows 电脑配置机场节点完整教程
 安卓机场教程,Tutorial,https://aivpn.world/guides/android/,Tutorial Page,P1,Android 安卓机场教程：Clash Meta 与 v2rayNG 导入订阅指南 | AIVPN.world,Android 安卓手机使用机场节点教程

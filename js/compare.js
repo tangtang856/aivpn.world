@@ -21,7 +21,6 @@
     byId[allAirports[i].id] = allAirports[i];
   }
 
-  // Parse optional ?brands=mojie,flyingbird from URL
   function getInitialSelection() {
     try {
       var params = new URLSearchParams(window.location.search);
@@ -33,9 +32,9 @@
         if (parsed.length >= 1) return parsed.slice(0, 4);
       }
     } catch (err) {
-      // ignore on older browsers
+      // ignore
     }
-    return ["flyingbird", "totorocloud", "mojie"];
+    return ["breezenet", "yinxingren", "feiv"];
   }
 
   var selectedIds = getInitialSelection();
@@ -105,7 +104,8 @@
       if (selectedIds.length < 2) {
         statusEl.textContent = "请至少选择 2 家机场进行横向对比（最多支持 4 家同屏比较）。";
       } else {
-        statusEl.textContent = "当前正在横向对比 " + selectedIds.length + " 家机场（数据源自统一资料库，最后核验 2026-12-03）。";
+        statusEl.textContent =
+          "当前正在横向对比 " + selectedIds.length + " 家机场（数据源自统一资料库，最后核验 2026-12-03）。";
       }
     }
 
@@ -127,7 +127,7 @@
         }
       },
       {
-        label: "参考套餐流量",
+        label: "参考套餐与流量",
         render: function (a) {
           return esc(a.samplePlan);
         }
@@ -136,7 +136,7 @@
         label: "每 GB 标称成本",
         render: function (a) {
           if (a.perGB === null) {
-            return '<span class="badge badge-neutral">尚未核实</span><br><small>' + esc(a.perGBNote) + "</small>";
+            return '<span class="badge badge-neutral">尚未核实</span>';
           }
           return "<strong>¥" + a.perGB.toFixed(3) + " / GB</strong><br><small>" + esc(a.perGBNote) + "</small>";
         }
@@ -148,7 +148,7 @@
         }
       },
       {
-        label: "节点地区（公开）",
+        label: "节点地区（参考）",
         render: function (a) {
           return esc(a.regions.join("、"));
         }
@@ -160,7 +160,7 @@
         }
       },
       {
-        label: "设备 / IP 限制",
+        label: "设备并发限制",
         render: function (a) {
           return esc(a.deviceLimit);
         }
@@ -196,19 +196,14 @@
         }
       },
       {
-        label: "详情与独立评测",
+        label: "详情与官网入口",
         render: function (a) {
           return (
-            '<a class="btn btn-secondary btn-sm" href="' +
-            rootPrefix +
-            "airport/" +
-            esc(a.slug) +
-            '/index.html">资料卡</a> ' +
-            '<a class="btn btn-primary btn-sm" href="' +
-            rootPrefix +
-            "review/" +
-            esc(a.slug) +
-            '/index.html">看评测</a>'
+            '<div style="display:flex;flex-wrap:wrap;gap:0.4rem">' +
+            '<a class="btn btn-secondary btn-sm" href="' + rootPrefix + "airport/" + esc(a.slug) + '/index.html">资料卡</a>' +
+            '<a class="btn btn-secondary btn-sm" href="' + rootPrefix + "review/" + esc(a.slug) + '/index.html">评测</a>' +
+            '<a class="btn btn-primary btn-sm" href="' + esc(a.affiliateUrl) + '" target="_blank" rel="nofollow sponsored noopener noreferrer">直达官网 →</a>' +
+            "</div>"
           );
         }
       }
@@ -262,7 +257,7 @@
 
   if (resetBtn) {
     resetBtn.addEventListener("click", function () {
-      selectedIds = ["flyingbird", "totorocloud", "mojie"];
+      selectedIds = ["breezenet", "yinxingren", "feiv"];
       renderAll();
     });
   }

@@ -6,7 +6,7 @@
 (function () {
   "use strict";
 
-  var rootPrefix = (document.documentElement.getAttribute("data-root") || "");
+  var rootPrefix = document.documentElement.getAttribute("data-root") || "";
 
   function resolveUrl(relPath) {
     return rootPrefix + relPath;
@@ -42,18 +42,18 @@
             item.type.toLowerCase().indexOf(q) !== -1
           );
         })
-      : items.slice(0, 10);
+      : items.slice(0, 12);
 
     if (matched.length === 0) {
       searchResults.innerHTML =
         '<div class="empty-state">未找到匹配 “' +
         escapeHtml(query) +
-        '” 的页面，试试搜索：性价比、IEPL、小火箭、魔戒、飞鸟、ChatGPT。</div>';
+        '” 的页面，试试搜索：性价比、IEPL、小火箭、微风网络、隐形人、飞V、飞猫云、ChatGPT。</div>';
       return;
     }
 
     var html = matched
-      .slice(0, 14)
+      .slice(0, 16)
       .map(function (item) {
         return (
           '<a class="search-result-item" href="' +

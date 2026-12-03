@@ -80,8 +80,8 @@ for (const file of files) {
 // Verify airport DB consistency
 const tsDb = fs.readFileSync(path.join(ROOT, "src/data/airports.ts"), "utf8");
 const jsDb = fs.readFileSync(path.join(ROOT, "js/site-data.js"), "utf8");
-const tsSlugs = [...tsDb.matchAll(/slug:\s*"([^"]+)"/g)].map((m) => m[1]).sort();
-const jsSlugs = [...jsDb.matchAll(/slug:\s*"([^"]+)"/g)].map((m) => m[1]).sort();
+const tsSlugs = [...tsDb.matchAll(/"?slug"?:\s*"([^"]+)"/g)].map((m) => m[1]).sort();
+const jsSlugs = [...jsDb.matchAll(/"?slug"?:\s*"([^"]+)"/g)].map((m) => m[1]).sort();
 
 if (tsSlugs.length === 0 || JSON.stringify(tsSlugs) !== JSON.stringify(jsSlugs)) {
   errors.push(`[DB SYNC MISMATCH] airports.ts=${tsSlugs.join(",")} vs site-data.js=${jsSlugs.join(",")}`);
