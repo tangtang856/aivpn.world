@@ -56,7 +56,7 @@
   --shadow: 0 4px 12px rgba(17, 19, 23, 0.08);
   --shadow-lg: 0 18px 36px rgba(17, 19, 23, 0.25);
 
-  --container: 1360px;
+  --container: 1680px;
   --prose: 820px;
 
   --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
@@ -640,25 +640,22 @@ pre code { background: transparent; color: inherit; padding: 0; border: none; }
 .callout-warn { border-left-color: var(--amber); background: #fffdf5; }
 .callout-title { font-size: 0.92rem; font-weight: 700; color: var(--text); margin-bottom: 0.28rem; }
 
-/* Dense Data Tables */
-.table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-sm); }
-table { width: 100%; border-collapse: collapse; min-width: 660px; font-size: 0.87rem; }
-th, td { padding: 0.68rem 0.82rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
-thead th { background: var(--graphite-900); color: #f9fafb; font-weight: 700; font-size: 0.8rem; white-space: nowrap; }
+/* Dense Data Tables (Zero Horizontal Scroll on Desktop) */
+.table-wrap { width: 100%; overflow-x: visible; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+table { width: 100%; border-collapse: collapse; min-width: 0; font-size: 0.85rem; }
+th, td { padding: 0.6rem 0.65rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+thead th { background: var(--graphite-900); color: #f9fafb; font-weight: 700; font-size: 0.8rem; white-space: normal; }
 tbody tr:last-child td { border-bottom: none; }
 tbody tr:hover { background: var(--surface-tint); }
 
-/* Center Stage Table: Zero Horizontal Scroll on Desktop */
-.portal-center .table-wrap { overflow-x: visible; }
-.portal-center table { min-width: 0; width: 100%; font-size: 0.84rem; }
+.portal-center table { font-size: 0.84rem; }
 .portal-center th, .portal-center td { padding: 0.58rem 0.58rem; }
-.portal-center thead th { white-space: normal; }
 .table-actions-cell { display: flex; flex-wrap: wrap; gap: 0.28rem; min-width: 112px; }
 .btn-xs { padding: 0.24rem 0.5rem; font-size: 0.76rem; min-height: 26px; }
 
 @media (max-width: 820px) {
-  .portal-center .table-wrap { overflow-x: auto; }
-  .portal-center table { min-width: 620px; }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table { min-width: 620px; }
 }
 
 .rank-num {
@@ -675,7 +672,7 @@ tbody tr:hover { background: var(--surface-tint); }
 .breadcrumbs a { color: var(--text-muted); }
 .breadcrumbs a:hover { color: var(--primary); }
 
-.content-layout { display: grid; grid-template-columns: minmax(0, var(--prose)) minmax(270px, 1fr); gap: 1.75rem; align-items: start; padding: 1.85rem 0 2.6rem; }
+.content-layout { display: grid; grid-template-columns: minmax(0, 1fr) 295px; gap: 1.45rem; align-items: start; padding: 1.85rem 1rem 2.6rem; }
 .prose { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.75rem 1.9rem; box-shadow: var(--shadow-sm); }
 .prose h2 { margin-top: 1.75rem; padding-top: 1.1rem; border-top: 1px solid var(--surface-alt); }
 .prose h2:first-child { margin-top: 0; padding-top: 0; border-top: none; }
