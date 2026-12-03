@@ -1,6 +1,6 @@
 /* ==========================================================================
    AIVPN.world — Lightweight Vanilla JS Interactions
-   Handles: Mobile Nav, Site Search Modal, Airport Directory Filter
+   Handles: Mobile Nav, Search Modal, Table Filter Pills, Directory Filter
    Zero external libraries · Full file:// compatibility
    ========================================================================== */
 (function () {
@@ -146,6 +146,30 @@
   if (filterBilling) filterBilling.addEventListener("change", applyDirectoryFilters);
   if (filterProtocol) filterProtocol.addEventListener("change", applyDirectoryFilters);
   if (filterScenario) filterScenario.addEventListener("change", applyDirectoryFilters);
+
+  /* 4. Interactive Pill Filter for Tables & Category Sections */
+  var pillGroups = document.querySelectorAll("[data-pill-group]");
+  for (var g = 0; g < pillGroups.length; g++) {
+    (function (group) {
+      var targetSel = group.getAttribute("data-pill-target");
+      var btns = group.querySelectorAll("[data-filter]");
+      var items = targetSel ? document.querySelectorAll(targetSel) : [];
+      for (var k = 0; k < btns.length; k++) {
+        btns[k].addEventListener("click", function () {
+          var val = this.getAttribute("data-filter");
+          for (var bIdx = 0; bIdx < btns.length; bIdx++) {
+            btns[bIdx].classList.toggle("is-active", btns[bIdx] === this);
+          }
+          for (var rIdx = 0; rIdx < items.length; rIdx++) {
+            var item = items[rIdx];
+            var tags = (item.getAttribute("data-tags") || "").split(",");
+            var show = val === "all" || tags.indexOf(val) !== -1;
+            item.style.display = show ? "" : "none";
+          }
+        });
+      }
+    })(pillGroups[g]);
+  }
 
   function escapeHtml(str) {
     return String(str)
