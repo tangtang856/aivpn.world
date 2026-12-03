@@ -105,7 +105,7 @@
         statusEl.textContent = "请至少选择 2 家机场进行横向对比（最多支持 4 家同屏比较）。";
       } else {
         statusEl.textContent =
-          "当前正在横向对比 " + selectedIds.length + " 家机场（数据源自统一资料库，最后核验 2026-12-03）。";
+          "当前正在横向对比 " + selectedIds.length + " 家机场（数据源自统一资料库，最后核验 2027-12-03）。";
       }
     }
 

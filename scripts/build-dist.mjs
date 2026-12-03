@@ -52,12 +52,12 @@ function generateSitemaps() {
     if (!url.startsWith(DOMAIN) || seen.has(url)) continue;
     seen.add(url);
 
-    const stat = fs.statSync(file);
-    const lastmod = stat.mtime.toISOString().slice(0, 10);
+    const modMatch = html.match(/"dateModified":\s*"([^"]+)"/);
+    const lastmod = modMatch ? modMatch[1].slice(0, 10) : "2027-12-03";
     entries.push({ url, lastmod });
   }
 
-  const latestMod = entries.reduce((acc, e) => (e.lastmod > acc ? e.lastmod : acc), "2026-12-03");
+  const latestMod = entries.reduce((acc, e) => (e.lastmod > acc ? e.lastmod : acc), "2027-12-03");
 
   const sitemap0 = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

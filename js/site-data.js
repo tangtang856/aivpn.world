@@ -4,7 +4,7 @@
    ========================================================================== */
 window.AIVPN_DATA = {
   "siteUrl": "https://aivpn.world",
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2027-12-03",
   "airports": [
     {
       "id": "breezenet",
@@ -59,7 +59,7 @@ window.AIVPN_DATA = {
       ],
       "testStatus": "official-data",
       "testStatusLabel": "公开资费整理（未实测）",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2027-12-03"
     },
     {
       "id": "muguang",
@@ -110,7 +110,7 @@ window.AIVPN_DATA = {
       ],
       "testStatus": "official-data",
       "testStatusLabel": "公开资费整理（未实测）",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2027-12-03"
     },
     {
       "id": "feimaoyun",
@@ -163,7 +163,7 @@ window.AIVPN_DATA = {
       ],
       "testStatus": "official-data",
       "testStatusLabel": "公开资费整理（未实测）",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2027-12-03"
     },
     {
       "id": "wuyou",
@@ -213,7 +213,7 @@ window.AIVPN_DATA = {
       ],
       "testStatus": "official-data",
       "testStatusLabel": "公开资费整理（未实测）",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2027-12-03"
     },
     {
       "id": "lingmao",
@@ -265,7 +265,7 @@ window.AIVPN_DATA = {
       ],
       "testStatus": "official-data",
       "testStatusLabel": "公开资费整理（未实测）",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2027-12-03"
     },
     {
       "id": "flashleap",
@@ -317,7 +317,7 @@ window.AIVPN_DATA = {
       ],
       "testStatus": "official-data",
       "testStatusLabel": "公开资费整理（未实测）",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2027-12-03"
     },
     {
       "id": "firefly",
@@ -367,7 +367,7 @@ window.AIVPN_DATA = {
       ],
       "testStatus": "official-data",
       "testStatusLabel": "公开资费整理（未实测）",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2027-12-03"
     },
     {
       "id": "kuajie",
@@ -419,7 +419,7 @@ window.AIVPN_DATA = {
       ],
       "testStatus": "official-data",
       "testStatusLabel": "公开资费整理（未实测）",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2027-12-03"
     },
     {
       "id": "yinxingren",
@@ -473,7 +473,7 @@ window.AIVPN_DATA = {
       ],
       "testStatus": "official-data",
       "testStatusLabel": "公开资费整理（未实测）",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2027-12-03"
     },
     {
       "id": "feiv",
@@ -522,7 +522,7 @@ window.AIVPN_DATA = {
       ],
       "testStatus": "official-data",
       "testStatusLabel": "公开资费整理（未实测）",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2027-12-03"
     },
     {
       "id": "laddercloud",
@@ -574,7 +574,7 @@ window.AIVPN_DATA = {
       ],
       "testStatus": "official-data",
       "testStatusLabel": "公开资费整理（未实测）",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2027-12-03"
     },
     {
       "id": "wavenet",
@@ -627,7 +627,7 @@ window.AIVPN_DATA = {
       ],
       "testStatus": "official-data",
       "testStatusLabel": "公开资费整理（未实测）",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2027-12-03"
     },
     {
       "id": "lingdongcloud",
@@ -677,7 +677,7 @@ window.AIVPN_DATA = {
       ],
       "testStatus": "official-data",
       "testStatusLabel": "公开资费整理（未实测）",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2027-12-03"
     },
     {
       "id": "quanqiuyun",
@@ -727,12 +727,12 @@ window.AIVPN_DATA = {
       ],
       "testStatus": "official-data",
       "testStatusLabel": "公开资费整理（未实测）",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2027-12-03"
     }
   ],
   "searchIndex": [
     {
-      "title": "首页：2026 机场推荐与 VPN 节点选购指南",
+      "title": "首页：2027 机场推荐与 VPN 节点选购指南",
       "path": "index.html",
       "type": "首页",
       "keywords": "机场推荐 机场节点 性价比机场 梯子推荐 vpn vpn机场 vpn节点 vpn推荐"
@@ -786,13 +786,13 @@ window.AIVPN_DATA = {
       "keywords": "排行榜 评分规则 公开透明"
     },
     {
-      "title": "2026 综合机场与 VPN 推荐排行榜",
+      "title": "2027 综合机场与 VPN 推荐排行榜",
       "path": "ranking/overall/index.html",
       "type": "排行榜",
       "keywords": "综合排行 vpn推荐 机场排行 14家"
     },
     {
-      "title": "2026 性价比机场排行榜（每 GB 成本核算）",
+      "title": "2027 性价比机场排行榜（每 GB 成本核算）",
       "path": "ranking/value/index.html",
       "type": "排行榜",
       "keywords": "性价比机场 每GB单价 月付 年付 不限时"
@@ -1254,10 +1254,10 @@ window.AIVPN_DATA = {
       "keywords": "游戏主机与 Steam 商店社区加速代理及 NAT 排查教程 游戏与主机 开发者与 CLI steam-console-udp-proxy"
     },
     {
-      "title": "2026 机场选购完全指南：看懂线路、协议与计费规则",
+      "title": "2027 机场选购完全指南：看懂线路、协议与计费规则",
       "path": "blog/how-to-choose-airport/index.html",
       "type": "文章 · 选购方法论",
-      "keywords": "2026 机场选购完全指南：看懂线路、协议与计费规则 选购完全指南 选购方法论 how-to-choose-airport"
+      "keywords": "2027 机场选购完全指南：看懂线路、协议与计费规则 选购完全指南 选购方法论 how-to-choose-airport"
     },
     {
       "title": "VPN 与机场有什么区别？架构原理与适用场景全面对比",
@@ -1842,10 +1842,10 @@ window.AIVPN_DATA = {
       "keywords": "更换新代理客户端前，为什么建议清理旧版 VPN 虚拟网卡？ 系统清洁 进阶选购与问答 clean-uninstall-old-vpn-clients"
     },
     {
-      "title": "2026 购买机场前最终 10 项自检清单（可直接对照打钩）",
-      "path": "blog/2026-airport-selection-checklist/index.html",
+      "title": "2027 购买机场前最终 10 项自检清单（可直接对照打钩）",
+      "path": "blog/2027-airport-selection-checklist/index.html",
       "type": "文章 · 进阶选购与问答",
-      "keywords": "2026 购买机场前最终 10 项自检清单（可直接对照打钩） 买前清单 进阶选购与问答 2026-airport-selection-checklist"
+      "keywords": "2027 购买机场前最终 10 项自检清单（可直接对照打钩） 买前清单 进阶选购与问答 2027-airport-selection-checklist"
     },
     {
       "title": "个人数字工作者的网络冗余设计：宽带、节点与 DNS 三层备份",

@@ -104,10 +104,10 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["预算敏感的新手入门用户", "需要 200GB–500GB 大流量的学生与个人用户", "偏好低价月付试错的实用派"],
     scenarios: ["budget", "beginner", "stable", "ai", "streaming"],
     sources: [
-      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/breezenet/（2026-12-03）",
+      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/breezenet/（2027-12-03）",
       "核验状态：参考公开资费整理，尚未完成本站独立晚高峰实测"
     ],
-    lastVerified: "2026-12-03",
+    lastVerified: "2027-12-03",
     testStatus: "official-data",
     verificationNote: "价格、流量与协议来源于公开资费整理，本站尚未执行独立实测，实际以官网实时结账页为准。"
   },
@@ -164,10 +164,10 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["追求专线稳定与清晰月付档位的个人用户", "日常办公、AI 对话与高清视频观看人群"],
     scenarios: ["stable", "ai", "streaming"],
     sources: [
-      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/muguang/（2026-12-03）",
+      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/muguang/（2027-12-03）",
       "核验状态：参考公开资费整理，尚未完成本站独立实测"
     ],
-    lastVerified: "2026-12-03",
+    lastVerified: "2027-12-03",
     testStatus: "official-data",
     verificationNote: "价格、流量与协议来源于公开资费整理，尚未完成本站独立网络测速，请以官网最新面板为准。"
   },
@@ -225,10 +225,10 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["预算有限且流量需求偏大的学生与新手", "需要韩国及主流亚太节点的影音与日常用户"],
     scenarios: ["budget", "beginner", "ai", "streaming"],
     sources: [
-      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/feimaoyun/（2026-12-03）",
+      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/feimaoyun/（2027-12-03）",
       "核验状态：参考公开资费整理，尚未完成本站独立实测"
     ],
-    lastVerified: "2026-12-03",
+    lastVerified: "2027-12-03",
     testStatus: "official-data",
     verificationNote: "已将年付折算档（约 ¥7/月）与标准月付档（¥16/月）明确拆分展示，实际价格以官网为准。"
   },
@@ -285,10 +285,10 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["希望控制在 ¥20 以内体验 IPLC 专线的日常办公用户", "以港台日新美常用地区为主的个人用户"],
     scenarios: ["budget", "stable", "beginner"],
     sources: [
-      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/wuyou/（2026-12-03）",
+      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/wuyou/（2027-12-03）",
       "核验状态：参考公开资费整理，尚未完成本站独立实测"
     ],
-    lastVerified: "2026-12-03",
+    lastVerified: "2027-12-03",
     testStatus: "official-data",
     verificationNote: "套餐定价、流量与线路类型基于公开资费整理，尚未执行本站实测。"
   },
@@ -345,10 +345,10 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["注重专线稳定性、月预算 ¥25–50 的日常主力用户", "需要英美日新港多地节点的 AI 与流媒体用户"],
     scenarios: ["premium", "stable", "ai", "streaming"],
     sources: [
-      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/lingmao/（2026-12-03）",
+      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/lingmao/（2027-12-03）",
       "核验状态：参考公开资费整理，尚未完成本站独立实测"
     ],
-    lastVerified: "2026-12-03",
+    lastVerified: "2027-12-03",
     testStatus: "official-data",
     verificationNote: "价格、流量与节点地区来源于公开资费整理，实际晚高峰表现与解锁情况以个人月付实测为准。"
   },
@@ -405,10 +405,10 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["看重 IPLC 纯专线架构与低延迟交互体验的进阶用户", "有高清视频观看与 AI 工具高频使用需求的用户"],
     scenarios: ["premium", "stable", "ai", "streaming"],
     sources: [
-      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/flashleap/（2026-12-03）",
+      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/flashleap/（2027-12-03）",
       "核验状态：参考公开资费整理，尚未完成本站独立实测"
     ],
-    lastVerified: "2026-12-03",
+    lastVerified: "2027-12-03",
     testStatus: "official-data",
     verificationNote: "资费与协议信息来源于公开参考整理，本站尚未进行独立延迟及吞吐测速。"
   },
@@ -466,10 +466,10 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["每月流量 60GB–160GB 的轻中度用户", "偏好 VLESS/Trojan 协议与低成本入门的新手"],
     scenarios: ["budget", "beginner", "ai"],
     sources: [
-      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/firefly/（2026-12-03）",
+      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/firefly/（2027-12-03）",
       "核验状态：参考公开资费整理，尚未完成本站独立实测"
     ],
-    lastVerified: "2026-12-03",
+    lastVerified: "2027-12-03",
     testStatus: "official-data",
     verificationNote: "已明确区分标准月付（¥16/160GB）与年付折算轻度档（约 ¥8/月 60GB），不含虚构测速。"
   },
@@ -526,10 +526,10 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["看重全专线稳定与轻量低功耗协议的移动端/桌面端用户", "日常办公与 AI 检索主力用户"],
     scenarios: ["stable", "premium", "ai", "streaming"],
     sources: [
-      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/kuajiecloud/（2026-12-03）",
+      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/kuajiecloud/（2027-12-03）",
       "核验状态：参考公开资费整理，尚未完成本站独立实测"
     ],
-    lastVerified: "2026-12-03",
+    lastVerified: "2027-12-03",
     testStatus: "official-data",
     verificationNote: "价格、流量与协议参数来源于公开资费整理，尚未完成本站独立实测。"
   },
@@ -586,10 +586,10 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["跨境办公、多设备个人与重度 AI 工具使用者", "愿为 IEPL 纯专线与高并发设备支付合理预算的用户"],
     scenarios: ["premium", "stable", "ai", "streaming"],
     sources: [
-      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/yinxingren/（2026-12-03）",
+      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/yinxingren/（2027-12-03）",
       "核验状态：参考公开资费整理，尚未完成本站独立实测"
     ],
-    lastVerified: "2026-12-03",
+    lastVerified: "2027-12-03",
     testStatus: "official-data",
     verificationNote: "资费、流量与多协议规格来自公开资料整理，本站不虚构晚高峰测速数值。"
   },
@@ -647,10 +647,10 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["极低预算的学生党与零基础新手", "需要低成本不限时备用线路防止主力断连的用户"],
     scenarios: ["budget", "beginner"],
     sources: [
-      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/feiv/（2026-12-03）",
+      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/feiv/（2027-12-03）",
       "核验状态：参考公开资费整理，尚未完成本站独立实测"
     ],
-    lastVerified: "2026-12-03",
+    lastVerified: "2027-12-03",
     testStatus: "official-data",
     verificationNote: "已严格区分 ¥4.9 月付版与 ¥29/200GB 不限时流量包，不含虚构网速评分。"
   },
@@ -707,10 +707,10 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["每月流量需求在 125GB–350GB+ 的中重度下载与办公用户", "希望多协议兼容并保留高流量升级空间的进阶用户"],
     scenarios: ["stable", "streaming", "ai"],
     sources: [
-      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/laddercloud/（2026-12-03）",
+      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/laddercloud/（2027-12-03）",
       "核验状态：参考公开资费整理，尚未完成本站独立实测"
     ],
-    lastVerified: "2026-12-03",
+    lastVerified: "2027-12-03",
     testStatus: "official-data",
     verificationNote: "套餐价格与流量依据公开参考资料提取，本站尚未进行实机晚高峰测试。"
   },
@@ -767,10 +767,10 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["需要欧洲（英/德）与亚太美多区覆盖的办公及科研用户", "设备数较多（5–8 台）且看重体验预算充足的进阶用户"],
     scenarios: ["premium", "stable", "ai", "streaming"],
     sources: [
-      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/wavenet/（2026-12-03）",
+      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/wavenet/（2027-12-03）",
       "核验状态：参考公开资费整理，尚未完成本站独立实测"
     ],
-    lastVerified: "2026-12-03",
+    lastVerified: "2027-12-03",
     testStatus: "official-data",
     verificationNote: "资费、流量与多地区参数来源于公开资料整理，尚未执行本站独立测速。"
   },
@@ -827,10 +827,10 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["偏好 Trojan/SS 通用协议与清晰月付档位的日常用户", "以学习查资料、AI 对话和常规流媒体为主的个人用户"],
     scenarios: ["beginner", "ai", "streaming"],
     sources: [
-      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/lingdongcloud/（2026-12-03）",
+      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/lingdongcloud/（2027-12-03）",
       "核验状态：参考公开资费整理，尚未完成本站独立实测"
     ],
-    lastVerified: "2026-12-03",
+    lastVerified: "2027-12-03",
     testStatus: "official-data",
     verificationNote: "资费与协议参数来源于公开参考整理，不含虚构测速评分。"
   },
@@ -887,10 +887,10 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["预算在 ¥20–40 区间、看重 120GB–300GB 实用流量的个人用户", "习惯使用 VLESS / Trojan 协议客户端的日常用户"],
     scenarios: ["beginner", "ai", "streaming"],
     sources: [
-      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/quanqiuyun/（2026-12-03）",
+      "资费与流量提取自参考站 https://jiediantuijian.shop/airport/quanqiuyun/（2027-12-03）",
       "核验状态：参考公开资费整理，尚未完成本站独立实测"
     ],
-    lastVerified: "2026-12-03",
+    lastVerified: "2027-12-03",
     testStatus: "official-data",
     verificationNote: "价格、流量与协议参数来源于公开参考整理，实际速度以个人本地网络月付验证为准。"
   }
