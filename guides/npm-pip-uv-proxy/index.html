@@ -122,18 +122,20 @@
     
       <section class="page-hero">
         <div class="container">
-          <span class="section-kicker">包管理器代理</span>
+          <span class="section-kicker">包管理器代理 · 第 21 / 30 篇</span>
           <h1>Node.js (npm/pnpm) 与 Python (pip/uv) 命令行代理教程</h1>
           <p class="hero-lead">详解前端与 Python 开发者在安装海外依赖包、下载 HuggingFace 权重或使用 uv/pip/npm/pnpm 时的临时与持久代理参数设置。</p>
           <div class="page-meta-bar">
             <span>发布日期：2026-12-03</span>
             <span>最后更新：2026-12-03</span>
             <span>分类：开发者与 CLI</span>
+            <a class="btn btn-primary btn-xs" href="../vscode-cursor-proxy/index.html">跳至下一篇教程 →</a>
           </div>
         </div>
       </section>
       <div class="container content-layout">
         <article class="prose">
+          
       <h2 id="focus">核心要点结论</h2>
       <div class="callout"><p style="margin:0">在安装某些仅发布在海外源的新框架或 AI 工具包时，按需给包管理器设置临时代理比切换全局代理更安全、也更不容易破坏国内镜像速度。</p></div>
       <p>如果你尚未选定合适的节点订阅服务，可先前往 <a href="../../ranking/value/index.html">性价比机场排行榜</a> 或 <a href="../../compare/index.html">14 家机场横向对比工具</a> 挑选支持对应协议（VLESS / Trojan / Shadowsocks / Hysteria2）的入门月付方案。</p>
@@ -146,8 +148,48 @@
       <ul><li>常规 PyPI 与 npm 依赖日常仍建议保留国内镜像源，仅在同步最新海外包或调用海外 CLI（如 Vercel/Cloudflare Wrangler）时开启会话代理。</li>
 <li>确认端口号与你本地代理软件一致（常见为 7890、7897 或 10809）。</li></ul>
       <p>延伸阅读：<a href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">常见代理协议解析</a> ｜ <a href="../../glossary/subscription-link/index.html">订阅链接基础知识</a> ｜ <a href="../../blog/how-to-choose-airport/index.html">机场选购完全指南</a>。</p>
-    </article>
-        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/index.html">返回全平台教程中心</a></li><li><a href="../../guides/subscription-safety/index.html">订阅链接安全与维护</a></li><li><a href="../../recommend/beginner/index.html">新手梯子推荐专题</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+    
+          
+    <section class="related-reading-box" aria-label="同分类教程推荐：开发者与 CLI">
+      <div class="related-reading-head">
+        <h3>同分类教程推荐：开发者与 CLI</h3>
+        <a href="../../guides/index.html">查看全部 30 篇教程 →</a>
+      </div>
+      <div class="related-grid">
+        <a class="related-tile" href="../../guides/dns-leak-and-fakeip/index.html">
+          <span class="related-tile-kicker">DNS 与隐私</span>
+          <strong>Fake-IP 与 Redir-Host 模式选择及 DNS 泄露检查教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/tun-mode-troubleshooting/index.html">
+          <span class="related-tile-kicker">系统排错</span>
+          <strong>Windows/macOS 开启 TUN 模式失败与权限修复指南</strong>
+        </a>
+<a class="related-tile" href="../../guides/ios-apple-id-safety/index.html">
+          <span class="related-tile-kicker">iOS 安全必读</span>
+          <strong>外区 Apple ID 注册、充值与防封锁安全操作教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/chatgpt-app-proxy-setup/index.html">
+          <span class="related-tile-kicker">AI 客户端配置</span>
+          <strong>ChatGPT 桌面端与移动端 App 固定节点防风控配置教程</strong>
+        </a>
+      </div>
+    </section>
+  
+          
+    <nav class="article-pager" aria-label="上下篇阅读导航">
+      <a class="pager-card is-prev" href="../../guides/git-github-proxy/index.html">
+        <span class="pager-dir">← 上一篇教程 (20/30)</span>
+        <span class="pager-title">Git / GitHub CLI 拉取代码与 SSH 加速代理设置教程</span>
+      </a>
+      <a class="pager-hub" href="../../guides/index.html">返回 30 篇教程目录</a>
+      <a class="pager-card is-next" href="../../guides/vscode-cursor-proxy/index.html">
+        <span class="pager-dir">下一篇教程 (22/30) →</span>
+        <span class="pager-title">VS Code、Cursor 与 AI 编程助手网络代理排查教程</span>
+      </a>
+    </nav>
+  
+        </article>
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/vscode-cursor-proxy/index.html">下一篇教程：VS Code、Cursor 与 AI 编程助手网络代理排查教程</a></li><li><a href="../../guides/dns-leak-and-fakeip/index.html">Fake-IP 与 Redir-Host 模式选择及 DNS 泄露检查教程</a></li><li><a href="../../guides/tun-mode-troubleshooting/index.html">Windows/macOS 开启 TUN 模式失败与权限修复指南</a></li><li><a href="../../blog/how-to-choose-airport/index.html">机场节点选购完全指南</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行榜</a></li><li><a href="../../blog/index.html">进入 100 篇博客专栏</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>

@@ -122,24 +122,26 @@
     
       <section class="page-hero">
         <div class="container">
-          <span class="section-kicker">Android 教程</span>
+          <span class="section-kicker">Android 教程 · 第 2 / 30 篇</span>
           <h1>Android 安卓手机使用机场节点教程</h1>
           <p class="hero-lead">Android 安卓手机配置机场节点与 VPN 订阅的实用步骤：介绍 Clash Meta for Android 与 v2rayNG 的导入、分应用代理与后台保活设置。</p>
           <div class="page-meta-bar">
             <span>发布日期：2026-12-03</span>
             <span>最后更新：2026-12-03</span>
             <span>分类：移动端配置</span>
+            <a class="btn btn-primary btn-xs" href="../ios/index.html">跳至下一篇教程 →</a>
           </div>
         </div>
       </section>
       <div class="container content-layout">
         <article class="prose">
+          
       <h2 id="direct">安卓手机优先选哪款代理软件？</h2>
-      <div class="callout"><p style="margin:0">安卓端推荐使用开源客户端 <strong>Clash Meta for Android（CMFA / FlClash）</strong> 或 <strong>v2rayNG</strong>。前者支持机场下发的完整分流规则；后者轻量省电、对单一 VLESS / Hysteria2 / VMess 节点兼容性强。</p></div>
+      <div class="callout"><p style="margin:0">安卓端推荐使用开源客户端 <strong>Clash Meta for Android（CMFA / FlClash）</strong> 或 <strong>v2rayNG</strong>。前者支持机场下发的完整分流规则；后者轻量省电、对单一 VLESS / <a class="inline-auto-link" href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">Hysteria2</a> / VMess 节点兼容性强。</p></div>
       <h2 id="cmfa">一、Clash Meta for Android 导入与启动</h2>
       <ol>
         <li>通过 GitHub 官方 Release 下载对应手机架构的 APK（主流手机为 <code>arm64-v8a</code>）。</li>
-        <li>点击【配置】→ 右上角【+】→【从 URL 导入】粘贴订阅链接并保存，设置自动更新间隔为 1440 分钟。</li>
+        <li>点击【配置】→ 右上角【+】→【从 URL 导入】粘贴<a class="inline-auto-link" href="../../glossary/subscription-link/index.html">订阅链接</a>并保存，设置自动更新间隔为 1440 分钟。</li>
         <li>勾选新配置返回首页，点击启动开关并授予系统 VPN 连接权限，在【代理】页挑选延迟稳定的节点。</li>
       </ol>
       <h2 id="v2rayng">二、v2rayNG 简明配置流程</h2>
@@ -149,8 +151,48 @@
         <li>在系统【应用管理】将代理 App 的电池优化设为“无限制”，并在多任务界面锁定应用防止后台被杀；</li>
         <li>通过分应用代理让网银、国内视频与外卖软件直连，既省电又避免异地风控。</li>
       </ul>
-    </article>
-        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#direct">安卓客户端怎么选</a></li><li><a href="#cmfa">Clash Meta 配置步骤</a></li><li><a href="#v2rayng">v2rayNG 配置步骤</a></li><li><a href="#battery">后台保活与分应用代理</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/clash-meta-android/index.html">Clash Meta 安卓覆写与保活详解</a></li><li><a href="../../guides/v2rayng-android-guide/index.html">v2rayNG 安卓端自定义分流</a></li><li><a href="../../guides/ios/index.html">iOS 小火箭使用教程</a></li><li><a href="../../recommend/budget/index.html">低预算机场推荐专题</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+    
+          
+    <section class="related-reading-box" aria-label="同分类教程推荐：移动端配置">
+      <div class="related-reading-head">
+        <h3>同分类教程推荐：移动端配置</h3>
+        <a href="../../guides/index.html">查看全部 30 篇教程 →</a>
+      </div>
+      <div class="related-grid">
+        <a class="related-tile" href="../../guides/v2rayng-android-guide/index.html">
+          <span class="related-tile-kicker">Android 客户端</span>
+          <strong>v2rayNG 安卓端订阅更新与自定义分流教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/sing-box-android-ios/index.html">
+          <span class="related-tile-kicker">现代内核</span>
+          <strong>sing-box 客户端通用配置与节点导入指南</strong>
+        </a>
+<a class="related-tile" href="../../guides/shadowrocket-rules-guide/index.html">
+          <span class="related-tile-kicker">iOS 进阶</span>
+          <strong>Shadowrocket 小火箭自定义分流规则与去广告教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/quantumult-x-ios-guide/index.html">
+          <span class="related-tile-kicker">iOS 进阶</span>
+          <strong>Quantumult X 圈 X 基础节点订阅与分流入门教程</strong>
+        </a>
+      </div>
+    </section>
+  
+          
+    <nav class="article-pager" aria-label="上下篇阅读导航">
+      <a class="pager-card is-prev" href="../../guides/windows/index.html">
+        <span class="pager-dir">← 上一篇教程 (1/30)</span>
+        <span class="pager-title">Windows 电脑配置机场节点完整教程</span>
+      </a>
+      <a class="pager-hub" href="../../guides/index.html">返回 30 篇教程目录</a>
+      <a class="pager-card is-next" href="../../guides/ios/index.html">
+        <span class="pager-dir">下一篇教程 (3/30) →</span>
+        <span class="pager-title">iOS / iPhone 配置机场节点与小火箭教程</span>
+      </a>
+    </nav>
+  
+        </article>
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#direct">安卓客户端怎么选</a></li><li><a href="#cmfa">Clash Meta 配置步骤</a></li><li><a href="#v2rayng">v2rayNG 配置步骤</a></li><li><a href="#battery">后台保活与分应用代理</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/ios/index.html">下一篇教程：iOS / iPhone 配置机场节点与小火箭教程</a></li><li><a href="../../guides/v2rayng-android-guide/index.html">v2rayNG 安卓端订阅更新与自定义分流教程</a></li><li><a href="../../guides/sing-box-android-ios/index.html">sing-box 客户端通用配置与节点导入指南</a></li><li><a href="../../guides/ios/index.html">iOS Shadowrocket 小火箭教程</a></li><li><a href="../../guides/android/index.html">Android v2rayNG / Clash 教程</a></li><li><a href="../../blog/index.html">进入 100 篇博客专栏</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>

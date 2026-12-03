@@ -122,33 +122,75 @@
     
       <section class="page-hero">
         <div class="container">
-          <span class="section-kicker">订阅与安全维护</span>
+          <span class="section-kicker">订阅与安全维护 · 第 5 / 30 篇</span>
           <h1>机场订阅链接管理、排查与安全维护教程</h1>
           <p class="hero-lead">深入讲解机场订阅链接更新失败的五大常见原因、订阅泄露应急重置步骤、防钓鱼域名辨别方法与双订阅容灾配置建议。</p>
           <div class="page-meta-bar">
             <span>发布日期：2026-12-03</span>
             <span>最后更新：2026-12-03</span>
             <span>分类：排错与安全</span>
+            <a class="btn btn-primary btn-xs" href="../clash-verge-rev-windows/index.html">跳至下一篇教程 →</a>
           </div>
         </div>
       </section>
       <div class="container content-layout">
         <article class="prose">
+          
       <h2 id="why-fail">一、机场订阅链接更新失败的 5 个常见原因与排查</h2>
-      <div class="callout"><p style="margin:0">订阅链接本质上是返回节点清单的 HTTPS 地址。遇到拉取失败或超时，90% 与以下五点有关。</p></div>
+      <div class="callout"><p style="margin:0"><a class="inline-auto-link" href="../../glossary/subscription-link/index.html">订阅链接</a>本质上是返回节点清单的 HTTPS 地址。遇到拉取失败或超时，90% 与以下五点有关。</p></div>
       <ol>
         <li><strong>原订阅域名受网络干扰</strong>：先开启代理再更新订阅，或前往官网获取最新备用域名。</li>
         <li><strong>套餐到期或流量耗尽</strong>：登录机场面板核对剩余额度与到期时间。</li>
         <li><strong>后台启用了订阅安全开关</strong>：部分服务商为防爬虫启用手动开关，更新前需先登录面板确认。</li>
-        <li><strong>订阅格式选错</strong>：Clash 需导入 YAML 格式，v2rayN/小火箭常用 Base64 通用格式。</li>
+        <li><strong>订阅格式选错</strong>：Clash 需导入 YAML 格式，v2rayN/<a class="inline-auto-link" href="../../guides/ios/index.html">小火箭</a>常用 Base64 通用格式。</li>
         <li><strong>本地时间偏差或 DNS 污染</strong>：校准系统时钟或切换可靠 DNS 后重试。</li>
       </ol>
       <h2 id="leak">二、发现流量异常如何处理？</h2>
       <p>订阅链接包含个人身份 Token，切勿在公开群聊截图或不明第三方在线订阅转换站粘贴。如怀疑泄露，立即登录机场后台点击<strong>重置订阅链接（Reset Token）</strong>。</p>
       <h2 id="phishing">三、防范仿冒官网与建立双订阅容灾</h2>
-      <p>首次核实官方网址后建议收藏本地书签，并在客户端保留一条低成本不限时按量订阅（如飞V ¥29/200GB）作为主力断连时的应急通道。</p>
-    </article>
-        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#why-fail">订阅更新失败常见原因</a></li><li><a href="#leak">发现异常流量与防泄露</a></li><li><a href="#phishing">如何防范仿冒官网</a></li><li><a href="#backup">建立双订阅应急机制</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../glossary/subscription-link/index.html">什么是机场订阅链接（百科）</a></li><li><a href="../../recommend/stable/index.html">稳定优先机场选型专题</a></li><li><a href="../../review/feiv/index.html">飞V 评测（含不限时备用流量包）</a></li><li><a href="../../guides/dns-leak-and-fakeip/index.html">Fake-IP 与 DNS 泄露排查教程</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+      <p>首次核实官方网址后建议收藏本地书签，并在客户端保留一条低成本不限时按量订阅（如<a class="inline-auto-link" href="../../airport/feiv/index.html">飞V</a> ¥29/200GB）作为主力断连时的应急通道。</p>
+    
+          
+    <section class="related-reading-box" aria-label="同分类教程推荐：排错与安全">
+      <div class="related-reading-head">
+        <h3>同分类教程推荐：排错与安全</h3>
+        <a href="../../guides/index.html">查看全部 30 篇教程 →</a>
+      </div>
+      <div class="related-grid">
+        <a class="related-tile" href="../../guides/flclash-desktop-guide/index.html">
+          <span class="related-tile-kicker">跨平台客户端</span>
+          <strong>FlClash 跨平台客户端配置与订阅同步教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/clash-meta-android/index.html">
+          <span class="related-tile-kicker">Android 进阶</span>
+          <strong>Clash Meta for Android 覆写规则与省电保活教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/v2rayng-android-guide/index.html">
+          <span class="related-tile-kicker">Android 客户端</span>
+          <strong>v2rayNG 安卓端订阅更新与自定义分流教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/sing-box-android-ios/index.html">
+          <span class="related-tile-kicker">现代内核</span>
+          <strong>sing-box 客户端通用配置与节点导入指南</strong>
+        </a>
+      </div>
+    </section>
+  
+          
+    <nav class="article-pager" aria-label="上下篇阅读导航">
+      <a class="pager-card is-prev" href="../../guides/macos/index.html">
+        <span class="pager-dir">← 上一篇教程 (4/30)</span>
+        <span class="pager-title">macOS 苹果电脑机场客户端配置教程</span>
+      </a>
+      <a class="pager-hub" href="../../guides/index.html">返回 30 篇教程目录</a>
+      <a class="pager-card is-next" href="../../guides/clash-verge-rev-windows/index.html">
+        <span class="pager-dir">下一篇教程 (6/30) →</span>
+        <span class="pager-title">Clash Verge Rev Windows 进阶规则分流与覆写教程</span>
+      </a>
+    </nav>
+  
+        </article>
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#why-fail">订阅更新失败常见原因</a></li><li><a href="#leak">发现异常流量与防泄露</a></li><li><a href="#phishing">如何防范仿冒官网</a></li><li><a href="#backup">建立双订阅应急机制</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/clash-verge-rev-windows/index.html">下一篇教程：Clash Verge Rev Windows 进阶规则分流与覆写教程</a></li><li><a href="../../guides/flclash-desktop-guide/index.html">FlClash 跨平台客户端配置与订阅同步教程</a></li><li><a href="../../guides/clash-meta-android/index.html">Clash Meta for Android 覆写规则与省电保活教程</a></li><li><a href="../../blog/how-to-choose-airport/index.html">机场节点选购完全指南</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行榜</a></li><li><a href="../../blog/index.html">进入 100 篇博客专栏</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>

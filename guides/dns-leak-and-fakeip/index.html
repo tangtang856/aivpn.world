@@ -122,18 +122,20 @@
     
       <section class="page-hero">
         <div class="container">
-          <span class="section-kicker">DNS 与隐私</span>
+          <span class="section-kicker">DNS 与隐私 · 第 24 / 30 篇</span>
           <h1>Fake-IP 与 Redir-Host 模式选择及 DNS 泄露检查教程</h1>
           <p class="hero-lead">通俗讲清 Clash 内核中 Fake-IP 与 Redir-Host 两种 DNS 工作机制的优缺点，并介绍如何检测是否存在本地 DNS 解析泄露。</p>
           <div class="page-meta-bar">
             <span>发布日期：2026-12-03</span>
             <span>最后更新：2026-12-03</span>
             <span>分类：排错与安全</span>
+            <a class="btn btn-primary btn-xs" href="../tun-mode-troubleshooting/index.html">跳至下一篇教程 →</a>
           </div>
         </div>
       </section>
       <div class="container content-layout">
         <article class="prose">
+          
       <h2 id="focus">核心要点结论</h2>
       <div class="callout"><p style="margin:0">选对 DNS 增强模式能显著加快海外网页打开速度并提升分流准确性；理解两者差异也能帮你在遇到局域网访问或特定软件不兼容时快速切换修复。</p></div>
       <p>如果你尚未选定合适的节点订阅服务，可先前往 <a href="../../ranking/value/index.html">性价比机场排行榜</a> 或 <a href="../../compare/index.html">14 家机场横向对比工具</a> 挑选支持对应协议（VLESS / Trojan / Shadowsocks / Hysteria2）的入门月付方案。</p>
@@ -146,8 +148,48 @@
       <ul><li>日常网页、办公与 AI 对话推荐使用机场默认配置的 Fake-IP 模式。</li>
 <li>使用公司内网 VPN 叠加或玩部分外服 P2P 联机游戏时，若遇连接异常可切回 Redir-Host 或将内网域加入 fake-ip-filter。</li></ul>
       <p>延伸阅读：<a href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">常见代理协议解析</a> ｜ <a href="../../glossary/subscription-link/index.html">订阅链接基础知识</a> ｜ <a href="../../blog/how-to-choose-airport/index.html">机场选购完全指南</a>。</p>
-    </article>
-        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/index.html">返回全平台教程中心</a></li><li><a href="../../guides/subscription-safety/index.html">订阅链接安全与维护</a></li><li><a href="../../recommend/beginner/index.html">新手梯子推荐专题</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+    
+          
+    <section class="related-reading-box" aria-label="同分类教程推荐：排错与安全">
+      <div class="related-reading-head">
+        <h3>同分类教程推荐：排错与安全</h3>
+        <a href="../../guides/index.html">查看全部 30 篇教程 →</a>
+      </div>
+      <div class="related-grid">
+        <a class="related-tile" href="../../guides/chatgpt-app-proxy-setup/index.html">
+          <span class="related-tile-kicker">AI 客户端配置</span>
+          <strong>ChatGPT 桌面端与移动端 App 固定节点防风控配置教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/claude-gemini-split-routing/index.html">
+          <span class="related-tile-kicker">AI 规则分流</span>
+          <strong>为 Claude、Gemini 与 Copilot 配置独立策略组教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/smart-tv-appletv-proxy/index.html">
+          <span class="related-tile-kicker">电视大屏</span>
+          <strong>Apple TV（tvOS）与安卓智能电视接入机场节点教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/steam-console-udp-proxy/index.html">
+          <span class="related-tile-kicker">游戏与主机</span>
+          <strong>游戏主机与 Steam 商店社区加速代理及 NAT 排查教程</strong>
+        </a>
+      </div>
+    </section>
+  
+          
+    <nav class="article-pager" aria-label="上下篇阅读导航">
+      <a class="pager-card is-prev" href="../../guides/chrome-edge-switchyomega/index.html">
+        <span class="pager-dir">← 上一篇教程 (23/30)</span>
+        <span class="pager-title">Chrome / Edge 浏览器分流与系统代理冲突排查指南</span>
+      </a>
+      <a class="pager-hub" href="../../guides/index.html">返回 30 篇教程目录</a>
+      <a class="pager-card is-next" href="../../guides/tun-mode-troubleshooting/index.html">
+        <span class="pager-dir">下一篇教程 (25/30) →</span>
+        <span class="pager-title">Windows/macOS 开启 TUN 模式失败与权限修复指南</span>
+      </a>
+    </nav>
+  
+        </article>
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/tun-mode-troubleshooting/index.html">下一篇教程：Windows/macOS 开启 TUN 模式失败与权限修复指南</a></li><li><a href="../../guides/chatgpt-app-proxy-setup/index.html">ChatGPT 桌面端与移动端 App 固定节点防风控配置教程</a></li><li><a href="../../guides/claude-gemini-split-routing/index.html">为 Claude、Gemini 与 Copilot 配置独立策略组教程</a></li><li><a href="../../blog/how-to-choose-airport/index.html">机场节点选购完全指南</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行榜</a></li><li><a href="../../blog/index.html">进入 100 篇博客专栏</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>

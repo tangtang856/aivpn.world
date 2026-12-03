@@ -122,23 +122,25 @@
     
       <section class="page-hero">
         <div class="container">
-          <span class="section-kicker">系统排错</span>
+          <span class="section-kicker">系统排错 · 第 25 / 30 篇</span>
           <h1>Windows/macOS 开启 TUN 模式失败与权限修复指南</h1>
           <p class="hero-lead">针对 Clash Verge Rev 等客户端点击 TUN 模式无反应、提示权限不足或导致断网的常见故障，给出系统服务安装、网卡清理与杀软放行步骤。</p>
           <div class="page-meta-bar">
             <span>发布日期：2026-12-03</span>
             <span>最后更新：2026-12-03</span>
             <span>分类：排错与安全</span>
+            <a class="btn btn-primary btn-xs" href="../ios-apple-id-safety/index.html">跳至下一篇教程 →</a>
           </div>
         </div>
       </section>
       <div class="container content-layout">
         <article class="prose">
+          
       <h2 id="focus">核心要点结论</h2>
       <div class="callout"><p style="margin:0">TUN 模式本质上是在操作系统底层创建一张虚拟网卡来接管流量，因此需要比普通软件更高的系统权限，也更容易被安全软件误拦截。</p></div>
       <p>如果你尚未选定合适的节点订阅服务，可先前往 <a href="../../ranking/value/index.html">性价比机场排行榜</a> 或 <a href="../../compare/index.html">14 家机场横向对比工具</a> 挑选支持对应协议（VLESS / Trojan / Shadowsocks / Hysteria2）的入门月付方案。</p>
       <h2 id="steps">分步操作指南</h2>
-      <ol><li><strong>Windows 端检查服务模式（Service Mode）</strong>：进入 Clash Verge Rev【设置】，先点击安装并启动“服务模式”（图标变为绿色已启用），或右键客户端选择“以管理员身份运行”后再开 TUN。</li>
+      <ol><li><strong>Windows 端检查服务模式（Service Mode）</strong>：进入 <a class="inline-auto-link" href="../../guides/windows/index.html">Clash Verge Rev</a>【设置】，先点击安装并启动“服务模式”（图标变为绿色已启用），或右键客户端选择“以管理员身份运行”后再开 TUN。</li>
 <li><strong>排查虚拟网卡冲突</strong>：打开 Windows【网络适配器设置】，如看到多个残余的 WireGuard、OpenVPN 或旧版 Clash TUN 网卡，卸载不再使用的旧 VPN 软件并清理残留网卡。</li>
 <li><strong>安全软件放行</strong>：检查 Windows Defender 或第三方安全软件是否拦截了 <code>mihomo.exe</code> / <code>clash-verge-service.exe</code> 创建虚拟网卡。</li>
 <li><strong>macOS 端授权</strong>：开启 TUN 模式时会弹窗请求输入系统管理员密码以加载内核授权，若失败可彻底退出软件后重启重新授权。</li></ol>
@@ -146,8 +148,48 @@
       <ul><li>如果仅日常用浏览器看网页，完全不需要一直开着 TUN 模式，普通“系统代理”更省资源且不易影响内网工具。</li>
 <li>开启 TUN 模式后如国内网银插件报错，暂时关闭 TUN 切回普通系统代理即可。</li></ul>
       <p>延伸阅读：<a href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">常见代理协议解析</a> ｜ <a href="../../glossary/subscription-link/index.html">订阅链接基础知识</a> ｜ <a href="../../blog/how-to-choose-airport/index.html">机场选购完全指南</a>。</p>
-    </article>
-        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/index.html">返回全平台教程中心</a></li><li><a href="../../guides/subscription-safety/index.html">订阅链接安全与维护</a></li><li><a href="../../recommend/beginner/index.html">新手梯子推荐专题</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+    
+          
+    <section class="related-reading-box" aria-label="同分类教程推荐：排错与安全">
+      <div class="related-reading-head">
+        <h3>同分类教程推荐：排错与安全</h3>
+        <a href="../../guides/index.html">查看全部 30 篇教程 →</a>
+      </div>
+      <div class="related-grid">
+        <a class="related-tile" href="../../guides/claude-gemini-split-routing/index.html">
+          <span class="related-tile-kicker">AI 规则分流</span>
+          <strong>为 Claude、Gemini 与 Copilot 配置独立策略组教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/smart-tv-appletv-proxy/index.html">
+          <span class="related-tile-kicker">电视大屏</span>
+          <strong>Apple TV（tvOS）与安卓智能电视接入机场节点教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/steam-console-udp-proxy/index.html">
+          <span class="related-tile-kicker">游戏与主机</span>
+          <strong>游戏主机与 Steam 商店社区加速代理及 NAT 排查教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/windows/index.html">
+          <span class="related-tile-kicker">Windows 教程</span>
+          <strong>Windows 电脑配置机场节点完整教程</strong>
+        </a>
+      </div>
+    </section>
+  
+          
+    <nav class="article-pager" aria-label="上下篇阅读导航">
+      <a class="pager-card is-prev" href="../../guides/dns-leak-and-fakeip/index.html">
+        <span class="pager-dir">← 上一篇教程 (24/30)</span>
+        <span class="pager-title">Fake-IP 与 Redir-Host 模式选择及 DNS 泄露检查教程</span>
+      </a>
+      <a class="pager-hub" href="../../guides/index.html">返回 30 篇教程目录</a>
+      <a class="pager-card is-next" href="../../guides/ios-apple-id-safety/index.html">
+        <span class="pager-dir">下一篇教程 (26/30) →</span>
+        <span class="pager-title">外区 Apple ID 注册、充值与防封锁安全操作教程</span>
+      </a>
+    </nav>
+  
+        </article>
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/ios-apple-id-safety/index.html">下一篇教程：外区 Apple ID 注册、充值与防封锁安全操作教程</a></li><li><a href="../../guides/claude-gemini-split-routing/index.html">为 Claude、Gemini 与 Copilot 配置独立策略组教程</a></li><li><a href="../../guides/smart-tv-appletv-proxy/index.html">Apple TV（tvOS）与安卓智能电视接入机场节点教程</a></li><li><a href="../../blog/how-to-choose-airport/index.html">机场节点选购完全指南</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行榜</a></li><li><a href="../../blog/index.html">进入 100 篇博客专栏</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>

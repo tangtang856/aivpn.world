@@ -122,18 +122,20 @@
     
       <section class="page-hero">
         <div class="container">
-          <span class="section-kicker">Git / GitHub</span>
+          <span class="section-kicker">Git / GitHub · 第 20 / 30 篇</span>
           <h1>Git / GitHub CLI 拉取代码与 SSH 加速代理设置教程</h1>
           <p class="hero-lead">解决 git clone / git push 连接 GitHub 失败或超时问题，同时给出 HTTPS 协议代理与 SSH（443 端口穿透）两种干净可逆的配置命令。</p>
           <div class="page-meta-bar">
             <span>发布日期：2026-12-03</span>
             <span>最后更新：2026-12-03</span>
             <span>分类：开发者与 CLI</span>
+            <a class="btn btn-primary btn-xs" href="../npm-pip-uv-proxy/index.html">跳至下一篇教程 →</a>
           </div>
         </div>
       </section>
       <div class="container content-layout">
         <article class="prose">
+          
       <h2 id="focus">核心要点结论</h2>
       <div class="callout"><p style="margin:0">仅仅配置系统代理无法让终端里的 git 命令走代理，且 GitHub 的 HTTPS（https://）和 SSH（git@github.com）需要分别配置才能彻底流畅。</p></div>
       <p>如果你尚未选定合适的节点订阅服务，可先前往 <a href="../../ranking/value/index.html">性价比机场排行榜</a> 或 <a href="../../compare/index.html">14 家机场横向对比工具</a> 挑选支持对应协议（VLESS / Trojan / Shadowsocks / Hysteria2）的入门月付方案。</p>
@@ -143,11 +145,51 @@
 <li>在 config 中为 <code>Host github.com</code> 配置 <code>Hostname ssh.github.com</code>、<code>Port 443</code>，并在 Windows 下搭配 <code>connect.exe</code> 或 Mac/Linux 下搭配 <code>nc -X connect -x 127.0.0.1:7897 %h %p</code> 使用。</li>
 <li>如遇到不再需要代理，执行 <code>git config --global --unset http.https://github.com.proxy</code> 即可一键还原。</li></ol>
       <h2 id="tips">注意事项与常见排查</h2>
-      <ul><li>如果你在 Clash Verge Rev 中开启了 TUN 模式，通常无需单独修改 Git 全局代理也能直接拉取。</li>
+      <ul><li>如果你在 <a class="inline-auto-link" href="../../guides/windows/index.html">Clash Verge Rev</a> 中开启了 TUN 模式，通常无需单独修改 Git 全局代理也能直接拉取。</li>
 <li>切勿把 <code>http.proxy</code> 全局设死而不加域名限定，否则内网 GitLab 与国内仓库会一起绕路。</li></ul>
       <p>延伸阅读：<a href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">常见代理协议解析</a> ｜ <a href="../../glossary/subscription-link/index.html">订阅链接基础知识</a> ｜ <a href="../../blog/how-to-choose-airport/index.html">机场选购完全指南</a>。</p>
-    </article>
-        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/index.html">返回全平台教程中心</a></li><li><a href="../../guides/subscription-safety/index.html">订阅链接安全与维护</a></li><li><a href="../../recommend/beginner/index.html">新手梯子推荐专题</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+    
+          
+    <section class="related-reading-box" aria-label="同分类教程推荐：开发者与 CLI">
+      <div class="related-reading-head">
+        <h3>同分类教程推荐：开发者与 CLI</h3>
+        <a href="../../guides/index.html">查看全部 30 篇教程 →</a>
+      </div>
+      <div class="related-grid">
+        <a class="related-tile" href="../../guides/chrome-edge-switchyomega/index.html">
+          <span class="related-tile-kicker">浏览器排错</span>
+          <strong>Chrome / Edge 浏览器分流与系统代理冲突排查指南</strong>
+        </a>
+<a class="related-tile" href="../../guides/dns-leak-and-fakeip/index.html">
+          <span class="related-tile-kicker">DNS 与隐私</span>
+          <strong>Fake-IP 与 Redir-Host 模式选择及 DNS 泄露检查教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/tun-mode-troubleshooting/index.html">
+          <span class="related-tile-kicker">系统排错</span>
+          <strong>Windows/macOS 开启 TUN 模式失败与权限修复指南</strong>
+        </a>
+<a class="related-tile" href="../../guides/ios-apple-id-safety/index.html">
+          <span class="related-tile-kicker">iOS 安全必读</span>
+          <strong>外区 Apple ID 注册、充值与防封锁安全操作教程</strong>
+        </a>
+      </div>
+    </section>
+  
+          
+    <nav class="article-pager" aria-label="上下篇阅读导航">
+      <a class="pager-card is-prev" href="../../guides/docker-proxy-config/index.html">
+        <span class="pager-dir">← 上一篇教程 (19/30)</span>
+        <span class="pager-title">Docker 守护进程与容器拉取镜像代理配置教程</span>
+      </a>
+      <a class="pager-hub" href="../../guides/index.html">返回 30 篇教程目录</a>
+      <a class="pager-card is-next" href="../../guides/npm-pip-uv-proxy/index.html">
+        <span class="pager-dir">下一篇教程 (21/30) →</span>
+        <span class="pager-title">Node.js (npm/pnpm) 与 Python (pip/uv) 命令行代理教程</span>
+      </a>
+    </nav>
+  
+        </article>
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/npm-pip-uv-proxy/index.html">下一篇教程：Node.js (npm/pnpm) 与 Python (pip/uv) 命令行代理教程</a></li><li><a href="../../guides/chrome-edge-switchyomega/index.html">Chrome / Edge 浏览器分流与系统代理冲突排查指南</a></li><li><a href="../../guides/dns-leak-and-fakeip/index.html">Fake-IP 与 Redir-Host 模式选择及 DNS 泄露检查教程</a></li><li><a href="../../blog/how-to-choose-airport/index.html">机场节点选购完全指南</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行榜</a></li><li><a href="../../blog/index.html">进入 100 篇博客专栏</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>

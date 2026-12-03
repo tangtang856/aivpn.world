@@ -122,20 +122,22 @@
     
       <section class="page-hero">
         <div class="container">
-          <span class="section-kicker">Linux 教程</span>
+          <span class="section-kicker">Linux 教程 · 第 16 / 30 篇</span>
           <h1>Ubuntu / Debian Linux 桌面端 Mihomo 代理配置教程</h1>
           <p class="hero-lead">讲解在 Ubuntu / Debian 等 Linux 系统上部署 Clash Verge Rev 或纯命令行 Mihomo（Clash.Meta）内核、配置 systemd 自启与环境变量。</p>
           <div class="page-meta-bar">
             <span>发布日期：2026-12-03</span>
             <span>最后更新：2026-12-03</span>
             <span>分类：桌面端配置</span>
+            <a class="btn btn-primary btn-xs" href="../openwrt-passwall-guide/index.html">跳至下一篇教程 →</a>
           </div>
         </div>
       </section>
       <div class="container content-layout">
         <article class="prose">
+          
       <h2 id="focus">核心要点结论</h2>
-      <div class="callout"><p style="margin:0">Linux 开发者常需要拉取 GitHub 源码、Docker 镜像与 HuggingFace 模型，使用 Clash Verge Rev 桌面版或 systemd 托管 Mihomo 内核是最稳妥的方案。</p></div>
+      <div class="callout"><p style="margin:0">Linux 开发者常需要拉取 GitHub 源码、Docker 镜像与 HuggingFace 模型，使用 <a class="inline-auto-link" href="../../guides/windows/index.html">Clash Verge Rev</a> 桌面版或 systemd 托管 Mihomo 内核是最稳妥的方案。</p></div>
       <p>如果你尚未选定合适的节点订阅服务，可先前往 <a href="../../ranking/value/index.html">性价比机场排行榜</a> 或 <a href="../../compare/index.html">14 家机场横向对比工具</a> 挑选支持对应协议（VLESS / Trojan / Shadowsocks / Hysteria2）的入门月付方案。</p>
       <h2 id="steps">分步操作指南</h2>
       <ol><li>Linux 桌面用户可直接从 Clash Verge Rev 发布页下载 <code>.deb</code> 或 <code>.AppImage</code> 安装包；无图形界面的服务器或 WSL 环境可下载 <code>mihomo-linux-amd64</code> 二进制文件。</li>
@@ -146,8 +148,48 @@
       <ul><li>服务器开启 TUN 模式时请确认已设置分流规则绕过国内 IP 和 SSH 端口（22），防止远程 SSH 连接断开。</li>
 <li>确保本地时间同步服务（chrony/systemd-timesyncd）正常。</li></ul>
       <p>延伸阅读：<a href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">常见代理协议解析</a> ｜ <a href="../../glossary/subscription-link/index.html">订阅链接基础知识</a> ｜ <a href="../../blog/how-to-choose-airport/index.html">机场选购完全指南</a>。</p>
-    </article>
-        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/index.html">返回全平台教程中心</a></li><li><a href="../../guides/subscription-safety/index.html">订阅链接安全与维护</a></li><li><a href="../../recommend/beginner/index.html">新手梯子推荐专题</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+    
+          
+    <section class="related-reading-box" aria-label="同分类教程推荐：桌面端配置">
+      <div class="related-reading-head">
+        <h3>同分类教程推荐：桌面端配置</h3>
+        <a href="../../guides/index.html">查看全部 30 篇教程 →</a>
+      </div>
+      <div class="related-grid">
+        <a class="related-tile" href="../../guides/windows/index.html">
+          <span class="related-tile-kicker">Windows 教程</span>
+          <strong>Windows 电脑配置机场节点完整教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/macos/index.html">
+          <span class="related-tile-kicker">macOS 教程</span>
+          <strong>macOS 苹果电脑机场客户端配置教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/clash-verge-rev-windows/index.html">
+          <span class="related-tile-kicker">Windows 进阶</span>
+          <strong>Clash Verge Rev Windows 进阶规则分流与覆写教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/v2rayn-windows-guide/index.html">
+          <span class="related-tile-kicker">Windows 客户端</span>
+          <strong>v2rayN 客户端从安装到路由分流完整教程</strong>
+        </a>
+      </div>
+    </section>
+  
+          
+    <nav class="article-pager" aria-label="上下篇阅读导航">
+      <a class="pager-card is-prev" href="../../guides/surge-macos-ios-guide/index.html">
+        <span class="pager-dir">← 上一篇教程 (15/30)</span>
+        <span class="pager-title">Surge for Mac/iOS 核心配置与策略组管理教程</span>
+      </a>
+      <a class="pager-hub" href="../../guides/index.html">返回 30 篇教程目录</a>
+      <a class="pager-card is-next" href="../../guides/openwrt-passwall-guide/index.html">
+        <span class="pager-dir">下一篇教程 (17/30) →</span>
+        <span class="pager-title">OpenWrt 软路由 PassWall 插件配置机场订阅教程</span>
+      </a>
+    </nav>
+  
+        </article>
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/openwrt-passwall-guide/index.html">下一篇教程：OpenWrt 软路由 PassWall 插件配置机场订阅教程</a></li><li><a href="../../guides/windows/index.html">Windows 电脑配置机场节点完整教程</a></li><li><a href="../../guides/macos/index.html">macOS 苹果电脑机场客户端配置教程</a></li><li><a href="../../guides/windows/index.html">Windows 客户端配置指南</a></li><li><a href="../../guides/macos/index.html">macOS 客户端配置指南</a></li><li><a href="../../blog/index.html">进入 100 篇博客专栏</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>

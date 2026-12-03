@@ -122,32 +122,74 @@
     
       <section class="page-hero">
         <div class="container">
-          <span class="section-kicker">AI 客户端配置</span>
+          <span class="section-kicker">AI 客户端配置 · 第 27 / 30 篇</span>
           <h1>ChatGPT 桌面端与移动端 App 固定节点防风控配置教程</h1>
           <p class="hero-lead">解决 ChatGPT Mac/Windows 桌面端与 iOS/Android App 提示 Something went wrong、地区不可用或频繁验证码的问题。</p>
           <div class="page-meta-bar">
             <span>发布日期：2026-12-03</span>
             <span>最后更新：2026-12-03</span>
             <span>分类：AI 场景实战</span>
+            <a class="btn btn-primary btn-xs" href="../claude-gemini-split-routing/index.html">跳至下一篇教程 →</a>
           </div>
         </div>
       </section>
       <div class="container content-layout">
         <article class="prose">
+          
       <h2 id="focus">核心要点结论</h2>
       <div class="callout"><p style="margin:0">ChatGPT 官方 App 比网页版对网络环境和 IP 一致性更敏感，且桌面端往往需要系统全局/TUN 配合明确分流，否则经常出现网页通但 App 转圈的情况。</p></div>
       <p>如果你尚未选定合适的节点订阅服务，可先前往 <a href="../../ranking/value/index.html">性价比机场排行榜</a> 或 <a href="../../compare/index.html">14 家机场横向对比工具</a> 挑选支持对应协议（VLESS / Trojan / Shadowsocks / Hysteria2）的入门月付方案。</p>
       <h2 id="steps">分步操作指南</h2>
       <ol><li>在客户端中挑选一个受 OpenAI 支持且延迟稳定的地区节点（推荐优先尝试日本、新加坡或美国，避免使用香港节点）。</li>
-<li>在 Clash/Shadowrocket 策略组中关闭“自动测速切换（URL-Test）”，改为手动固定单一节点，防止对话过程中 IP 跨越多个国家。</li>
+<li>在 Clash/<a class="inline-auto-link" href="../../guides/ios/index.html">Shadowrocket</a> 策略组中关闭“自动测速切换（URL-Test）”，改为手动固定单一节点，防止对话过程中 IP 跨越多个国家。</li>
 <li>Windows/macOS 桌面端 ChatGPT App 若走不通系统代理，请开启客户端的 <strong>TUN 增强模式</strong>，确保桌面端原生网络请求全部进入分流规则。</li>
 <li>移动端（iOS/Android）打开 App 前确认代理已处于连接状态；如之前误用不受支持 IP 登录报错，先彻底杀掉 App 后台并重启再试。</li></ol>
       <h2 id="tips">注意事项与常见排查</h2>
       <ul><li>语音通话模式需确保代理服务端与客户端同时开启 UDP 转发。</li>
 <li>可结合本站《AI 服务适用 VPN 节点推荐》对比支持多地区节点的服务商。</li></ul>
       <p>延伸阅读：<a href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">常见代理协议解析</a> ｜ <a href="../../glossary/subscription-link/index.html">订阅链接基础知识</a> ｜ <a href="../../blog/how-to-choose-airport/index.html">机场选购完全指南</a>。</p>
-    </article>
-        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/index.html">返回全平台教程中心</a></li><li><a href="../../guides/subscription-safety/index.html">订阅链接安全与维护</a></li><li><a href="../../recommend/beginner/index.html">新手梯子推荐专题</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+    
+          
+    <section class="related-reading-box" aria-label="同分类教程推荐：AI 场景实战">
+      <div class="related-reading-head">
+        <h3>同分类教程推荐：AI 场景实战</h3>
+        <a href="../../guides/index.html">查看全部 30 篇教程 →</a>
+      </div>
+      <div class="related-grid">
+        <a class="related-tile" href="../../guides/steam-console-udp-proxy/index.html">
+          <span class="related-tile-kicker">游戏与主机</span>
+          <strong>游戏主机与 Steam 商店社区加速代理及 NAT 排查教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/windows/index.html">
+          <span class="related-tile-kicker">Windows 教程</span>
+          <strong>Windows 电脑配置机场节点完整教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/android/index.html">
+          <span class="related-tile-kicker">Android 教程</span>
+          <strong>Android 安卓手机使用机场节点教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/ios/index.html">
+          <span class="related-tile-kicker">iOS / iPhone 教程</span>
+          <strong>iOS / iPhone 配置机场节点与小火箭教程</strong>
+        </a>
+      </div>
+    </section>
+  
+          
+    <nav class="article-pager" aria-label="上下篇阅读导航">
+      <a class="pager-card is-prev" href="../../guides/ios-apple-id-safety/index.html">
+        <span class="pager-dir">← 上一篇教程 (26/30)</span>
+        <span class="pager-title">外区 Apple ID 注册、充值与防封锁安全操作教程</span>
+      </a>
+      <a class="pager-hub" href="../../guides/index.html">返回 30 篇教程目录</a>
+      <a class="pager-card is-next" href="../../guides/claude-gemini-split-routing/index.html">
+        <span class="pager-dir">下一篇教程 (28/30) →</span>
+        <span class="pager-title">为 Claude、Gemini 与 Copilot 配置独立策略组教程</span>
+      </a>
+    </nav>
+  
+        </article>
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/claude-gemini-split-routing/index.html">下一篇教程：为 Claude、Gemini 与 Copilot 配置独立策略组教程</a></li><li><a href="../../guides/steam-console-udp-proxy/index.html">游戏主机与 Steam 商店社区加速代理及 NAT 排查教程</a></li><li><a href="../../guides/windows/index.html">Windows 电脑配置机场节点完整教程</a></li><li><a href="../../recommend/ai/index.html">AI 服务适用 VPN 节点专题</a></li><li><a href="../../guides/openwrt-openclash-guide/index.html">OpenWrt OpenClash 透明代理</a></li><li><a href="../../blog/index.html">进入 100 篇博客专栏</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>

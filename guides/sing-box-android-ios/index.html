@@ -122,18 +122,20 @@
     
       <section class="page-hero">
         <div class="container">
-          <span class="section-kicker">现代内核</span>
+          <span class="section-kicker">现代内核 · 第 11 / 30 篇</span>
           <h1>sing-box 客户端通用配置与节点导入指南</h1>
           <p class="hero-lead">介绍新一代通用代理平台 sing-box 在 Android 与 iOS/macOS 端的配置文件结构、Profiles 导入方法与常见格式转换注意事项。</p>
           <div class="page-meta-bar">
             <span>发布日期：2026-12-03</span>
             <span>最后更新：2026-12-03</span>
             <span>分类：移动端配置</span>
+            <a class="btn btn-primary btn-xs" href="../shadowrocket-rules-guide/index.html">跳至下一篇教程 →</a>
           </div>
         </div>
       </section>
       <div class="container content-layout">
         <article class="prose">
+          
       <h2 id="focus">核心要点结论</h2>
       <div class="callout"><p style="margin:0">sing-box 原生支持 VLESS Reality、Hysteria2、Trojan 与 Shadowsocks 等几乎所有现代协议，性能开销小，但配置格式为专用 JSON，需要确保订阅格式匹配。</p></div>
       <p>如果你尚未选定合适的节点订阅服务，可先前往 <a href="../../ranking/value/index.html">性价比机场排行榜</a> 或 <a href="../../compare/index.html">14 家机场横向对比工具</a> 挑选支持对应协议（VLESS / Trojan / Shadowsocks / Hysteria2）的入门月付方案。</p>
@@ -146,8 +148,48 @@
       <ul><li>切勿将付费订阅 URL 上传到不可信的公开在线 JSON 转换网站。</li>
 <li>部分机场已内置自适应 UA 识别，使用 sing-box 客户端访问同一订阅链接时会自动下发 JSON 格式。</li></ul>
       <p>延伸阅读：<a href="../../glossary/protocols-ss-trojan-vless-hy2/index.html">常见代理协议解析</a> ｜ <a href="../../glossary/subscription-link/index.html">订阅链接基础知识</a> ｜ <a href="../../blog/how-to-choose-airport/index.html">机场选购完全指南</a>。</p>
-    </article>
-        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/index.html">返回全平台教程中心</a></li><li><a href="../../guides/subscription-safety/index.html">订阅链接安全与维护</a></li><li><a href="../../recommend/beginner/index.html">新手梯子推荐专题</a></li><li><a href="../../ranking/value/index.html">2026 性价比机场排行</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+    
+          
+    <section class="related-reading-box" aria-label="同分类教程推荐：移动端配置">
+      <div class="related-reading-head">
+        <h3>同分类教程推荐：移动端配置</h3>
+        <a href="../../guides/index.html">查看全部 30 篇教程 →</a>
+      </div>
+      <div class="related-grid">
+        <a class="related-tile" href="../../guides/android/index.html">
+          <span class="related-tile-kicker">Android 教程</span>
+          <strong>Android 安卓手机使用机场节点教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/ios/index.html">
+          <span class="related-tile-kicker">iOS / iPhone 教程</span>
+          <strong>iOS / iPhone 配置机场节点与小火箭教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/clash-meta-android/index.html">
+          <span class="related-tile-kicker">Android 进阶</span>
+          <strong>Clash Meta for Android 覆写规则与省电保活教程</strong>
+        </a>
+<a class="related-tile" href="../../guides/quantumult-x-ios-guide/index.html">
+          <span class="related-tile-kicker">iOS 进阶</span>
+          <strong>Quantumult X 圈 X 基础节点订阅与分流入门教程</strong>
+        </a>
+      </div>
+    </section>
+  
+          
+    <nav class="article-pager" aria-label="上下篇阅读导航">
+      <a class="pager-card is-prev" href="../../guides/v2rayng-android-guide/index.html">
+        <span class="pager-dir">← 上一篇教程 (10/30)</span>
+        <span class="pager-title">v2rayNG 安卓端订阅更新与自定义分流教程</span>
+      </a>
+      <a class="pager-hub" href="../../guides/index.html">返回 30 篇教程目录</a>
+      <a class="pager-card is-next" href="../../guides/shadowrocket-rules-guide/index.html">
+        <span class="pager-dir">下一篇教程 (12/30) →</span>
+        <span class="pager-title">Shadowrocket 小火箭自定义分流规则与去广告教程</span>
+      </a>
+    </nav>
+  
+        </article>
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#focus">核心要点结论</a></li><li><a href="#steps">分步操作指南</a></li><li><a href="#tips">注意事项与排查</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../guides/shadowrocket-rules-guide/index.html">下一篇教程：Shadowrocket 小火箭自定义分流规则与去广告教程</a></li><li><a href="../../guides/android/index.html">Android 安卓手机使用机场节点教程</a></li><li><a href="../../guides/ios/index.html">iOS / iPhone 配置机场节点与小火箭教程</a></li><li><a href="../../guides/ios/index.html">iOS Shadowrocket 小火箭教程</a></li><li><a href="../../guides/android/index.html">Android v2rayNG / Clash 教程</a></li><li><a href="../../blog/index.html">进入 100 篇博客专栏</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>

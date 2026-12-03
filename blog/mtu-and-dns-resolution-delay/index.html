@@ -122,26 +122,68 @@
     
       <section class="page-hero">
         <div class="container">
-          <span class="section-kicker">底层调优</span>
+          <span class="section-kicker">底层调优 · 第 61 / 100 篇</span>
           <h1>影响网页首字节时间（TTFB）的 DNS 解析与握手细节</h1>
           <p class="hero-lead">解释为什么本地重复 DNS 解析或分流规则过于臃肿会拖慢网页首次打开时间，以及精简规则的好处。</p>
           <div class="page-meta-bar">
             <span>发布日期：2026-12-03</span>
             <span>最后更新：2026-12-03</span>
             <span>专栏：网络技术科普</span>
+            <a class="btn btn-primary btn-xs" href="../fake-ip-vs-redir-host-deep-dive/index.html">跳至下一篇 →</a>
           </div>
         </div>
       </section>
       <div class="container content-layout">
         <article class="prose">
+          
       <h2 id="quick">核心结论</h2>
       <div class="callout"><p style="margin:0">在本地先解析出错误 IP 再发往海外节点、或者同时挂载数万条冗长正则分流规则，都会拖慢每次网页请求的决策耗时。保持订阅规则简洁与开启客户端内置 DNS 缓存是提升响应最直接的办法。</p></div>
       <h2 id="detail">深度解析与数据参考</h2>
       <p>日常使用机场自带维护好的精简分流规则即可，不必叠加上百条来路不明的第三方冗长规则。</p>
       <h2 id="next">延伸工具与核验声明</h2>
       <p>本文引用的品牌价格、月付流量与协议参数均来源于本站统一资料库（公开资费整理，尚未完成本站独立晚高峰实测，绝不虚构跑分）。购买前请前往对应品牌 <a href="../../review/index.html">独立评测页</a> 或 <a href="../../compare/index.html">横向对比工具</a> 交叉核对，新手可按 <a href="../../guides/index.html">全平台客户端教程</a> 完成配置。</p>
-    </article>
-        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#quick">核心结论</a></li><li><a href="#detail">深度解析与数据参考</a></li><li><a href="#next">延伸工具与核验声明</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../blog/index.html">返回 100 篇博客目录</a></li><li><a href="../../ranking/overall/index.html">2026 综合机场排行榜（14 家）</a></li><li><a href="../../ranking/value/index.html">性价比排行榜（每 GB 核算）</a></li><li><a href="../../compare/index.html">14 家机场横向对比工具</a></li><li><a href="../../guides/index.html">全平台 30 篇使用教程</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
+    
+          
+    <section class="related-reading-box" aria-label="同专栏推荐阅读：网络技术科普">
+      <div class="related-reading-head">
+        <h3>同专栏推荐阅读：网络技术科普</h3>
+        <a href="../../blog/index.html">浏览全部 100 篇博客 →</a>
+      </div>
+      <div class="related-grid">
+        <a class="related-tile" href="../../blog/china-telecom-unicom-mobile-routing/index.html">
+          <span class="related-tile-kicker">三网路由科普</span>
+          <strong>电信、联通、移动三网跨境访问特征为什么差这么大？</strong>
+        </a>
+<a class="related-tile" href="../../blog/bgp-entry-what-it-means/index.html">
+          <span class="related-tile-kicker">架构解析</span>
+          <strong>机场介绍里常说的“BGP 入口”到底起到什么作用？</strong>
+        </a>
+<a class="related-tile" href="../../blog/anycast-vs-single-entry/index.html">
+          <span class="related-tile-kicker">入口容灾</span>
+          <strong>单入口、多入口与 Anycast 智能接入对断流恢复的影响</strong>
+        </a>
+<a class="related-tile" href="../../blog/tcp-vs-udp-quic-proxy/index.html">
+          <span class="related-tile-kicker">传输层对比</span>
+          <strong>代理传输层选 TCP（Trojan/VLESS）还是 QUIC/UDP（Hysteria2）？</strong>
+        </a>
+      </div>
+    </section>
+  
+          
+    <nav class="article-pager" aria-label="上下篇阅读导航">
+      <a class="pager-card is-prev" href="../../blog/speedtest-vs-real-browsing/index.html">
+        <span class="pager-dir">← 上一篇 (60/100)</span>
+        <span class="pager-title">为什么测速几百兆但打开网页依然感觉转圈慢？</span>
+      </a>
+      <a class="pager-hub" href="../../blog/index.html">返回 100 篇博客目录</a>
+      <a class="pager-card is-next" href="../../blog/fake-ip-vs-redir-host-deep-dive/index.html">
+        <span class="pager-dir">下一篇 (62/100) →</span>
+        <span class="pager-title">Clash 中 Fake-IP 与 Redir-Host 的底层差异与取舍</span>
+      </a>
+    </nav>
+  
+        </article>
+        <aside class="sidebar"><div class="sidebar-card"><h3>本页目录</h3><ul class="sidebar-list"><li><a href="#quick">核心结论</a></li><li><a href="#detail">深度解析与数据参考</a></li><li><a href="#next">延伸工具与核验声明</a></li></ul></div><div class="sidebar-card"><h3>相关专题与工具</h3><ul class="sidebar-list"><li><a href="../../blog/fake-ip-vs-redir-host-deep-dive/index.html">下一篇：Clash 中 Fake-IP 与 Redir-Host 的底层差异与取舍</a></li><li><a href="../../blog/china-telecom-unicom-mobile-routing/index.html">电信、联通、移动三网跨境访问特征为什么差这么大？</a></li><li><a href="../../blog/bgp-entry-what-it-means/index.html">机场介绍里常说的“BGP 入口”到底起到什么作用？</a></li><li><a href="../../recommend/beginner/index.html">新手梯子推荐与入门专题</a></li><li><a href="../../ranking/overall/index.html">2026 综合机场排行榜</a></li><li><a href="../../guides/index.html">查看全部 30 篇使用教程</a></li></ul></div><div class="sidebar-card"><h3>近期核验更新</h3><ul class="sidebar-list">
     <li><a href="../../blog/how-to-choose-airport/index.html">2026 机场选购完全指南</a></li>
     <li><a href="../../blog/how-to-calculate-gb-cost/index.html">每 GB 流量成本精算方法</a></li>
     <li><a href="../../guides/subscription-safety/index.html">订阅链接安全与更新排查</a></li>
